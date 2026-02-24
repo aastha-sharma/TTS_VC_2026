@@ -1,0 +1,20 @@
+Loading Common Voice Spanish test split...
+Traceback (most recent call last):
+  File "<stdin>", line 11, in <module>
+  File "/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/datasets/load.py", line 2062, in load_dataset
+    builder_instance = load_dataset_builder(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/datasets/load.py", line 1782, in load_dataset_builder
+    dataset_module = dataset_module_factory(
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/datasets/load.py", line 1652, in dataset_module_factory
+    raise e1 from None
+  File "/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/datasets/load.py", line 1629, in dataset_module_factory
+    ).get_module()
+      ^^^^^^^^^^^^
+  File "/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/datasets/load.py", line 1018, in get_module
+    patterns = get_data_patterns(base_path, download_config=self.download_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/datasets/data_files.py", line 475, in get_data_patterns
+    raise EmptyDatasetError(f"The directory at {base_path} doesn't contain any data files") from None
+datasets.data_files.EmptyDatasetError: The directory at hf://datasets/mozilla-foundation/common_voice_17_0@11dc88355e899d1bf2df74f01b904a8544a17b33 doesn't contain any data files

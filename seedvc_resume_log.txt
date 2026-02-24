@@ -1,0 +1,1674 @@
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+✓ Seed-VC model loaded
+Already have 403 Spanish files
+Seed-VC Spanish resume:   0%|          | 0/500 [00:00<?, ?it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 10%|█         | 3/30 [00:00<00:00, 27.81it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 42.73it/s][A
+ 50%|█████     | 15/30 [00:00<00:00, 48.38it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 51.41it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 53.15it/s][A100%|██████████| 30/30 [00:00<00:00, 50.22it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.21it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.62it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.64it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 57.18it/s][A100%|██████████| 30/30 [00:00<00:00, 57.63it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 61.97it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.45it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.51it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 57.04it/s][A100%|██████████| 30/30 [00:00<00:00, 57.49it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.22it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.54it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.60it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 57.04it/s][A100%|██████████| 30/30 [00:00<00:00, 57.54it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 17%|█▋        | 5/30 [00:00<00:00, 47.48it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.28it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 57.29it/s][A
+ 83%|████████▎ | 25/30 [00:00<00:00, 58.54it/s][A100%|██████████| 30/30 [00:00<00:00, 57.60it/s]
+Seed-VC Spanish resume:  81%|████████  | 404/500 [00:05<00:01, 69.76it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.14824284458372936
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.60it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.55it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.49it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.46it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.39it/s][A100%|██████████| 30/30 [00:00<00:00, 56.61it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+  3%|▎         | 1/30 [00:00<00:03,  8.21it/s][A
+ 37%|███▋      | 11/30 [00:00<00:00, 56.66it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 72.46it/s][A100%|██████████| 30/30 [00:00<00:00, 69.31it/s]
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.07455149747592907
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 37%|███▋      | 11/30 [00:00<00:00, 103.49it/s][A
+ 73%|███████▎  | 22/30 [00:00<00:00, 102.09it/s][A100%|██████████| 30/30 [00:00<00:00, 103.66it/s]
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.0452715368974491
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 83.21it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 80.10it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 81.71it/s][A100%|██████████| 30/30 [00:00<00:00, 81.76it/s]
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.054097739870057386
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 37%|███▋      | 11/30 [00:00<00:00, 101.72it/s][A
+ 73%|███████▎  | 22/30 [00:00<00:00, 99.89it/s] [A100%|██████████| 30/30 [00:00<00:00, 100.77it/s]
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.042262351064472736
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0474, device='cuda:0')
+max value is  tensor(1.0396, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 66.61it/s][ASeed-VC Spanish resume:  81%|████████  | 404/500 [00:20<00:01, 69.76it/s]
+ 47%|████▋     | 14/30 [00:00<00:00, 63.79it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 64.41it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 64.70it/s][A100%|██████████| 30/30 [00:00<00:00, 64.69it/s]
+Seed-VC Spanish resume:  82%|████████▏ | 409/500 [00:20<00:05, 15.40it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.08981950041200254
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 81.50it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 80.13it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 81.13it/s][A100%|██████████| 30/30 [00:00<00:00, 81.12it/s]
+Seed-VC Spanish resume:  82%|████████▏ | 410/500 [00:23<00:07, 12.76it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.056743649471126784
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.54it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.40it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 55.45it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.73it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.87it/s][A100%|██████████| 30/30 [00:00<00:00, 55.94it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 119.60it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 117.95it/s][A100%|██████████| 30/30 [00:00<00:00, 117.96it/s]
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.05571976353889128
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 37%|███▋      | 11/30 [00:00<00:00, 106.97it/s][A
+ 73%|███████▎  | 22/30 [00:00<00:00, 104.94it/s][A100%|██████████| 30/30 [00:00<00:00, 105.87it/s]
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.04283390101670419
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.48it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.96it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.62it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.53it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.50it/s][A100%|██████████| 30/30 [00:00<00:00, 56.73it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.00it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.43it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.38it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.94it/s][A100%|██████████| 30/30 [00:00<00:00, 57.39it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.29it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.56it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.58it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 57.02it/s][A100%|██████████| 30/30 [00:00<00:00, 57.49it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 67.37it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 63.62it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 62.53it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 62.04it/s][A100%|██████████| 30/30 [00:00<00:00, 62.59it/s]
+Seed-VC Spanish resume:  83%|████████▎ | 413/500 [00:34<00:13,  6.61it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.12599192121415032
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.57it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.51it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 55.84it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.87it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.95it/s][A100%|██████████| 30/30 [00:00<00:00, 56.08it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 66.22it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 62.62it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 61.54it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 61.00it/s][A100%|██████████| 30/30 [00:00<00:00, 61.56it/s]
+Seed-VC Spanish resume:  83%|████████▎ | 414/500 [00:37<00:15,  5.47it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.15114571219908263
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 63.21it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 60.05it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 60.67it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 60.86it/s][A100%|██████████| 30/30 [00:00<00:00, 60.89it/s]
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.056216315957147024
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 27%|██▋       | 8/30 [00:00<00:00, 79.95it/s][A
+ 53%|█████▎    | 16/30 [00:00<00:00, 78.07it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 78.86it/s][A100%|██████████| 30/30 [00:00<00:00, 79.02it/s]
+Seed-VC Spanish resume:  83%|████████▎ | 416/500 [00:43<00:21,  3.90it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.036468973848968744
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 80.41it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 77.39it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 78.30it/s][A100%|██████████| 30/30 [00:00<00:00, 78.68it/s]
+Seed-VC Spanish resume:  83%|████████▎ | 417/500 [00:45<00:25,  3.29it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.04615694770346517
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 67.89it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 65.36it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 65.70it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 65.75it/s][A100%|██████████| 30/30 [00:00<00:00, 65.84it/s]
+Seed-VC Spanish resume:  84%|████████▎ | 418/500 [00:49<00:31,  2.64it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.037828100484391156
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0474, device='cuda:0')
+max value is  tensor(1.0396, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.43it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.19it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 55.47it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.75it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.85it/s][A100%|██████████| 30/30 [00:00<00:00, 55.91it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 87.77it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 84.80it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 83.85it/s][A100%|██████████| 30/30 [00:00<00:00, 84.22it/s]
+Seed-VC Spanish resume:  84%|████████▍ | 419/500 [00:52<00:39,  2.07it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.0773524544217109
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 66.25it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 64.09it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 64.28it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 64.26it/s][A100%|██████████| 30/30 [00:00<00:00, 64.39it/s]
+Seed-VC Spanish resume:  84%|████████▍ | 420/500 [00:55<00:48,  1.66it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.050277141386866044
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.37it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.25it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 55.64it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.83it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.92it/s][A100%|██████████| 30/30 [00:00<00:00, 55.99it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 86.30it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 83.39it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 82.46it/s][A100%|██████████| 30/30 [00:00<00:00, 82.81it/s]
+Seed-VC Spanish resume:  84%|████████▍ | 421/500 [00:58<01:02,  1.26it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.045256378459874715
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 64.78it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 61.30it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 62.09it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 62.45it/s][A100%|██████████| 30/30 [00:00<00:00, 62.41it/s]
+Seed-VC Spanish resume:  84%|████████▍ | 422/500 [01:01<01:17,  1.00it/s]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.03630256392196755
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 59.52it/s][A
+ 43%|████▎     | 13/30 [00:00<00:00, 57.68it/s][A
+ 63%|██████▎   | 19/30 [00:00<00:00, 56.98it/s][A
+ 83%|████████▎ | 25/30 [00:00<00:00, 56.66it/s][A100%|██████████| 30/30 [00:00<00:00, 56.92it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 63.21it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 59.54it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 58.56it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 58.04it/s][A100%|██████████| 30/30 [00:00<00:00, 58.51it/s]
+Seed-VC Spanish resume:  85%|████████▍ | 423/500 [01:05<01:37,  1.27s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.11886577116492464
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.37it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.15it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 54.86it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.31it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.60it/s][A100%|██████████| 30/30 [00:00<00:00, 55.62it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 67.24it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 63.44it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 62.40it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 61.84it/s][A100%|██████████| 30/30 [00:00<00:00, 62.41it/s]
+Seed-VC Spanish resume:  85%|████████▍ | 424/500 [01:08<01:58,  1.56s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.15001616866743947
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.40it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.43it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.34it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.22it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.21it/s][A100%|██████████| 30/30 [00:00<00:00, 56.42it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 64.43it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 60.94it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 59.80it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 59.37it/s][A100%|██████████| 30/30 [00:00<00:00, 59.85it/s]
+Seed-VC Spanish resume:  85%|████████▌ | 425/500 [01:12<02:23,  1.92s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.053072942041789944
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 33%|███▎      | 10/30 [00:00<00:00, 90.15it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 89.80it/s][A
+100%|██████████| 30/30 [00:00<00:00, 90.93it/s][A100%|██████████| 30/30 [00:00<00:00, 90.64it/s]
+Seed-VC Spanish resume:  85%|████████▌ | 426/500 [01:15<02:33,  2.07s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.04122823357617403
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0861, device='cuda:0')
+max value is  tensor(1.0313, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 85.69it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 85.89it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 85.92it/s][A100%|██████████| 30/30 [00:00<00:00, 85.86it/s]
+Seed-VC Spanish resume:  85%|████████▌ | 427/500 [01:18<02:42,  2.22s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.04990838351659476
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 37%|███▋      | 11/30 [00:00<00:00, 109.76it/s][A
+ 73%|███████▎  | 22/30 [00:00<00:00, 107.66it/s][A100%|██████████| 30/30 [00:00<00:00, 108.62it/s]
+Seed-VC Spanish resume:  86%|████████▌ | 428/500 [01:20<02:46,  2.32s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.04181126401998288
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0474, device='cuda:0')
+max value is  tensor(1.0396, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 83.99it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 83.53it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 84.06it/s][A100%|██████████| 30/30 [00:00<00:00, 84.05it/s]
+Seed-VC Spanish resume:  86%|████████▌ | 429/500 [01:23<02:51,  2.41s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.35236853148507064
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 80.06it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 80.57it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 80.54it/s][A100%|██████████| 30/30 [00:00<00:00, 80.48it/s]
+Seed-VC Spanish resume:  86%|████████▌ | 430/500 [01:26<02:54,  2.49s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.052713912309092635
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 89.62it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 86.75it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 87.68it/s][A100%|██████████| 30/30 [00:00<00:00, 88.03it/s]
+Seed-VC Spanish resume:  86%|████████▌ | 431/500 [01:28<02:53,  2.52s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.05739449756902771
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 65.95it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 65.05it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 64.70it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 64.45it/s][A100%|██████████| 30/30 [00:00<00:00, 64.64it/s]
+Seed-VC Spanish resume:  86%|████████▋ | 432/500 [01:31<03:01,  2.67s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.03736497260479614
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.69it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.46it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 55.41it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.72it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.88it/s][A100%|██████████| 30/30 [00:00<00:00, 55.96it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.10it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.44it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.36it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.91it/s][A100%|██████████| 30/30 [00:00<00:00, 57.40it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 64.52it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 60.97it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 59.90it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 59.39it/s][A100%|██████████| 30/30 [00:00<00:00, 59.91it/s]
+Seed-VC Spanish resume:  87%|████████▋ | 433/500 [01:35<03:25,  3.07s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.11747035869332247
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.58it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.32it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 55.53it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.82it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.93it/s][A100%|██████████| 30/30 [00:00<00:00, 56.00it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.17it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.45it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.44it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.88it/s][A100%|██████████| 30/30 [00:00<00:00, 57.44it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.85it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 59.12it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 58.18it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 57.63it/s][A100%|██████████| 30/30 [00:00<00:00, 58.10it/s]
+Seed-VC Spanish resume:  87%|████████▋ | 434/500 [01:39<03:40,  3.35s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.1251942732671669
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.46it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.73it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.47it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.26it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.22it/s][A100%|██████████| 30/30 [00:00<00:00, 56.49it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 68.42it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 64.80it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 63.60it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 63.15it/s][A100%|██████████| 30/30 [00:00<00:00, 63.69it/s]
+Seed-VC Spanish resume:  87%|████████▋ | 435/500 [01:43<03:43,  3.44s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.05465752408207589
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 63.84it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 60.31it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 60.74it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 61.30it/s][A100%|██████████| 30/30 [00:00<00:00, 61.32it/s]
+Seed-VC Spanish resume:  87%|████████▋ | 436/500 [01:46<03:34,  3.34s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.03830070344141923
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.34it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.26it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.17it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.21it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.19it/s][A100%|██████████| 30/30 [00:00<00:00, 56.37it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 114.49it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 112.65it/s][A100%|██████████| 30/30 [00:00<00:00, 112.60it/s]
+Seed-VC Spanish resume:  87%|████████▋ | 437/500 [01:49<03:32,  3.37s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.04864505841338629
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+max value is  tensor(1.0068, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 37%|███▋      | 11/30 [00:00<00:00, 103.17it/s][A
+ 73%|███████▎  | 22/30 [00:00<00:00, 101.38it/s][A100%|██████████| 30/30 [00:00<00:00, 103.00it/s]
+Seed-VC Spanish resume:  88%|████████▊ | 438/500 [01:52<03:16,  3.16s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.042006204681546165
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0474, device='cuda:0')
+max value is  tensor(1.0396, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 68.03it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 64.60it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 64.77it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 65.53it/s][A100%|██████████| 30/30 [00:00<00:00, 65.54it/s]
+Seed-VC Spanish resume:  88%|████████▊ | 439/500 [01:55<03:07,  3.07s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.09299679989303192
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 63.82it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 62.23it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 61.93it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 61.81it/s][A100%|██████████| 30/30 [00:00<00:00, 62.00it/s]
+Seed-VC Spanish resume:  88%|████████▊ | 440/500 [01:58<03:07,  3.13s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.04947667473886019
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.42it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.27it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.25it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.16it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.12it/s][A100%|██████████| 30/30 [00:00<00:00, 56.34it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 43%|████▎     | 13/30 [00:00<00:00, 128.56it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 127.56it/s][A100%|██████████| 30/30 [00:00<00:00, 127.61it/s]
+Seed-VC Spanish resume:  88%|████████▊ | 441/500 [02:02<03:08,  3.19s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.05887693789025599
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 88.89it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 86.19it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 88.09it/s][A100%|██████████| 30/30 [00:00<00:00, 88.02it/s]
+Seed-VC Spanish resume:  88%|████████▊ | 442/500 [02:04<02:59,  3.09s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.03850007297632356
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.44it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.29it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 54.59it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.25it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.54it/s][A100%|██████████| 30/30 [00:00<00:00, 55.55it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.16it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.58it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.58it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 57.08it/s][A100%|██████████| 30/30 [00:00<00:00, 57.49it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.17it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.47it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.46it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.96it/s][A100%|██████████| 30/30 [00:00<00:00, 57.43it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 68.74it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 65.12it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 64.07it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 63.58it/s][A100%|██████████| 30/30 [00:00<00:00, 64.12it/s]
+Seed-VC Spanish resume:  89%|████████▊ | 443/500 [02:09<03:22,  3.56s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.13155084086615523
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.85it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.50it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.33it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.24it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.22it/s][A100%|██████████| 30/30 [00:00<00:00, 56.47it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 61.90it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.29it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.31it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.85it/s][A100%|██████████| 30/30 [00:00<00:00, 57.31it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.05it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.44it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.49it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 57.00it/s][A100%|██████████| 30/30 [00:00<00:00, 57.48it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.03it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.43it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.35it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.82it/s][A100%|██████████| 30/30 [00:00<00:00, 57.29it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 61.89it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.22it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.33it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.83it/s][A100%|██████████| 30/30 [00:00<00:00, 57.29it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 66.40it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 62.82it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 61.67it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 61.21it/s][A100%|██████████| 30/30 [00:00<00:00, 61.76it/s]
+Seed-VC Spanish resume:  89%|████████▉ | 444/500 [02:15<03:54,  4.19s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.1278812167359321
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 79.84it/s][A
+ 57%|█████▋    | 17/30 [00:00<00:00, 77.03it/s][A
+ 83%|████████▎ | 25/30 [00:00<00:00, 77.42it/s][A100%|██████████| 30/30 [00:00<00:00, 77.94it/s]
+Seed-VC Spanish resume:  89%|████████▉ | 445/500 [02:18<03:26,  3.75s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.06726237840950489
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0625, device='cuda:0')
+max value is  tensor(1.0592, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 139.43it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 139.45it/s][A100%|██████████| 30/30 [00:00<00:00, 139.40it/s]
+Seed-VC Spanish resume:  89%|████████▉ | 446/500 [02:20<03:03,  3.41s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.07012663487596124
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 27%|██▋       | 8/30 [00:00<00:00, 79.66it/s][A
+ 53%|█████▎    | 16/30 [00:00<00:00, 78.34it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 78.74it/s][A100%|██████████| 30/30 [00:00<00:00, 78.81it/s]
+Seed-VC Spanish resume:  89%|████████▉ | 447/500 [02:23<02:51,  3.23s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.04421743730885711
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 37%|███▋      | 11/30 [00:00<00:00, 102.38it/s][A
+ 73%|███████▎  | 22/30 [00:00<00:00, 103.82it/s][A100%|██████████| 30/30 [00:00<00:00, 104.06it/s]
+Seed-VC Spanish resume:  90%|████████▉ | 448/500 [02:26<02:39,  3.07s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.03994449248205983
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0474, device='cuda:0')
+max value is  tensor(1.0396, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.77it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.38it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.26it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.24it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.16it/s][A100%|██████████| 30/30 [00:00<00:00, 56.41it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 27%|██▋       | 8/30 [00:00<00:00, 73.89it/s][A
+ 53%|█████▎    | 16/30 [00:00<00:00, 70.60it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 69.63it/s][A100%|██████████| 30/30 [00:00<00:00, 69.83it/s]
+Seed-VC Spanish resume:  90%|████████▉ | 449/500 [02:29<02:42,  3.20s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.07225679763960668
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 80.60it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 77.83it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 79.15it/s][A100%|██████████| 30/30 [00:00<00:00, 79.24it/s]
+Seed-VC Spanish resume:  90%|█████████ | 450/500 [02:32<02:34,  3.10s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.052611425792907965
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.73it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 61.42it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 60.88it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 60.68it/s][A100%|██████████| 30/30 [00:00<00:00, 60.93it/s]
+Seed-VC Spanish resume:  90%|█████████ | 451/500 [02:35<02:29,  3.05s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.04630739567801357
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 86.22it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 85.83it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 85.78it/s][A100%|██████████| 30/30 [00:00<00:00, 85.80it/s]
+Seed-VC Spanish resume:  90%|█████████ | 452/500 [02:38<02:23,  2.99s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.036948914095986315
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.68it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.26it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.26it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.14it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.12it/s][A100%|██████████| 30/30 [00:00<00:00, 56.35it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 67.20it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 64.40it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 63.28it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 62.88it/s][A100%|██████████| 30/30 [00:00<00:00, 63.32it/s]
+Seed-VC Spanish resume:  91%|█████████ | 453/500 [02:41<02:27,  3.13s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.14159494241618592
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0563, device='cuda:0')
+max value is  tensor(1.0421, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.60it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.38it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 55.08it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.45it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.69it/s][A100%|██████████| 30/30 [00:00<00:00, 55.75it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 68.98it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 65.25it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 64.08it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 63.53it/s][A100%|██████████| 30/30 [00:00<00:00, 64.11it/s]
+Seed-VC Spanish resume:  91%|█████████ | 454/500 [02:45<02:26,  3.19s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.17687116636338554
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 66.69it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 63.76it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 64.36it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 64.57it/s][A100%|██████████| 30/30 [00:00<00:00, 64.59it/s]
+Seed-VC Spanish resume:  91%|█████████ | 455/500 [02:48<02:20,  3.11s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.062025993876601626
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 64.00it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 62.26it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 61.93it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 61.87it/s][A100%|██████████| 30/30 [00:00<00:00, 62.05it/s]
+Seed-VC Spanish resume:  91%|█████████ | 456/500 [02:51<02:16,  3.09s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.037459656067880855
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 87.64it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 84.77it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 85.20it/s][A100%|██████████| 30/30 [00:00<00:00, 85.68it/s]
+Seed-VC Spanish resume:  91%|█████████▏| 457/500 [02:54<02:11,  3.05s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.05352460360581722
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 68.40it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 65.84it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 66.35it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 66.56it/s][A100%|██████████| 30/30 [00:00<00:00, 66.60it/s]
+Seed-VC Spanish resume:  92%|█████████▏| 458/500 [02:56<02:06,  3.02s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.03842737141983059
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0474, device='cuda:0')
+max value is  tensor(1.0396, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.36it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.01it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.11it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.14it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.13it/s][A100%|██████████| 30/30 [00:00<00:00, 56.30it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 86.96it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 84.00it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 83.01it/s][A100%|██████████| 30/30 [00:00<00:00, 83.38it/s]
+Seed-VC Spanish resume:  92%|█████████▏| 459/500 [03:00<02:07,  3.12s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.07689121829379356
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 88.61it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 86.36it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 87.98it/s][A100%|██████████| 30/30 [00:00<00:00, 87.95it/s]
+Seed-VC Spanish resume:  92%|█████████▏| 460/500 [03:03<02:02,  3.06s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.06750951926674574
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 89.22it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 86.44it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 86.88it/s][A100%|██████████| 30/30 [00:00<00:00, 87.30it/s]
+Seed-VC Spanish resume:  92%|█████████▏| 461/500 [03:05<01:55,  2.96s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.06126530773937702
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 63.37it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 61.28it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 61.30it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 61.29it/s][A100%|██████████| 30/30 [00:00<00:00, 61.42it/s]
+Seed-VC Spanish resume:  92%|█████████▏| 462/500 [03:09<01:53,  3.00s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.03678110471810214
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.81it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.86it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 55.28it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.68it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.59it/s][A100%|██████████| 30/30 [00:00<00:00, 55.82it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 61.99it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.31it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.28it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.83it/s][A100%|██████████| 30/30 [00:00<00:00, 57.28it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.08it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.43it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.47it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.90it/s][A100%|██████████| 30/30 [00:00<00:00, 57.38it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 69.34it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 65.61it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 64.42it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 63.85it/s][A100%|██████████| 30/30 [00:00<00:00, 64.43it/s]
+Seed-VC Spanish resume:  93%|█████████▎| 463/500 [03:13<02:08,  3.46s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.12274643270743649
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.61it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.36it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 54.63it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.17it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.46it/s][A100%|██████████| 30/30 [00:00<00:00, 55.52it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 69.80it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 66.08it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 64.94it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 64.41it/s][A100%|██████████| 30/30 [00:00<00:00, 64.97it/s]
+Seed-VC Spanish resume:  93%|█████████▎| 464/500 [03:17<02:04,  3.46s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.17386066216614937
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.74it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 57.52it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.87it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.58it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.45it/s][A100%|██████████| 30/30 [00:00<00:00, 56.81it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 37%|███▋      | 11/30 [00:00<00:00, 108.43it/s][A
+ 73%|███████▎  | 22/30 [00:00<00:00, 106.32it/s][A100%|██████████| 30/30 [00:00<00:00, 106.12it/s]
+Seed-VC Spanish resume:  93%|█████████▎| 465/500 [03:20<02:01,  3.47s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.07195397358859928
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 133.89it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 133.19it/s][A100%|██████████| 30/30 [00:00<00:00, 133.88it/s]
+Seed-VC Spanish resume:  93%|█████████▎| 466/500 [03:23<01:48,  3.19s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.054217089466070484
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 33%|███▎      | 10/30 [00:00<00:00, 89.90it/s][A
+ 63%|██████▎   | 19/30 [00:00<00:00, 88.51it/s][A
+ 97%|█████████▋| 29/30 [00:00<00:00, 89.99it/s][A100%|██████████| 30/30 [00:00<00:00, 89.81it/s]
+Seed-VC Spanish resume:  93%|█████████▎| 467/500 [03:25<01:41,  3.06s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.05634744976622618
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.1035, device='cuda:0')
+max value is  tensor(1.1594, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 134.59it/s][A
+ 97%|█████████▋| 29/30 [00:00<00:00, 138.70it/s][A100%|██████████| 30/30 [00:00<00:00, 138.28it/s]
+Seed-VC Spanish resume:  94%|█████████▎| 468/500 [03:28<01:32,  2.90s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.053348816409083594
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0474, device='cuda:0')
+max value is  tensor(1.0396, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 79.80it/s][A
+ 57%|█████▋    | 17/30 [00:00<00:00, 77.80it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 78.82it/s][A100%|██████████| 30/30 [00:00<00:00, 78.89it/s]
+Seed-VC Spanish resume:  94%|█████████▍| 469/500 [03:31<01:27,  2.83s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.0971436279615129
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 80.49it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 77.76it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 78.24it/s][A100%|██████████| 30/30 [00:00<00:00, 78.73it/s]
+Seed-VC Spanish resume:  94%|█████████▍| 470/500 [03:33<01:24,  2.82s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.05417255311523736
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 81.11it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 80.04it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 80.75it/s][A100%|██████████| 30/30 [00:00<00:00, 80.72it/s]
+Seed-VC Spanish resume:  94%|█████████▍| 471/500 [03:36<01:22,  2.85s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.047216707834765254
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 64.10it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 60.42it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 60.70it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 61.21it/s][A100%|██████████| 30/30 [00:00<00:00, 61.27it/s]
+Seed-VC Spanish resume:  94%|█████████▍| 472/500 [03:39<01:22,  2.95s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.036906463885461226
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.42it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.85it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.49it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.31it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.27it/s][A100%|██████████| 30/30 [00:00<00:00, 56.54it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 64.85it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 61.25it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 60.07it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 59.53it/s][A100%|██████████| 30/30 [00:00<00:00, 60.11it/s]
+Seed-VC Spanish resume:  95%|█████████▍| 473/500 [03:43<01:23,  3.11s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.12199389039660277
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.57it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.43it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 55.75it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.86it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.96it/s][A100%|██████████| 30/30 [00:00<00:00, 56.06it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.07it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.48it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.44it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.94it/s][A100%|██████████| 30/30 [00:00<00:00, 57.39it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 66.13it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 62.49it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 61.44it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 60.99it/s][A100%|██████████| 30/30 [00:00<00:00, 61.52it/s]
+Seed-VC Spanish resume:  95%|█████████▍| 474/500 [03:47<01:28,  3.40s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.14073311178544104
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 27%|██▋       | 8/30 [00:00<00:00, 69.57it/s][A
+ 50%|█████     | 15/30 [00:00<00:00, 66.69it/s][A
+ 73%|███████▎  | 22/30 [00:00<00:00, 67.23it/s][A
+ 97%|█████████▋| 29/30 [00:00<00:00, 67.84it/s][A100%|██████████| 30/30 [00:00<00:00, 67.76it/s]
+Seed-VC Spanish resume:  95%|█████████▌| 475/500 [03:50<01:20,  3.23s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.06910203516387377
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 69.25it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 65.61it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 65.53it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 66.27it/s][A100%|██████████| 30/30 [00:00<00:00, 66.34it/s]
+Seed-VC Spanish resume:  95%|█████████▌| 476/500 [03:53<01:15,  3.15s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.03876772437317609
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 89.44it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 88.06it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 89.38it/s][A100%|██████████| 30/30 [00:00<00:00, 89.26it/s]
+Seed-VC Spanish resume:  95%|█████████▌| 477/500 [03:56<01:10,  3.05s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.05683734554912966
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 136.46it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 137.35it/s][A100%|██████████| 30/30 [00:00<00:00, 137.79it/s]
+Seed-VC Spanish resume:  96%|█████████▌| 478/500 [03:58<01:03,  2.91s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.06034468371938005
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0474, device='cuda:0')
+max value is  tensor(1.0396, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 63.23it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 60.98it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 61.15it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 61.28it/s][A100%|██████████| 30/30 [00:00<00:00, 61.37it/s]
+Seed-VC Spanish resume:  96%|█████████▌| 479/500 [04:01<01:01,  2.92s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.07464436302226121
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0906, device='cuda:0')
+max value is  tensor(1.0261, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 89.03it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 86.15it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 87.55it/s][A100%|██████████| 30/30 [00:00<00:00, 87.74it/s]
+Seed-VC Spanish resume:  96%|█████████▌| 480/500 [04:04<00:57,  2.88s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.0722222782875577
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 111.18it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 110.31it/s][A100%|██████████| 30/30 [00:00<00:00, 111.52it/s]
+Seed-VC Spanish resume:  96%|█████████▌| 481/500 [04:07<00:53,  2.82s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.14148363866165134
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 81.63it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 79.92it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 81.05it/s][A100%|██████████| 30/30 [00:00<00:00, 81.05it/s]
+Seed-VC Spanish resume:  96%|█████████▋| 482/500 [04:10<00:51,  2.85s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.03621950067011988
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.48it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.41it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 54.87it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.31it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.60it/s][A100%|██████████| 30/30 [00:00<00:00, 55.65it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 68.45it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 64.73it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 63.72it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 63.14it/s][A100%|██████████| 30/30 [00:00<00:00, 63.72it/s]
+Seed-VC Spanish resume:  97%|█████████▋| 483/500 [04:13<00:51,  3.03s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.1578382945255093
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.58it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.37it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 54.61it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.23it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.59it/s][A100%|██████████| 30/30 [00:00<00:00, 55.60it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 61.79it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.35it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.41it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.91it/s][A100%|██████████| 30/30 [00:00<00:00, 57.38it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.11it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.41it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.44it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.93it/s][A100%|██████████| 30/30 [00:00<00:00, 57.39it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 61.97it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.34it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.31it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.81it/s][A100%|██████████| 30/30 [00:00<00:00, 57.27it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 61.77it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.25it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.17it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.68it/s][A100%|██████████| 30/30 [00:00<00:00, 57.16it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 64.49it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 60.82it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 59.67it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 59.18it/s][A100%|██████████| 30/30 [00:00<00:00, 59.70it/s]
+Seed-VC Spanish resume:  97%|█████████▋| 484/500 [04:19<01:02,  3.90s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.12719820805723214
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 84.51it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 84.31it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 84.79it/s][A100%|██████████| 30/30 [00:00<00:00, 84.75it/s]
+Seed-VC Spanish resume:  97%|█████████▋| 485/500 [04:22<00:53,  3.54s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.08440631652676872
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 33%|███▎      | 10/30 [00:00<00:00, 98.21it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 97.50it/s][A100%|██████████| 30/30 [00:00<00:00, 98.48it/s]
+Seed-VC Spanish resume:  97%|█████████▋| 486/500 [04:24<00:46,  3.31s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.03989934198447128
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.61it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.37it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 55.40it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.70it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.85it/s][A100%|██████████| 30/30 [00:00<00:00, 55.92it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 33%|███▎      | 10/30 [00:00<00:00, 95.51it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 92.90it/s][A
+100%|██████████| 30/30 [00:00<00:00, 92.14it/s][A100%|██████████| 30/30 [00:00<00:00, 92.58it/s]
+Seed-VC Spanish resume:  97%|█████████▋| 487/500 [04:28<00:44,  3.43s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.04498493895831367
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 33%|███▎      | 10/30 [00:00<00:00, 90.83it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 89.83it/s][A
+100%|██████████| 30/30 [00:00<00:00, 91.19it/s][A100%|██████████| 30/30 [00:00<00:00, 90.91it/s]
+Seed-VC Spanish resume:  98%|█████████▊| 488/500 [04:31<00:39,  3.28s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.040143689696942514
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0474, device='cuda:0')
+max value is  tensor(1.0396, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 81.26it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 79.36it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 80.35it/s][A100%|██████████| 30/30 [00:00<00:00, 80.39it/s]
+Seed-VC Spanish resume:  98%|█████████▊| 489/500 [04:34<00:34,  3.11s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.1258863148426539
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 60.84it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 59.32it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 59.04it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 58.92it/s][A100%|██████████| 30/30 [00:00<00:00, 59.08it/s]
+Seed-VC Spanish resume:  98%|█████████▊| 490/500 [04:37<00:31,  3.12s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.0488183690225058
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 80.66it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 81.00it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 81.03it/s][A100%|██████████| 30/30 [00:00<00:00, 80.94it/s]
+Seed-VC Spanish resume:  98%|█████████▊| 491/500 [04:40<00:27,  3.03s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.04827387431726098
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 37%|███▋      | 11/30 [00:00<00:00, 109.96it/s][A
+ 73%|███████▎  | 22/30 [00:00<00:00, 107.75it/s][A100%|██████████| 30/30 [00:00<00:00, 107.66it/s]
+Seed-VC Spanish resume:  98%|█████████▊| 492/500 [04:43<00:23,  2.99s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.043654757892407144
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.57it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 56.24it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 56.16it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 56.17it/s][A
+100%|██████████| 30/30 [00:00<00:00, 56.18it/s][A100%|██████████| 30/30 [00:00<00:00, 56.37it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 63.04it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 59.40it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 58.46it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 57.95it/s][A100%|██████████| 30/30 [00:00<00:00, 58.41it/s]
+Seed-VC Spanish resume:  99%|█████████▊| 493/500 [04:46<00:22,  3.21s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.11799489346228892
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 20%|██        | 6/30 [00:00<00:00, 59.75it/s][A
+ 40%|████      | 12/30 [00:00<00:00, 55.45it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 55.51it/s][A
+ 80%|████████  | 24/30 [00:00<00:00, 55.80it/s][A
+100%|██████████| 30/30 [00:00<00:00, 55.93it/s][A100%|██████████| 30/30 [00:00<00:00, 56.01it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 62.20it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 58.44it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 57.45it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 56.87it/s][A100%|██████████| 30/30 [00:00<00:00, 57.42it/s]
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 63.30it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 59.67it/s][A
+ 67%|██████▋   | 20/30 [00:00<00:00, 58.66it/s][A
+ 87%|████████▋ | 26/30 [00:00<00:00, 58.15it/s][A100%|██████████| 30/30 [00:00<00:00, 58.62it/s]
+Seed-VC Spanish resume:  99%|█████████▉| 494/500 [04:50<00:20,  3.47s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.12436674428815883
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 66.25it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 63.59it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 63.98it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 64.15it/s][A100%|██████████| 30/30 [00:00<00:00, 64.22it/s]
+Seed-VC Spanish resume:  99%|█████████▉| 495/500 [04:53<00:16,  3.36s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.06327463347803462
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 136.47it/s][A
+ 97%|█████████▋| 29/30 [00:00<00:00, 142.67it/s][A100%|██████████| 30/30 [00:00<00:00, 141.91it/s]
+Seed-VC Spanish resume:  99%|█████████▉| 496/500 [04:56<00:12,  3.11s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.06761075620932028
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 30%|███       | 9/30 [00:00<00:00, 84.49it/s][A
+ 60%|██████    | 18/30 [00:00<00:00, 82.56it/s][A
+ 90%|█████████ | 27/30 [00:00<00:00, 83.68it/s][A100%|██████████| 30/30 [00:00<00:00, 83.69it/s]
+Seed-VC Spanish resume:  99%|█████████▉| 497/500 [04:59<00:09,  3.00s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.05153195845689309
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+max value is  tensor(1.0077, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 27%|██▋       | 8/30 [00:00<00:00, 69.36it/s][A
+ 50%|█████     | 15/30 [00:00<00:00, 67.90it/s][A
+ 73%|███████▎  | 22/30 [00:00<00:00, 68.33it/s][A
+ 97%|█████████▋| 29/30 [00:00<00:00, 68.52it/s][A100%|██████████| 30/30 [00:00<00:00, 68.48it/s]
+Seed-VC Spanish resume: 100%|█████████▉| 498/500 [05:02<00:06,  3.01s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.03898613486405897
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+min value is  tensor(-1.0474, device='cuda:0')
+max value is  tensor(1.0396, device='cuda:0')
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 65.17it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 61.64it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 62.01it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 62.43it/s][A100%|██████████| 30/30 [00:00<00:00, 62.52it/s]
+Seed-VC Spanish resume: 100%|█████████▉| 499/500 [05:05<00:03,  3.01s/it]It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+It is strongly recommended to pass the `sampling_rate` argument to this function. Failing to do so can result in silent errors that might be hard to debug.
+RTF: 0.0787822206959475
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.f0_embedder.weight', 'estimator.input_pos'}
+cfm loaded
+length_regulator loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+
+  0%|          | 0/30 [00:00<?, ?it/s][A
+ 23%|██▎       | 7/30 [00:00<00:00, 66.93it/s][A
+ 47%|████▋     | 14/30 [00:00<00:00, 65.90it/s][A
+ 70%|███████   | 21/30 [00:00<00:00, 65.65it/s][A
+ 93%|█████████▎| 28/30 [00:00<00:00, 65.49it/s][A100%|██████████| 30/30 [00:00<00:00, 65.65it/s]
+Seed-VC Spanish resume: 100%|██████████| 500/500 [05:08<00:00,  3.00s/it]Seed-VC Spanish resume: 100%|██████████| 500/500 [05:08<00:00,  1.62it/s]
+RTF: 0.05070919087003978
+
+==================================================
+✓ Resumed: 97 new, 0 failed
+Total Spanish: 500
+Total English: 500

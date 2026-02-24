@@ -1,0 +1,16 @@
+{
+  "model_path": "/home/sharma/DeepSingDetect/unified_deepfake_detector/checkpoints/unified_3branch_speech_FINAL/best_stage2_3branch.pth",
+  "manifest_path": "detection/splits/test_manifest.csv",
+  "split": "test",
+  "total_samples": 2070,
+  "overall": {
+    "EER": 0.35378787878787876,
+    "AUC": 0.6995286195286196,
+    "Accuracy": 0.6478260869565218,
+    "Precision": 0.9756653992395438,
+    "Recall": 0.647979797979798,
+    "F1": 0.7787556904400607,
+    "Threshold": 0.988454282283783
+  },
+  "per_dataset": {}
+}

@@ -1,0 +1,339 @@
+#!/usr/bin/env python3
+"""
+Evaluate multiple deepfake detectors on TTS_Dataset_2026
+Supports: AASIST, RawNet2, Wav2Vec2-AASIST
+"""
+import os
+import sys
+import json
+import torch
+import torchaudio
+import numpy as np
+import pandas as pd
+from pathlib import Path
+from tqdm import tqdm
+from sklearn.metrics import roc_curve, auc, accuracy_score, f1_score
+import argparse
+
+# Add AASIST path
+sys.path.insert(0, "detection/models/aasist")
+
+def load_audio(path, target_sr=16000, max_len=64600):
+    """Load and preprocess audio for detection"""
+    try:
+        waveform, sr = torchaudio.load(path)
+        
+        # Resample if needed
+        if sr != target_sr:
+            waveform = torchaudio.transforms.Resample(sr, target_sr)(waveform)
+        
+        # Convert to mono
+        if waveform.shape[0] > 1:
+            waveform = torch.mean(waveform, dim=0, keepdim=True)
+        
+        # Pad or truncate
+        if waveform.shape[1] > max_len:
+            waveform = waveform[:, :max_len]
+        elif waveform.shape[1] < max_len:
+            waveform = torch.nn.functional.pad(waveform, (0, max_len - waveform.shape[1]))
+        
+        return waveform.squeeze(0)
+    except Exception as e:
+        return None
+
+def compute_metrics(labels, scores):
+    """Compute EER, AUC, and other metrics"""
+    if len(labels) == 0 or len(set(labels)) < 2:
+        return {"EER": 1.0, "AUC": 0.5, "Accuracy": 0.0, "F1": 0.0}
+    
+    fpr, tpr, thresholds = roc_curve(labels, scores, pos_label=1)
+    fnr = 1 - tpr
+    eer_idx = np.nanargmin(np.abs(fpr - fnr))
+    eer = (fpr[eer_idx] + fnr[eer_idx]) / 2
+    
+    try:
+        auc_score = auc(fpr, tpr)
+    except:
+        auc_score = 0.5
+    
+    # Predictions at EER threshold
+    threshold = thresholds[eer_idx]
+    preds = [1 if s >= threshold else 0 for s in scores]
+    
+    return {
+        "EER": float(eer),
+        "AUC": float(auc_score),
+        "Accuracy": float(accuracy_score(labels, preds)),
+        "F1": float(f1_score(labels, preds, zero_division=0)),
+        "Threshold": float(threshold)
+    }
+
+# ============ AASIST ============
+def load_aasist(weights_path, device):
+    """Load AASIST model"""
+    from models.AASIST import Model as AASIST
+    
+    model = AASIST({
+        "architecture": "AASIST",
+        "nb_samp": 64600,
+        "first_conv": 128,
+        "filts": [70, [1, 32], [32, 32], [32, 64], [64, 64]],
+        "gat_dims": [64, 32],
+        "pool_ratios": [0.5, 0.7, 0.5, 0.5],
+        "temperatures": [2.0, 2.0, 100.0, 100.0]
+    })
+    
+    model.load_state_dict(torch.load(weights_path, map_location=device))
+    model.to(device)
+    model.eval()
+    return model
+
+def eval_aasist(model, audio, device):
+    """Get AASIST prediction score"""
+    with torch.no_grad():
+        audio = audio.unsqueeze(0).to(device)
+        _, output = model(audio)
+        # Output is [batch, 2] - softmax and get spoof probability
+        probs = torch.softmax(output, dim=1)
+        spoof_score = probs[0, 1].item()  # Index 1 is spoof
+    return spoof_score
+
+# ============ RawNet2 ============
+def load_rawnet2(weights_path, device):
+    """Load RawNet2 model"""
+    from models.RawNet2Spoof import RawNet
+    
+    model = RawNet({
+        "nb_samp": 64600,
+        "first_conv": 1024,
+        "in_channels": 1,
+        "filts": [20, [20, 20], [20, 128], [128, 128]],
+        "blocks": [2, 4],
+        "nb_fc_node": 1024,
+        "gru_node": 1024,
+        "nb_gru_layer": 3,
+        "nb_classes": 2
+    }, device)
+    
+    model.load_state_dict(torch.load(weights_path, map_location=device))
+    model.to(device)
+    model.eval()
+    return model
+
+def eval_rawnet2(model, audio, device):
+    """Get RawNet2 prediction score"""
+    with torch.no_grad():
+        audio = audio.unsqueeze(0).unsqueeze(0).to(device)  # [1, 1, samples]
+        output = model(audio)
+        probs = torch.softmax(output, dim=1)
+        spoof_score = probs[0, 1].item()
+    return spoof_score
+
+# ============ Wav2Vec2-AASIST ============
+def load_wav2vec2_aasist(device):
+    """Load Wav2Vec2-based detector"""
+    from transformers import Wav2Vec2ForSequenceClassification, Wav2Vec2FeatureExtractor
+    
+    # Use a pretrained model from HuggingFace
+    model_name = "Heem2/Wav2Vec2-AASIST"
+    
+    try:
+        model = Wav2Vec2ForSequenceClassification.from_pretrained(model_name)
+        processor = Wav2Vec2FeatureExtractor.from_pretrained(model_name)
+        model.to(device)
+        model.eval()
+        return model, processor
+    except Exception as e:
+        print(f"Could not load Wav2Vec2-AASIST: {e}")
+        print("Trying alternative model...")
+        
+        # Alternative: use base wav2vec2 with custom head
+        model_name = "facebook/wav2vec2-base"
+        model = Wav2Vec2ForSequenceClassification.from_pretrained(
+            model_name, 
+            num_labels=2,
+            ignore_mismatched_sizes=True
+        )
+        processor = Wav2Vec2FeatureExtractor.from_pretrained(model_name)
+        model.to(device)
+        model.eval()
+        return model, processor
+
+def eval_wav2vec2(model, processor, audio, device):
+    """Get Wav2Vec2 prediction score"""
+    with torch.no_grad():
+        inputs = processor(
+            audio.numpy(), 
+            sampling_rate=16000, 
+            return_tensors="pt",
+            padding=True
+        )
+        inputs = {k: v.to(device) for k, v in inputs.items()}
+        outputs = model(**inputs)
+        probs = torch.softmax(outputs.logits, dim=1)
+        spoof_score = probs[0, 1].item()
+    return spoof_score
+
+# ============ Main Evaluation ============
+def evaluate_detector(detector_name, model_info, test_manifest, device, output_dir):
+    """Evaluate a single detector on the test set"""
+    print(f"\n{'='*60}")
+    print(f"Evaluating: {detector_name}")
+    print(f"{'='*60}")
+    
+    # Load test data
+    df = pd.read_csv(test_manifest)
+    label_map = {'real': 0, 'fake': 1}
+    
+    results = []
+    
+    for idx, row in tqdm(df.iterrows(), total=len(df), desc=detector_name):
+        path = row['path']
+        label = label_map.get(row['label'], 1)
+        method = row.get('dataset', 'unknown')
+        augmentation = row.get('augmentation', 'none')
+        
+        # Load audio
+        audio = load_audio(path)
+        if audio is None:
+            continue
+        
+        # Get prediction based on detector type
+        try:
+            if detector_name == "AASIST":
+                score = eval_aasist(model_info, audio, device)
+            elif detector_name == "RawNet2":
+                score = eval_rawnet2(model_info, audio, device)
+            elif detector_name == "Wav2Vec2-AASIST":
+                model, processor = model_info
+                score = eval_wav2vec2(model, processor, audio, device)
+            else:
+                continue
+                
+            results.append({
+                "label": label,
+                "score": score,
+                "method": method,
+                "augmentation": augmentation
+            })
+        except Exception as e:
+            continue
+    
+    # Compute metrics
+    df_results = pd.DataFrame(results)
+    
+    print(f"\n[OVERALL] ({len(df_results)} samples)")
+    overall = compute_metrics(df_results['label'].tolist(), df_results['score'].tolist())
+    print(f"  EER:      {overall['EER']*100:.2f}%")
+    print(f"  AUC:      {overall['AUC']:.4f}")
+    print(f"  Accuracy: {overall['Accuracy']*100:.2f}%")
+    
+    # Per-method breakdown
+    print(f"\n[PER TTS METHOD]")
+    per_method = {}
+    for method in sorted(df_results['method'].unique()):
+        sub = df_results[df_results['method'] == method]
+        if len(sub['label'].unique()) < 2:
+            continue
+        m = compute_metrics(sub['label'].tolist(), sub['score'].tolist())
+        per_method[method] = m
+        print(f"  {method:<15}: EER={m['EER']*100:.2f}%")
+    
+    # Per-augmentation breakdown (for original vs augmented)
+    print(f"\n[ORIGINAL vs AUGMENTED]")
+    orig = df_results[df_results['augmentation'] == 'none']
+    aug = df_results[df_results['augmentation'] != 'none']
+    
+    if len(orig) > 0 and len(orig['label'].unique()) >= 2:
+        m = compute_metrics(orig['label'].tolist(), orig['score'].tolist())
+        print(f"  Original:   EER={m['EER']*100:.2f}% ({len(orig)} samples)")
+    
+    if len(aug) > 0 and len(aug['label'].unique()) >= 2:
+        m = compute_metrics(aug['label'].tolist(), aug['score'].tolist())
+        print(f"  Augmented:  EER={m['EER']*100:.2f}% ({len(aug)} samples)")
+    
+    # Save results
+    os.makedirs(output_dir, exist_ok=True)
+    output_file = os.path.join(output_dir, f"{detector_name.lower().replace('-', '_')}_results.json")
+    
+    summary = {
+        "detector": detector_name,
+        "total_samples": len(df_results),
+        "overall": overall,
+        "per_method": per_method
+    }
+    
+    with open(output_file, 'w') as f:
+        json.dump(summary, f, indent=2)
+    
+    print(f"\n✓ Results saved to: {output_file}")
+    
+    return overall
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--detector", type=str, default="all", 
+                        choices=["all", "aasist", "rawnet2", "wav2vec2"])
+    parser.add_argument("--manifest", type=str, default="detection/splits/test_manifest.csv")
+    parser.add_argument("--output", type=str, default="detection/results")
+    args = parser.parse_args()
+    
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    print(f"Using device: {device}")
+    
+    results_summary = {}
+    
+    # Evaluate AASIST
+    if args.detector in ["all", "aasist"]:
+        try:
+            weights_path = "detection/models/aasist/models/weights/AASIST.pth"
+            model = load_aasist(weights_path, device)
+            metrics = evaluate_detector("AASIST", model, args.manifest, device, args.output)
+            results_summary["AASIST"] = metrics
+            del model
+            torch.cuda.empty_cache()
+        except Exception as e:
+            print(f"AASIST evaluation failed: {e}")
+    
+    # Evaluate RawNet2 (if weights available)
+    if args.detector in ["all", "rawnet2"]:
+        try:
+            # Check if RawNet2 weights exist
+            rawnet_weights = "detection/models/aasist/models/weights/RawNet2.pth"
+            if os.path.exists(rawnet_weights):
+                model = load_rawnet2(rawnet_weights, device)
+                metrics = evaluate_detector("RawNet2", model, args.manifest, device, args.output)
+                results_summary["RawNet2"] = metrics
+                del model
+                torch.cuda.empty_cache()
+            else:
+                print("RawNet2 weights not found, skipping...")
+        except Exception as e:
+            print(f"RawNet2 evaluation failed: {e}")
+    
+    # Evaluate Wav2Vec2-AASIST
+    if args.detector in ["all", "wav2vec2"]:
+        try:
+            model_info = load_wav2vec2_aasist(device)
+            metrics = evaluate_detector("Wav2Vec2-AASIST", model_info, args.manifest, device, args.output)
+            results_summary["Wav2Vec2-AASIST"] = metrics
+            del model_info
+            torch.cuda.empty_cache()
+        except Exception as e:
+            print(f"Wav2Vec2-AASIST evaluation failed: {e}")
+    
+    # Print final summary
+    print("\n" + "="*60)
+    print("FINAL SUMMARY: TTS_Dataset_2026 Detection Results")
+    print("="*60)
+    print(f"{'Detector':<20} {'EER':>10} {'AUC':>10}")
+    print("-"*40)
+    for name, m in results_summary.items():
+        print(f"{name:<20} {m['EER']*100:>9.2f}% {m['AUC']:>10.4f}")
+    
+    # Save combined summary
+    with open(os.path.join(args.output, "all_detectors_summary.json"), 'w') as f:
+        json.dump(results_summary, f, indent=2)
+
+if __name__ == "__main__":
+    main()

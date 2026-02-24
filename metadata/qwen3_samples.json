@@ -1,0 +1,4002 @@
+[
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 1,
+    "text": "Please call Stella and ask her to bring these things with her from the store.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_001.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 2,
+    "text": "The quick brown fox jumps over the lazy dog near the riverbank.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/fixed/fixed_002.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 3,
+    "text": "She had your dark suit in greasy wash water all year long.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_003.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 4,
+    "text": "The rainbow is a division of white light into many beautiful colors.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/fixed/fixed_004.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 5,
+    "text": "When the sunlight strikes raindrops in the air, they act as a prism.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/fixed/fixed_005.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 6,
+    "text": "People look but they do not see the beauty around them every day.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/fixed/fixed_006.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 7,
+    "text": "We all know that a proper education is the key to success in life.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/fixed/fixed_007.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 8,
+    "text": "The technology sector continues to grow at an unprecedented rate this year.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/fixed/fixed_008.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 9,
+    "text": "Artificial intelligence is transforming how we interact with computers daily.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/fixed/fixed_009.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 10,
+    "text": "Many scientists believe that climate change poses a serious threat to humanity.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_010.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 11,
+    "text": "The stock market showed significant gains following the economic report release.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/fixed/fixed_011.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 12,
+    "text": "Healthcare workers deserve recognition for their dedication during difficult times.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_012.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 13,
+    "text": "Musicians often spend years perfecting their craft before achieving recognition.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/fixed/fixed_013.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 14,
+    "text": "The ancient ruins tell stories of civilizations that flourished long ago.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/fixed/fixed_014.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 15,
+    "text": "Fresh vegetables from the local market taste better than imported produce.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/fixed/fixed_015.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 16,
+    "text": "Children learn best when education is combined with creative play activities.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/fixed/fixed_016.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 17,
+    "text": "The mountain peaks were covered with snow even in the summer months.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/fixed/fixed_017.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 18,
+    "text": "Digital photography has revolutionized how we capture and share our memories.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/fixed/fixed_018.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 19,
+    "text": "Public transportation systems help reduce traffic congestion in urban areas.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_019.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 20,
+    "text": "The chef prepared an exquisite meal using only locally sourced ingredients.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/fixed/fixed_020.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 21,
+    "text": "Space exploration continues to reveal mysteries about our vast universe.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_021.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 22,
+    "text": "Regular exercise combined with proper nutrition leads to better health outcomes.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/fixed/fixed_022.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 23,
+    "text": "The library contains thousands of books spanning every subject imaginable.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/fixed/fixed_023.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 24,
+    "text": "Renewable energy sources are becoming more affordable and widely available.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/fixed/fixed_024.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 25,
+    "text": "The concert hall was filled with enthusiastic fans awaiting the performance.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/fixed/fixed_025.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 26,
+    "text": "Small businesses are the backbone of many local community economies.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/fixed/fixed_026.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 27,
+    "text": "The documentary film shed light on important environmental conservation issues.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/fixed/fixed_027.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 28,
+    "text": "Professional athletes train intensively to maintain their competitive edge always.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_028.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 29,
+    "text": "Modern architecture blends functionality with innovative aesthetic design principles.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/fixed/fixed_029.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 30,
+    "text": "The research team published groundbreaking findings in a prestigious scientific journal.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_030.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 31,
+    "text": "International cooperation is essential for addressing global challenges effectively.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/fixed/fixed_031.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 32,
+    "text": "The vintage car collection attracted enthusiasts from around the entire world.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/fixed/fixed_032.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 33,
+    "text": "Quality customer service builds lasting relationships between businesses and clients.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/fixed/fixed_033.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 34,
+    "text": "The theatrical production received standing ovations from the captivated audience.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/fixed/fixed_034.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 35,
+    "text": "Sustainable farming practices help preserve soil health for future generations.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/fixed/fixed_035.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 36,
+    "text": "The podcast series explores fascinating stories from history and modern culture.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/fixed/fixed_036.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 37,
+    "text": "Urban planners are designing cities that prioritize pedestrian and cyclist safety.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_037.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 38,
+    "text": "The symphony orchestra performed classical masterpieces with exceptional precision tonight.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/fixed/fixed_038.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 39,
+    "text": "Volunteers dedicated countless hours to supporting their local community programs.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_039.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 40,
+    "text": "The breakthrough medication offers hope to patients with previously untreatable conditions.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/fixed/fixed_040.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 41,
+    "text": "Social media platforms have changed how people communicate and share information.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/fixed/fixed_041.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 42,
+    "text": "The wildlife sanctuary provides refuge for endangered species facing habitat loss.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/fixed/fixed_042.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 43,
+    "text": "Culinary traditions are passed down through generations preserving cultural heritage.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/fixed/fixed_043.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 44,
+    "text": "The marathon runners pushed through exhaustion to reach the finish line.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/fixed/fixed_044.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 45,
+    "text": "Innovative startups are disrupting traditional industries with new business models.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/fixed/fixed_045.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 46,
+    "text": "The art exhibition showcased works from both emerging and established artists.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_046.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 47,
+    "text": "Financial literacy education helps young people make better money decisions.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/fixed/fixed_047.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 48,
+    "text": "The coral reefs support diverse marine ecosystems that need our protection.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_048.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 49,
+    "text": "Remote work arrangements have become increasingly common in many industries today.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/fixed/fixed_049.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 50,
+    "text": "The historical novel brings past events to life through compelling storytelling.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/fixed/fixed_050.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 51,
+    "text": "Electric vehicles are gaining popularity as battery technology continues improving.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/fixed/fixed_051.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 52,
+    "text": "The debate tournament challenged students to think critically and argue persuasively.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/fixed/fixed_052.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 53,
+    "text": "Meditation and mindfulness practices can reduce stress and improve mental clarity.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/fixed/fixed_053.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 54,
+    "text": "The software update includes several security patches and new features.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/fixed/fixed_054.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 55,
+    "text": "Community gardens bring neighbors together while providing fresh local produce.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_055.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 56,
+    "text": "The investigative report uncovered important information about corporate practices.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/fixed/fixed_056.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 57,
+    "text": "Professional development opportunities help employees advance in their careers.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_057.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 58,
+    "text": "The nature trail winds through forests and meadows offering scenic views.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/fixed/fixed_058.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 59,
+    "text": "Cybersecurity measures are essential for protecting sensitive personal data online.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/fixed/fixed_059.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 60,
+    "text": "The cooking class taught participants techniques from various world cuisines.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/fixed/fixed_060.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 61,
+    "text": "Public art installations transform ordinary spaces into vibrant cultural experiences.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/fixed/fixed_061.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 62,
+    "text": "The scholarship program supports talented students from disadvantaged backgrounds.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/fixed/fixed_062.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 63,
+    "text": "Streaming services have changed how people consume entertainment media content.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/fixed/fixed_063.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 64,
+    "text": "The emergency response team arrived quickly to assist those in need.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_064.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 65,
+    "text": "Genetic research is advancing our understanding of inherited diseases significantly.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/fixed/fixed_065.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 66,
+    "text": "The book club meets monthly to discuss selected literary works together.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_066.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 67,
+    "text": "Affordable housing initiatives aim to address growing urban accommodation challenges.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/fixed/fixed_067.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 68,
+    "text": "The science fair projects demonstrated creativity and scientific thinking skills.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/fixed/fixed_068.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 69,
+    "text": "Mental health awareness campaigns help reduce stigma surrounding psychological issues.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/fixed/fixed_069.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 70,
+    "text": "The trade agreement will boost economic cooperation between the participating nations.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/fixed/fixed_070.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 71,
+    "text": "Organic farming methods avoid synthetic pesticides and chemical fertilizers entirely.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/fixed/fixed_071.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 72,
+    "text": "The graduation ceremony celebrated the achievements of the graduating class.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/fixed/fixed_072.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 73,
+    "text": "Wearable technology devices help people monitor their fitness and health.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_073.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 74,
+    "text": "The restoration project preserved the historic building for future generations.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/fixed/fixed_074.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 75,
+    "text": "Digital currencies are changing how people think about money and transactions.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_075.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 76,
+    "text": "The volunteer firefighters risk their lives to protect community members.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/fixed/fixed_076.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 77,
+    "text": "Inclusive education ensures all students have equal learning opportunities.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/fixed/fixed_077.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 78,
+    "text": "The film festival showcases independent movies from talented emerging directors.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/fixed/fixed_078.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 79,
+    "text": "Preventive healthcare measures can significantly reduce long term medical costs.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/fixed/fixed_079.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 80,
+    "text": "The robotics competition challenged teams to build innovative automated machines.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/fixed/fixed_080.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 81,
+    "text": "Local journalism plays a vital role in keeping communities informed.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/fixed/fixed_081.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 82,
+    "text": "The renewable energy project will provide clean power to thousands.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_082.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 83,
+    "text": "Biodiversity conservation efforts protect ecosystems and the species within them.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/fixed/fixed_083.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 84,
+    "text": "The mentorship program connects experienced professionals with aspiring newcomers.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_084.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 85,
+    "text": "Virtual reality technology creates immersive experiences for entertainment and training.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/fixed/fixed_085.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 86,
+    "text": "The farmers market offers fresh seasonal produce directly from local growers.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/fixed/fixed_086.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 87,
+    "text": "Childhood vaccination programs have dramatically reduced the spread of diseases.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/fixed/fixed_087.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 88,
+    "text": "The architectural landmark has become a popular tourist destination worldwide.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/fixed/fixed_088.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 89,
+    "text": "Online learning platforms make education accessible to people everywhere.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/fixed/fixed_089.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 90,
+    "text": "The humanitarian organization provides aid to communities affected by disasters.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/fixed/fixed_090.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 91,
+    "text": "Precision agriculture techniques help farmers optimize crop yields sustainably.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_091.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 92,
+    "text": "The music festival attracts performers and audiences from around the world.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/fixed/fixed_092.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 93,
+    "text": "Data privacy regulations protect consumers from unauthorized information collection.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_093.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 94,
+    "text": "The startup incubator helps entrepreneurs develop their business ideas successfully.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/fixed/fixed_094.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 95,
+    "text": "Community theater productions provide opportunities for local performing artists.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/fixed/fixed_095.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 96,
+    "text": "The transportation infrastructure project will improve regional connectivity significantly.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/fixed/fixed_096.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 97,
+    "text": "Citizen science initiatives engage the public in meaningful research activities.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/fixed/fixed_097.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 98,
+    "text": "The wellness retreat offers programs focused on relaxation and rejuvenation.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/fixed/fixed_098.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 99,
+    "text": "Smart city technologies improve urban services and quality of life.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/fixed/fixed_099.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 100,
+    "text": "The archaeological discovery provided new insights into ancient human civilization.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/fixed/fixed_100.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 1,
+    "text": "The movie was much better than I expected it to be honestly.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_001.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 2,
+    "text": "Geothermal energy provides a reliable renewable power source in volcanic regions.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/random/random_002.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 3,
+    "text": "The app gamifies physical activity to encourage users to exercise more.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/random/random_003.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 4,
+    "text": "The documentary follows scientists studying climate change in Antarctica closely.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/random/random_004.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 5,
+    "text": "The grant program supports artists creating work that addresses social issues.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/random/random_005.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 6,
+    "text": "My grandmother always said that patience is the key to success.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/random/random_006.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 7,
+    "text": "Construction of the new hospital wing will begin in early spring.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/random/random_007.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 8,
+    "text": "Public transportation ridership has increased following the fare reduction policy.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/random/random_008.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 9,
+    "text": "Honey bees play a crucial role in pollinating food crops worldwide.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/random/random_009.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 10,
+    "text": "The mural depicts important moments in the neighborhood's immigrant history.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_010.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 11,
+    "text": "Medical researchers are developing vaccines for previously untreatable diseases now.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/random/random_011.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 12,
+    "text": "The novel explores themes of identity and belonging in modern society.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/random/random_012.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 13,
+    "text": "The scholarship covers tuition and living expenses for four academic years.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/random/random_013.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 14,
+    "text": "Online education enrollment has grown substantially over the past five years.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/random/random_014.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 15,
+    "text": "The farmers cooperative helps small producers access larger markets more easily.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/random/random_015.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 16,
+    "text": "The concert series features musicians performing in unusual venue locations monthly.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/random/random_016.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 17,
+    "text": "The garden was alive with colorful butterflies and buzzing honeybees.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/random/random_017.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 18,
+    "text": "The anthology features nature writing from authors across different generations.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/random/random_018.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 19,
+    "text": "Composting programs have diverted tons of organic waste from landfills annually.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_019.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 20,
+    "text": "Sleep studies have linked poor rest to various chronic health conditions.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/random/random_020.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 21,
+    "text": "The research project studies microbiomes in urban environments around the world.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/random/random_021.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 22,
+    "text": "The summit brought together leaders from over forty nations for discussions.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/random/random_022.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 23,
+    "text": "Environmental groups celebrated the passage of new conservation legislation.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/random/random_023.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 24,
+    "text": "The anthology collects poems responding to current events and social movements.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/random/random_024.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 25,
+    "text": "Childhood literacy programs have proven effective in improving academic outcomes.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/random/random_025.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 26,
+    "text": "The memoir chronicles three generations of a family's immigration experience.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/random/random_026.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 27,
+    "text": "Wildfires have burned over two million acres in the western states.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/random/random_027.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 28,
+    "text": "Floating solar panels are being installed on reservoirs to generate electricity.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_028.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 29,
+    "text": "Living shorelines use natural materials to protect coasts from erosion damage.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/random/random_029.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 30,
+    "text": "The chemical reaction produces heat as a byproduct of the process.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/random/random_030.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 31,
+    "text": "Farmers are adopting precision agriculture techniques to improve crop yields now.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/random/random_031.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 32,
+    "text": "The lighthouse beam cut through the thick fog guiding ships safely.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/random/random_032.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 33,
+    "text": "Food waste reduction programs have saved restaurants thousands of dollars annually.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/random/random_033.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 34,
+    "text": "The wetlands provide natural flood protection for surrounding communities effectively.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/random/random_034.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 35,
+    "text": "Youth mentorship programs have shown positive effects on academic achievement rates.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/random/random_035.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 36,
+    "text": "Bicycle sharing programs have reduced car traffic in urban centers significantly.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/random/random_036.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 37,
+    "text": "The jury deliberated for three days before reaching a unanimous verdict.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_037.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 38,
+    "text": "The warranty covers repairs for up to two years from purchase.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/random/random_038.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 39,
+    "text": "Urban tree planting initiatives aim to increase canopy coverage by twenty percent.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/random/random_039.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 40,
+    "text": "The telescope can detect objects billions of light years away from Earth.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/random/random_040.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 41,
+    "text": "Vertical farms can produce crops year round regardless of weather conditions.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/random/random_041.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 42,
+    "text": "Coral restoration projects are showing promising results in damaged reef areas.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/random/random_042.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 43,
+    "text": "The university received a major donation for its scholarship program.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/random/random_043.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 44,
+    "text": "The recipe calls for fresh ingredients from the local farmers market.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/random/random_044.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 45,
+    "text": "Coworking spaces provide flexible office solutions for freelancers and startups.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/random/random_045.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 46,
+    "text": "The technology company announced plans to open a new headquarters in Austin.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_046.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 47,
+    "text": "Waves crashed rhythmically against the rocky shoreline at sunset today.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/random/random_047.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 48,
+    "text": "Smart home devices can reduce energy consumption through automated controls easily.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/random/random_048.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 49,
+    "text": "The startup raised fifty million dollars in its latest funding round.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/random/random_049.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 50,
+    "text": "The research initiative studies how cities can become more resilient overall.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/random/random_050.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 51,
+    "text": "Pollinator gardens provide food sources for bees and butterflies in cities.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/random/random_051.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 52,
+    "text": "The archaeological dig uncovered pottery fragments dating back three thousand years.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/random/random_052.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 53,
+    "text": "Acoustic monitoring helps researchers track whale populations in ocean habitats.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/random/random_053.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 54,
+    "text": "The exhibition showcases inventions that changed the course of human history.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/random/random_054.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 55,
+    "text": "Language preservation efforts aim to document endangered indigenous languages thoroughly.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_055.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 56,
+    "text": "Telemedicine services have made healthcare more accessible in rural areas now.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/random/random_056.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 57,
+    "text": "The clinical trial showed significant improvement in patients receiving treatment.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/random/random_057.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 58,
+    "text": "Pop up markets give small businesses opportunities to reach new customers.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/random/random_058.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 59,
+    "text": "The research examines how urban design influences physical activity levels.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/random/random_059.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 60,
+    "text": "The fellowship provides funding for journalists investigating environmental issues thoroughly.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/random/random_060.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 61,
+    "text": "The documentary revealed surprising facts about ancient Egyptian civilization.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/random/random_061.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 62,
+    "text": "The startup developed an app that connects volunteers with local nonprofits.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/random/random_062.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 63,
+    "text": "Research suggests that reading fiction improves empathy and social understanding.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/random/random_063.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 64,
+    "text": "The nonprofit organization provides job training for formerly incarcerated individuals.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_064.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 65,
+    "text": "A gentle stream wound its way through the peaceful mountain valley.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/random/random_065.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 66,
+    "text": "The bridge connects two communities that were previously separated by water.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/random/random_066.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 67,
+    "text": "Weather forecasters predict temperatures will drop significantly this weekend.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/random/random_067.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 68,
+    "text": "The study found that green spaces improve mental health in urban residents.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/random/random_068.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 69,
+    "text": "Climate data indicates global temperatures have risen significantly since nineteen fifty.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/random/random_069.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 70,
+    "text": "The cookbook features recipes from the chef's grandmother's original collection.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/random/random_070.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 71,
+    "text": "Tool lending libraries allow residents to borrow equipment for home projects.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/random/random_071.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 72,
+    "text": "The podcast features conversations with scientists about their research journeys.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/random/random_072.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 73,
+    "text": "The photography exhibit captures daily life in communities across five continents.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_073.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 74,
+    "text": "Parklets have transformed parking spaces into small public gathering areas.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/random/random_074.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 75,
+    "text": "Let me know if you have any questions about the presentation.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/random/random_075.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 76,
+    "text": "The podcast interviews entrepreneurs about lessons learned from business failures.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/random/random_076.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 77,
+    "text": "The memoir reflects on lessons learned from decades of civil rights activism.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/random/random_077.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 78,
+    "text": "I think we should consider all the options before making a decision.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/random/random_078.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 79,
+    "text": "Little free libraries have spread to neighborhoods in cities worldwide now.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/random/random_079.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 80,
+    "text": "Bioswales filter stormwater runoff before it enters local waterways naturally.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/random/random_080.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 81,
+    "text": "Stars twinkled brilliantly in the clear night sky above the desert.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/random/random_081.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 82,
+    "text": "The planetarium show explains the formation of galaxies in the universe.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_082.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 83,
+    "text": "Time banks allow people to exchange services using hours as currency.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/random/random_083.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 84,
+    "text": "Water conservation efforts have reduced consumption by twenty percent this year.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/random/random_084.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 85,
+    "text": "Morning joggers filled the park paths despite the chilly weather today.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/random/random_085.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 86,
+    "text": "I believe everyone deserves access to quality education and healthcare.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/random/random_086.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 87,
+    "text": "Community policing initiatives have improved relationships between officers and residents.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/random/random_087.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 88,
+    "text": "The observatory offers public viewing nights during meteor shower events regularly.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/random/random_088.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 89,
+    "text": "The anthology collects short stories from award winning authors worldwide.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/random/random_089.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 90,
+    "text": "Wildlife corridors allow animals to move safely between fragmented habitat areas.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/random/random_090.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 91,
+    "text": "Microplastics have been found in drinking water sources around the world.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_091.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 92,
+    "text": "The ancient castle stood majestically on the cliff overlooking the sea.",
+    "speaker": "aiden",
+    "path": "generated/english/qwen3_tts/random/random_092.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 93,
+    "text": "Acoustic ecology research examines how soundscapes affect wildlife behavior patterns.",
+    "speaker": "dylan",
+    "path": "generated/english/qwen3_tts/random/random_093.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 94,
+    "text": "The fellowship supports teachers developing innovative approaches to STEM education.",
+    "speaker": "serena",
+    "path": "generated/english/qwen3_tts/random/random_094.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 95,
+    "text": "The abandoned factory has been converted into affordable housing units recently.",
+    "speaker": "vivian",
+    "path": "generated/english/qwen3_tts/random/random_095.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 96,
+    "text": "Historic preservation grants help property owners maintain architecturally significant buildings.",
+    "speaker": "eric",
+    "path": "generated/english/qwen3_tts/random/random_096.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 97,
+    "text": "The research center focuses on developing drought resistant crop varieties.",
+    "speaker": "sohee",
+    "path": "generated/english/qwen3_tts/random/random_097.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 98,
+    "text": "Learning a new language opens doors to understanding different perspectives.",
+    "speaker": "ono_anna",
+    "path": "generated/english/qwen3_tts/random/random_098.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 99,
+    "text": "Archaeological surveys revealed previously unknown structures beneath the ancient city.",
+    "speaker": "uncle_fu",
+    "path": "generated/english/qwen3_tts/random/random_099.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "english",
+    "type": "random",
+    "index": 100,
+    "text": "The athlete broke the world record by two tenths of a second.",
+    "speaker": "ryan",
+    "path": "generated/english/qwen3_tts/random/random_100.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 1,
+    "text": "Por favor llama a María y pídele que traiga estas cosas de la tienda.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_001.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 2,
+    "text": "El rápido zorro marrón salta sobre el perro perezoso cerca del río.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_002.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 3,
+    "text": "La tecnología está cambiando la forma en que vivimos y trabajamos.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_003.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 4,
+    "text": "Los científicos descubrieron nuevas especies en la selva amazónica recientemente.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_004.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 5,
+    "text": "La educación es fundamental para el desarrollo de cualquier sociedad moderna.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_005.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 6,
+    "text": "El cambio climático afecta a comunidades en todo el mundo cada día.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_006.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 7,
+    "text": "La música tradicional refleja la rica historia cultural de cada región.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_007.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 8,
+    "text": "Los estudiantes universitarios se preparan para enfrentar nuevos desafíos profesionales.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_008.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 9,
+    "text": "El sistema de salud necesita reformas para atender mejor a la población.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_009.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 10,
+    "text": "Las energías renovables son esenciales para un futuro más sostenible.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_010.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 11,
+    "text": "El arte contemporáneo desafía las convenciones establecidas de maneras interesantes.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_011.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 12,
+    "text": "Los agricultores trabajan arduamente para alimentar a millones de personas.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_012.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 13,
+    "text": "La literatura latinoamericana ha ganado reconocimiento internacional en décadas recientes.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_013.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 14,
+    "text": "El transporte público reduce la contaminación en las grandes ciudades.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_014.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 15,
+    "text": "Los deportistas entrenan durante años para competir en eventos internacionales.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_015.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 16,
+    "text": "La gastronomía española es reconocida mundialmente por su variedad y sabor.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_016.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 17,
+    "text": "Los avances médicos han aumentado significativamente la esperanza de vida.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_017.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 18,
+    "text": "El turismo sostenible protege los recursos naturales y culturales locales.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_018.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 19,
+    "text": "La democracia requiere la participación activa de todos los ciudadanos.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_019.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 20,
+    "text": "Los emprendedores crean empleos y estimulan la economía de sus comunidades.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_020.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 21,
+    "text": "El aprendizaje de idiomas abre puertas a nuevas oportunidades laborales.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_021.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 22,
+    "text": "La arquitectura moderna combina funcionalidad con diseño estético innovador.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_022.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 23,
+    "text": "Los derechos humanos deben ser respetados en todas las naciones del mundo.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_023.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 24,
+    "text": "El comercio electrónico ha transformado la manera de comprar productos.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_024.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 25,
+    "text": "La conservación de la biodiversidad es crucial para el equilibrio ecológico.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_025.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 26,
+    "text": "Los medios de comunicación informan sobre eventos importantes cada día.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_026.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 27,
+    "text": "La inteligencia artificial está revolucionando múltiples industrias actualmente.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_027.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 28,
+    "text": "El voluntariado fortalece los lazos comunitarios y ayuda a quienes necesitan.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_028.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 29,
+    "text": "La investigación científica busca soluciones a los problemas más urgentes.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_029.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 30,
+    "text": "El cine español ha producido películas aclamadas internacionalmente.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_030.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 31,
+    "text": "La igualdad de género es un objetivo fundamental para la sociedad.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_031.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 32,
+    "text": "Los museos preservan y exhiben tesoros culturales para futuras generaciones.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_032.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 33,
+    "text": "El desarrollo urbano debe considerar la calidad de vida de los habitantes.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_033.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 34,
+    "text": "La lectura estimula la imaginación y expande el conocimiento personal.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_034.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 35,
+    "text": "Los festivales culturales celebran las tradiciones y la diversidad regional.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_035.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 36,
+    "text": "La seguridad alimentaria es una preocupación global que requiere atención.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_036.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 37,
+    "text": "El periodismo independiente es vital para una sociedad bien informada.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_037.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 38,
+    "text": "Los parques nacionales protegen ecosistemas únicos y especies en peligro.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_038.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 39,
+    "text": "La cooperación internacional facilita el progreso en múltiples áreas importantes.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_039.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 40,
+    "text": "El teatro continúa siendo una forma de expresión artística muy valorada.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_040.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 41,
+    "text": "La salud mental merece la misma atención que la salud física.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_041.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 42,
+    "text": "Los mercados locales ofrecen productos frescos directamente de los productores.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_042.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 43,
+    "text": "La innovación tecnológica impulsa el crecimiento económico en todo el mundo.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_043.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 44,
+    "text": "El respeto por las diferencias culturales enriquece nuestra convivencia diaria.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_044.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 45,
+    "text": "Los programas educativos deben adaptarse a las necesidades del siglo actual.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_045.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 46,
+    "text": "La música clásica sigue emocionando a audiencias de todas las edades.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_046.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 47,
+    "text": "El reciclaje reduce el impacto ambiental de nuestro consumo diario.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_047.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 48,
+    "text": "Los servicios públicos son esenciales para el bienestar de la comunidad.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_048.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 49,
+    "text": "La fotografía captura momentos que permanecen en nuestra memoria para siempre.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_049.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 50,
+    "text": "El deporte fomenta valores como el trabajo en equipo y la disciplina.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_050.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 51,
+    "text": "La poesía expresa emociones profundas de maneras únicas y conmovedoras.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_051.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 52,
+    "text": "Los avances en telecomunicaciones conectan personas en diferentes continentes instantáneamente.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_052.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 53,
+    "text": "La agricultura orgánica produce alimentos sin químicos artificiales dañinos.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_053.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 54,
+    "text": "El ballet combina gracia física con expresión artística de forma hermosa.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_054.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 55,
+    "text": "Los programas sociales apoyan a familias en situaciones de vulnerabilidad.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_055.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 56,
+    "text": "La astronomía nos ayuda a comprender nuestro lugar en el universo.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_056.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 57,
+    "text": "El diseño gráfico comunica ideas visualmente de manera efectiva y atractiva.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_057.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 58,
+    "text": "Los bosques tropicales albergan una increíble diversidad de vida silvestre.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_058.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 59,
+    "text": "La radio sigue siendo un medio de comunicación importante en zonas rurales.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_059.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 60,
+    "text": "El yoga y la meditación promueven el bienestar físico y mental.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_060.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 61,
+    "text": "Los descubrimientos arqueológicos revelan secretos de civilizaciones antiguas perdidas.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_061.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 62,
+    "text": "La moda refleja cambios sociales y culturales a través del tiempo.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_062.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 63,
+    "text": "Los humedales son ecosistemas vitales que necesitan protección urgente ahora.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_063.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 64,
+    "text": "El ajedrez desarrolla habilidades de pensamiento estratégico y concentración mental.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_064.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 65,
+    "text": "La danza folklórica preserva tradiciones transmitidas de generación en generación.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_065.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 66,
+    "text": "Los observatorios astronómicos permiten estudiar objetos celestes distantes con precisión.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_066.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 67,
+    "text": "La cerámica artesanal representa técnicas heredadas durante miles de años.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_067.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 68,
+    "text": "El senderismo ofrece oportunidades para conectar con la naturaleza profundamente.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_068.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 69,
+    "text": "Los acuarios educan al público sobre la vida marina y su conservación.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_069.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 70,
+    "text": "La escultura transforma materiales simples en obras de arte extraordinarias.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_070.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 71,
+    "text": "Los jardines botánicos conservan especies vegetales de todo el planeta.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_071.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 72,
+    "text": "El periodismo de investigación destapa irregularidades que afectan al público.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_072.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 73,
+    "text": "La ópera combina música y drama en espectáculos verdaderamente grandiosos.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_073.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 74,
+    "text": "Los refugios de animales cuidan mascotas abandonadas buscando nuevos hogares.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_074.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 75,
+    "text": "La caligrafía es un arte que requiere paciencia y precisión constante.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_075.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 76,
+    "text": "El alpinismo desafía los límites físicos y mentales de los escaladores.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_076.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 77,
+    "text": "Los planetarios ofrecen experiencias educativas sobre el cosmos fascinantes para todos.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_077.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 78,
+    "text": "La orfebrería convierte metales preciosos en joyas de gran belleza artística.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_078.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 79,
+    "text": "El ciclismo urbano reduce la contaminación y mejora la salud personal.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_079.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 80,
+    "text": "Los santuarios naturales ofrecen refugio a especies amenazadas de extinción.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_080.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 81,
+    "text": "La ilustración infantil estimula la creatividad y el amor por la lectura.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_081.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 82,
+    "text": "El surf conecta a las personas con el poder del océano directamente.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_082.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 83,
+    "text": "Los archivos históricos preservan documentos importantes para la investigación académica.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_083.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 84,
+    "text": "La jardinería urbana transforma espacios grises en oasis verdes comunitarios.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_084.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 85,
+    "text": "El patinaje artístico combina atletismo con expresión artística sobre el hielo.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_085.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 86,
+    "text": "Los centros culturales promueven actividades artísticas accesibles para toda la comunidad.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_086.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 87,
+    "text": "La apicultura sostenible protege a las abejas y la polinización natural.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_087.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 88,
+    "text": "El origami transforma papel simple en figuras tridimensionales sorprendentes y bellas.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_088.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 89,
+    "text": "Los faros históricos guiaron navegantes durante siglos en costas peligrosas.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_089.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 90,
+    "text": "La viticultura produce vinos que reflejan el carácter único del terreno.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_090.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 91,
+    "text": "El kayak permite explorar ríos y costas desde una perspectiva única.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_091.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 92,
+    "text": "Los murales urbanos transforman paredes grises en galerías de arte público.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_092.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 93,
+    "text": "La ebanistería crea muebles funcionales que también son obras de arte.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_093.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 94,
+    "text": "El buceo revela mundos submarinos de increíble belleza y diversidad biológica.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_094.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 95,
+    "text": "Los mercados artesanales exhiben productos únicos hechos con dedicación y talento.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_095.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 96,
+    "text": "La equitación desarrolla conexiones profundas entre jinetes y sus caballos.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_096.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 97,
+    "text": "Los festivales gastronómicos celebran sabores tradicionales y creaciones culinarias innovadoras.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_097.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 98,
+    "text": "La navegación a vela enseña sobre el viento y las corrientes marinas.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_098.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 99,
+    "text": "Los talleres comunitarios transmiten oficios tradicionales a nuevas generaciones de artesanos.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_099.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 100,
+    "text": "La observación de aves conecta a las personas con la naturaleza silvestre.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/fixed/fixed_100.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 1,
+    "text": "El ayuntamiento aprobó nuevas regulaciones para el estacionamiento del centro ayer.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_001.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 2,
+    "text": "Los científicos descubrieron una alta concentración de minerales raros en las muestras.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/random/random_002.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 3,
+    "text": "La empresa tecnológica anunció planes para abrir una nueva sede en Madrid.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/random/random_003.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 4,
+    "text": "Los meteorólogos predicen que las temperaturas bajarán significativamente este fin de semana.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/random/random_004.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 5,
+    "text": "El equipo nacional aseguró una victoria decisiva en las finales del campeonato.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/random/random_005.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 6,
+    "text": "Los investigadores publicaron hallazgos que vinculan el ejercicio con mejor función cognitiva.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/random/random_006.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 7,
+    "text": "El teatro histórico será renovado a partir de la próxima primavera.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/random/random_007.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 8,
+    "text": "Los negocios locales reportaron mayores ventas durante el período de compras navideñas.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/random/random_008.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 9,
+    "text": "La universidad recibió una donación importante para su programa de becas.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/random/random_009.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 10,
+    "text": "Los grupos ambientalistas celebraron la aprobación de nueva legislación de conservación.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_010.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 11,
+    "text": "Creo que deberíamos considerar todas las opciones antes de tomar una decisión.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/random/random_011.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 12,
+    "text": "¿Alguna vez te has preguntado por qué el cielo parece azul durante el día?",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/random/random_012.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 13,
+    "text": "Lo mejor de viajar es experimentar diferentes culturas de primera mano.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/random/random_013.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 14,
+    "text": "Mi abuela siempre decía que la paciencia es la clave del éxito.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/random/random_014.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 15,
+    "text": "Parece que la tecnología está cambiando más rápido de lo que podemos adaptarnos.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/random/random_015.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 16,
+    "text": "La película fue mucho mejor de lo que esperaba honestamente.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/random/random_016.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 17,
+    "text": "A veces las soluciones más simples son las más efectivas disponibles.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/random/random_017.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 18,
+    "text": "Recuerdo cuando este vecindario se veía completamente diferente hace años.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/random/random_018.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 19,
+    "text": "La receta requiere ingredientes frescos del mercado de agricultores local.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_019.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 20,
+    "text": "Aprender un nuevo idioma abre puertas para entender diferentes perspectivas.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/random/random_020.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 21,
+    "text": "El antiguo castillo se alzaba majestuosamente sobre el acantilado frente al mar.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/random/random_021.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 22,
+    "text": "Las hojas de otoño pintaron el suelo del bosque en tonos dorados y carmesí.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/random/random_022.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 23,
+    "text": "El bullicioso mercado estaba lleno de vendedores ofreciendo especias exóticas.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/random/random_023.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 24,
+    "text": "Un arroyo tranquilo serpenteaba a través del pacífico valle montañoso.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/random/random_024.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 25,
+    "text": "El haz del faro atravesaba la espesa niebla guiando los barcos.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/random/random_025.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 26,
+    "text": "Las estrellas brillaban intensamente en el cielo nocturno sobre el desierto.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/random/random_026.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 27,
+    "text": "El aroma del pan recién horneado llenaba la acogedora cocina completamente.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/random/random_027.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 28,
+    "text": "Las olas rompían rítmicamente contra la costa rocosa al atardecer hoy.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_028.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 29,
+    "text": "El jardín estaba lleno de coloridas mariposas y abejas zumbando.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/random/random_029.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 30,
+    "text": "La nieve cubrió los tejados creando un pintoresco paisaje invernal.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/random/random_030.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 31,
+    "text": "La nueva actualización de software incluye características de seguridad mejoradas.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/random/random_031.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 32,
+    "text": "Los vehículos eléctricos se están volviendo más asequibles cada año.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/random/random_032.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 33,
+    "text": "El cerebro humano contiene aproximadamente ochenta y seis mil millones de neuronas.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/random/random_033.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 34,
+    "text": "Las fuentes de energía renovable ahora representan el treinta por ciento.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/random/random_034.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 35,
+    "text": "El telescopio puede detectar objetos a miles de millones de años luz.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/random/random_035.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 36,
+    "text": "Los algoritmos de inteligencia artificial aprenden patrones de grandes conjuntos de datos.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/random/random_036.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 37,
+    "text": "El medicamento debe tomarse dos veces al día con comida.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_037.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 38,
+    "text": "La computación en la nube permite a las empresas escalar operaciones.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/random/random_038.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 39,
+    "text": "La reacción química produce calor como subproducto del proceso.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/random/random_039.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 40,
+    "text": "La hidratación adecuada es esencial para mantener un rendimiento físico óptimo.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/random/random_040.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 41,
+    "text": "¿Qué harías si ganaras la lotería mañana por la mañana?",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/random/random_041.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 42,
+    "text": "La reunión ha sido reprogramada para las tres de la tarde.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/random/random_042.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 43,
+    "text": "Por favor recuerda enviar tu informe antes de la fecha límite.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/random/random_043.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 44,
+    "text": "¿Podrías explicar cómo funciona esta máquina en términos simples?",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/random/random_044.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 45,
+    "text": "La garantía cubre reparaciones por hasta dos años desde la compra.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/random/random_045.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 46,
+    "text": "Creo que todos merecen acceso a educación y atención médica de calidad.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_046.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 47,
+    "text": "El vuelo sale a las siete y media y llega a las diez.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/random/random_047.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 48,
+    "text": "¿Preferirías sentarte adentro o en la terraza al aire libre?",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/random/random_048.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 49,
+    "text": "Las instrucciones indican claramente que el montaje requiere dos personas.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/random/random_049.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 50,
+    "text": "Avísame si tienes alguna pregunta sobre la presentación por favor.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/random/random_050.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 51,
+    "text": "La tecnología está cambiando rápidamente en todo el mundo.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/random/random_051.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 52,
+    "text": "Me gustaría reservar una mesa para dos personas esta noche.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/random/random_052.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 53,
+    "text": "El cambio climático es uno de los mayores desafíos de nuestra era.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/random/random_053.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 54,
+    "text": "¿Podrías explicarme cómo funciona este sistema?",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/random/random_054.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 55,
+    "text": "La música clásica siempre me ayuda a concentrarme mejor.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_055.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 56,
+    "text": "Necesitamos encontrar soluciones sostenibles para el futuro.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/random/random_056.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 57,
+    "text": "El partido de fútbol terminó con un resultado sorprendente.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/random/random_057.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 58,
+    "text": "¿Cuánto tiempo tardará en llegar el paquete?",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/random/random_058.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 59,
+    "text": "La educación es fundamental para el desarrollo de la sociedad.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/random/random_059.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 60,
+    "text": "Este restaurante tiene la mejor comida italiana de la ciudad.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/random/random_060.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 61,
+    "text": "Los científicos han descubierto una nueva especie en el océano.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/random/random_061.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 62,
+    "text": "Me encantaría viajar a Japón el próximo año.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/random/random_062.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 63,
+    "text": "La inteligencia artificial está transformando muchas industrias.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/random/random_063.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 64,
+    "text": "¿Has visto las noticias sobre el nuevo descubrimiento?",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_064.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 65,
+    "text": "El libro que me recomendaste fue absolutamente fascinante.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/random/random_065.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 66,
+    "text": "Debemos trabajar juntos para lograr nuestros objetivos.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/random/random_066.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 67,
+    "text": "La economía global está experimentando cambios significativos.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/random/random_067.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 68,
+    "text": "¿Qué planes tienes para el fin de semana?",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/random/random_068.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 69,
+    "text": "El arte contemporáneo puede ser difícil de interpretar.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/random/random_069.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 70,
+    "text": "La salud mental es tan importante como la salud física.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/random/random_070.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 71,
+    "text": "Los avances médicos han mejorado la calidad de vida.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/random/random_071.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 72,
+    "text": "¿Puedes ayudarme con este proyecto tan pronto como sea posible?",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/random/random_072.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 73,
+    "text": "El transporte público necesita mejoras urgentes en esta ciudad.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_073.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 74,
+    "text": "La historia de España es rica y muy diversa.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/random/random_074.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 75,
+    "text": "Me sorprendió mucho la noticia que recibí esta mañana.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/random/random_075.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 76,
+    "text": "El ejercicio regular es esencial para mantenerse saludable.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/random/random_076.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 77,
+    "text": "¿Cuál es tu opinión sobre este tema tan controversial?",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/random/random_077.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 78,
+    "text": "La arquitectura moderna combina funcionalidad y estética.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/random/random_078.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 79,
+    "text": "Los jóvenes de hoy enfrentan desafíos únicos en su vida.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/random/random_079.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 80,
+    "text": "El cine español ha ganado reconocimiento internacional.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/random/random_080.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 81,
+    "text": "Necesito terminar este informe antes del viernes sin falta.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/random/random_081.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 82,
+    "text": "La gastronomía mexicana es patrimonio de la humanidad.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_082.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 83,
+    "text": "¿Dónde puedo encontrar información sobre este programa?",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/random/random_083.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 84,
+    "text": "El medio ambiente requiere nuestra atención inmediata.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/random/random_084.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 85,
+    "text": "Las redes sociales han cambiado la forma en que nos comunicamos.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/random/random_085.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 86,
+    "text": "El turismo es una industria muy importante para la economía.",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/random/random_086.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 87,
+    "text": "¿Crees que podremos resolver este problema juntos?",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/random/random_087.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 88,
+    "text": "La literatura latinoamericana tiene autores muy reconocidos.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/random/random_088.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 89,
+    "text": "El trabajo en equipo produce mejores resultados siempre.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/random/random_089.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 90,
+    "text": "La biodiversidad del planeta está en peligro grave.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/random/random_090.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 91,
+    "text": "¿Cuándo será la próxima reunión del equipo de trabajo?",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_091.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 92,
+    "text": "El aprendizaje de idiomas abre muchas puertas profesionales.",
+    "speaker": "aiden",
+    "path": "generated/spanish/qwen3_tts/random/random_092.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 93,
+    "text": "La innovación tecnológica impulsa el crecimiento económico mundial.",
+    "speaker": "dylan",
+    "path": "generated/spanish/qwen3_tts/random/random_093.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 94,
+    "text": "Los derechos humanos deben ser respetados universalmente.",
+    "speaker": "serena",
+    "path": "generated/spanish/qwen3_tts/random/random_094.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 95,
+    "text": "¿Has probado alguna vez la comida tradicional de Perú?",
+    "speaker": "vivian",
+    "path": "generated/spanish/qwen3_tts/random/random_095.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 96,
+    "text": "El sistema educativo necesita adaptarse a los nuevos tiempos.",
+    "speaker": "eric",
+    "path": "generated/spanish/qwen3_tts/random/random_096.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 97,
+    "text": "La música latina se ha popularizado en todo el mundo.",
+    "speaker": "sohee",
+    "path": "generated/spanish/qwen3_tts/random/random_097.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 98,
+    "text": "Debemos cuidar los recursos naturales para las futuras generaciones.",
+    "speaker": "ono_anna",
+    "path": "generated/spanish/qwen3_tts/random/random_098.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 99,
+    "text": "El comercio electrónico ha revolucionado las compras completamente.",
+    "speaker": "uncle_fu",
+    "path": "generated/spanish/qwen3_tts/random/random_099.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "qwen3_tts",
+    "language": "spanish",
+    "type": "random",
+    "index": 100,
+    "text": "La cooperación internacional es clave para resolver problemas globales.",
+    "speaker": "ryan",
+    "path": "generated/spanish/qwen3_tts/random/random_100.wav",
+    "sample_rate": 24000
+  }
+]

@@ -1,0 +1,842 @@
+[2026-02-19 16:31:00,965] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/lightning/fabric/__init__.py:41: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+2026-02-19 16:31:03,662 INFO input frame rate=25
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[1;31m2026-02-19 16:31:04.672699763 [E:onnxruntime:Default, provider_bridge_ort.cc:1744 TryGetProviderInfo_CUDA] /onnxruntime_src/onnxruntime/core/session/provider_bridge_ort.cc:1426 onnxruntime::Provider& onnxruntime::ProviderLibrary::Get() [ONNXRuntimeError] : 1 : FAIL : Failed to load library libonnxruntime_providers_cuda.so with error: libcudnn.so.8: cannot open shared object file: No such file or directory
+[m
+[0;93m2026-02-19 16:31:04.672711399 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:870 CreateExecutionProviderInstance] Failed to create CUDAExecutionProvider. Please reference https://onnxruntime.ai/docs/execution-providers/CUDA-ExecutionProvider.html#requirementsto ensure all dependencies are met.[m
+2026-02-19 16:31:05,241 DEBUG Starting new HTTPS connection (1): www.modelscope.cn:443
+2026-02-19 16:31:06,293 DEBUG https://www.modelscope.cn:443 "GET /api/v1/models/pengzhendong/wetext/revisions HTTP/1.1" 200 222
+2026-02-19 16:31:06,593 DEBUG https://www.modelscope.cn:443 "GET /api/v1/models/pengzhendong/wetext/repo/files?Revision=master&Recursive=True HTTP/1.1" 200 None
+2026-02-19 16:31:06,647 DEBUG Starting new HTTPS connection (1): www.modelscope.cn:443
+2026-02-19 16:31:07,637 DEBUG https://www.modelscope.cn:443 "GET /api/v1/models/pengzhendong/wetext/revisions HTTP/1.1" 200 222
+2026-02-19 16:31:07,947 DEBUG https://www.modelscope.cn:443 "GET /api/v1/models/pengzhendong/wetext/repo/files?Revision=master&Recursive=True HTTP/1.1" 200 None
+2026-02-19 16:31:08,011 INFO use wetext frontend
+Downloading Model to directory: /home/sharma/.cache/modelscope/hub/pengzhendong/wetext
+Downloading Model to directory: /home/sharma/.cache/modelscope/hub/pengzhendong/wetext
+✓ Model loaded, sample_rate=24000
+
+Generating fixed: 100 sentences
+CosyVoice3 ES fixed:   0%|          | 0/100 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:09,588 INFO synthesis text Por favor llama a María y pídele que traiga estas cosas de la tienda.
+/home/sharma/TTS_Dataset_2026/models/cosyvoice/cosyvoice/cli/model.py:103: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with self.llm_context, torch.cuda.amp.autocast(self.fp16 is True and hasattr(self.llm, 'vllm') is False):
+/home/sharma/TTS_Dataset_2026/models/cosyvoice/cosyvoice/cli/model.py:426: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(self.fp16):
+2026-02-19 16:31:11,085 INFO yield speech len 6.28, rtf 0.23835324178076092
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:   1%|          | 1/100 [00:01<03:00,  1.83s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:11,399 INFO synthesis text El rápido zorro marrón salta sobre el perro perezoso cerca del río.
+2026-02-19 16:31:12,916 INFO yield speech len 8.48, rtf 0.17888821520895326
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:   2%|▏         | 2/100 [00:03<02:59,  1.83s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:13,231 INFO synthesis text La tecnología está cambiando la forma en que vivimos y trabajamos.
+2026-02-19 16:31:13,539 INFO yield speech len 0.8, rtf 0.38516461849212646
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:   3%|▎         | 3/100 [00:04<02:04,  1.28s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:13,861 INFO synthesis text Los científicos descubrieron nuevas especies en la selva amazónica recientemente.
+2026-02-19 16:31:14,743 INFO yield speech len 4.68, rtf 0.18852908387143388
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:   4%|▍         | 4/100 [00:05<01:59,  1.25s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:15,071 INFO synthesis text La educación es fundamental para el desarrollo de cualquier sociedad moderna.
+2026-02-19 16:31:15,222 INFO yield speech len 0.08, rtf 1.890784502029419
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:   5%|▌         | 5/100 [00:05<01:32,  1.03it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:15,547 INFO synthesis text El cambio climático afecta a comunidades en todo el mundo cada día.
+2026-02-19 16:31:16,684 INFO yield speech len 6.36, rtf 0.17872711397566884
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:   6%|▌         | 6/100 [00:07<01:46,  1.14s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:16,998 INFO synthesis text La música tradicional refleja la rica historia cultural de cada región.
+2026-02-19 16:31:17,813 INFO yield speech len 3.92, rtf 0.2078784363610404
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:   7%|▋         | 7/100 [00:08<01:45,  1.14s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:18,127 INFO synthesis text Los estudiantes universitarios se preparan para enfrentar nuevos desafíos profesionales.
+2026-02-19 16:31:18,261 INFO yield speech len 0.08, rtf 1.668807864189148
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:   8%|▊         | 8/100 [00:09<01:24,  1.09it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:18,577 INFO synthesis text El sistema de salud necesita reformas para atender mejor a la población.
+2026-02-19 16:31:19,519 INFO yield speech len 5.12, rtf 0.18406687304377556
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:   9%|▉         | 9/100 [00:10<01:33,  1.02s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:19,850 INFO synthesis text Las energías renovables son esenciales para un futuro más sostenible.
+2026-02-19 16:31:21,477 INFO yield speech len 9.2, rtf 0.1767757923706718
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  10%|█         | 10/100 [00:12<01:58,  1.31s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:21,798 INFO synthesis text El arte contemporáneo desafía las convenciones establecidas de maneras interesantes.
+2026-02-19 16:31:22,844 INFO yield speech len 5.76, rtf 0.1814514398574829
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  11%|█         | 11/100 [00:13<01:58,  1.33s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:23,174 INFO synthesis text Los agricultores trabajan arduamente para alimentar a millones de personas.
+2026-02-19 16:31:24,036 INFO yield speech len 4.6, rtf 0.18742338470790698
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  12%|█▏        | 12/100 [00:14<01:53,  1.29s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:24,360 INFO synthesis text La literatura latinoamericana ha ganado reconocimiento internacional en décadas recientes.
+2026-02-19 16:31:26,628 INFO yield speech len 12.68, rtf 0.17885247991664177
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  13%|█▎        | 13/100 [00:17<02:26,  1.68s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:26,943 INFO synthesis text El transporte público reduce la contaminación en las grandes ciudades.
+2026-02-19 16:31:27,792 INFO yield speech len 4.44, rtf 0.1911750247886589
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  14%|█▍        | 14/100 [00:18<02:11,  1.53s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:28,108 INFO synthesis text Los deportistas entrenan durante años para competir en eventos internacionales.
+2026-02-19 16:31:29,261 INFO yield speech len 6.48, rtf 0.17797222108016778
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  15%|█▌        | 15/100 [00:20<02:08,  1.51s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:29,588 INFO synthesis text La gastronomía española es reconocida mundialmente por su variedad y sabor.
+2026-02-19 16:31:29,746 INFO yield speech len 0.12, rtf 1.3195315996805828
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  16%|█▌        | 16/100 [00:20<01:40,  1.20s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:30,060 INFO synthesis text Los avances médicos han aumentado significativamente la esperanza de vida.
+2026-02-19 16:31:30,869 INFO yield speech len 4.24, rtf 0.19096889585818883
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  17%|█▋        | 17/100 [00:21<01:37,  1.18s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:31,185 INFO synthesis text El turismo sostenible protege los recursos naturales y culturales locales.
+2026-02-19 16:31:33,288 INFO yield speech len 11.68, rtf 0.18010123135292366
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  18%|█▊        | 18/100 [00:24<02:07,  1.55s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:33,611 INFO synthesis text La democracia requiere la participación activa de todos los ciudadanos.
+2026-02-19 16:31:34,717 INFO yield speech len 6.16, rtf 0.17961650699764103
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  19%|█▉        | 19/100 [00:25<02:02,  1.51s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:35,048 INFO synthesis text Los emprendedores crean empleos y estimulan la economía de sus comunidades.
+2026-02-19 16:31:36,223 INFO yield speech len 6.48, rtf 0.18130036783807071
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  20%|██        | 20/100 [00:26<02:00,  1.51s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:36,539 INFO synthesis text El aprendizaje de idiomas abre puertas a nuevas oportunidades laborales.
+2026-02-19 16:31:36,682 INFO yield speech len 0.04, rtf 3.5913944244384766
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  21%|██        | 21/100 [00:27<01:34,  1.20s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:36,996 INFO synthesis text La arquitectura moderna combina funcionalidad con diseño estético innovador.
+2026-02-19 16:31:38,188 INFO yield speech len 6.6, rtf 0.18050146825385818
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  22%|██▏       | 22/100 [00:28<01:40,  1.29s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:38,514 INFO synthesis text Los derechos humanos deben ser respetados en todas las naciones del mundo.
+2026-02-19 16:31:38,640 INFO yield speech len 0.04, rtf 3.147691488265991
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  23%|██▎       | 23/100 [00:29<01:19,  1.04s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:38,966 INFO synthesis text El comercio electrónico ha transformado la manera de comprar productos.
+2026-02-19 16:31:39,295 INFO yield speech len 1.28, rtf 0.2576839178800583
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  24%|██▍       | 24/100 [00:30<01:10,  1.08it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:39,615 INFO synthesis text La conservación de la biodiversidad es crucial para el equilibrio ecológico.
+2026-02-19 16:31:39,741 INFO yield speech len 0.04, rtf 3.154546022415161
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  25%|██▌       | 25/100 [00:30<00:58,  1.28it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:40,059 INFO synthesis text Los medios de comunicación informan sobre eventos importantes cada día.
+2026-02-19 16:31:40,764 INFO yield speech len 3.6, rtf 0.1958984136581421
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  26%|██▌       | 26/100 [00:31<01:03,  1.17it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:41,078 INFO synthesis text La inteligencia artificial está revolucionando múltiples industrias actualmente.
+2026-02-19 16:31:41,204 INFO yield speech len 0.04, rtf 3.1499505043029785
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  27%|██▋       | 27/100 [00:31<00:53,  1.37it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:41,518 INFO synthesis text El voluntariado fortalece los lazos comunitarios y ayuda a quienes necesitan.
+2026-02-19 16:31:41,658 INFO yield speech len 0.12, rtf 1.1650681495666504
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  28%|██▊       | 28/100 [00:32<00:46,  1.55it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:41,971 INFO synthesis text La investigación científica busca soluciones a los problemas más urgentes.
+2026-02-19 16:31:42,105 INFO yield speech len 0.08, rtf 1.6740977764129639
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  29%|██▉       | 29/100 [00:32<00:41,  1.70it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:42,419 INFO synthesis text El cine español ha producido películas aclamadas internacionalmente.
+2026-02-19 16:31:43,105 INFO yield speech len 3.48, rtf 0.19728363245383077
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  30%|███       | 30/100 [00:33<00:49,  1.41it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:43,420 INFO synthesis text La igualdad de género es un objetivo fundamental para la sociedad.
+2026-02-19 16:31:43,546 INFO yield speech len 0.04, rtf 3.1616151332855225
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  31%|███       | 31/100 [00:34<00:43,  1.59it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:43,872 INFO synthesis text Los museos preservan y exhiben tesoros culturales para futuras generaciones.
+2026-02-19 16:31:43,999 INFO yield speech len 0.04, rtf 3.162252902984619
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  32%|███▏      | 32/100 [00:34<00:39,  1.73it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:44,312 INFO synthesis text El desarrollo urbano debe considerar la calidad de vida de los habitantes.
+2026-02-19 16:31:45,448 INFO yield speech len 5.92, rtf 0.1918270781233504
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  33%|███▎      | 33/100 [00:36<00:56,  1.19it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:45,763 INFO synthesis text La lectura estimula la imaginación y expande el conocimiento personal.
+2026-02-19 16:31:46,725 INFO yield speech len 5.28, rtf 0.1821854349338647
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  34%|███▍      | 34/100 [00:37<01:04,  1.03it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:47,039 INFO synthesis text Los festivales culturales celebran las tradiciones y la diversidad regional.
+2026-02-19 16:31:47,883 INFO yield speech len 4.6, rtf 0.1834094006082286
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  35%|███▌      | 35/100 [00:38<01:06,  1.03s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:48,210 INFO synthesis text La seguridad alimentaria es una preocupación global que requiere atención.
+2026-02-19 16:31:49,029 INFO yield speech len 4.32, rtf 0.18942836258146498
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  36%|███▌      | 36/100 [00:39<01:07,  1.06s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:49,344 INFO synthesis text El periodismo independiente es vital para una sociedad bien informada.
+2026-02-19 16:31:50,916 INFO yield speech len 8.84, rtf 0.17783407172466295
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  37%|███▋      | 37/100 [00:41<01:22,  1.31s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:51,243 INFO synthesis text Los parques nacionales protegen ecosistemas únicos y especies en peligro.
+2026-02-19 16:31:52,959 INFO yield speech len 9.36, rtf 0.1833351504089486
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  38%|███▊      | 38/100 [00:43<01:34,  1.53s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:53,274 INFO synthesis text La cooperación internacional facilita el progreso en múltiples áreas importantes.
+2026-02-19 16:31:53,408 INFO yield speech len 0.08, rtf 1.6785770654678345
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  39%|███▉      | 39/100 [00:44<01:13,  1.21s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:53,722 INFO synthesis text El teatro continúa siendo una forma de expresión artística muy valorada.
+2026-02-19 16:31:54,628 INFO yield speech len 4.76, rtf 0.1902454540509136
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  40%|████      | 40/100 [00:45<01:12,  1.21s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:54,958 INFO synthesis text La salud mental merece la misma atención que la salud física.
+2026-02-19 16:31:56,791 INFO yield speech len 10.32, rtf 0.17760326695996662
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  41%|████      | 41/100 [00:47<01:28,  1.49s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:57,101 INFO synthesis text Los mercados locales ofrecen productos frescos directamente de los productores.
+2026-02-19 16:31:58,025 INFO yield speech len 4.72, rtf 0.19585015410083836
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  42%|████▏     | 42/100 [00:48<01:22,  1.42s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:31:58,343 INFO synthesis text La innovación tecnológica impulsa el crecimiento económico en todo el mundo.
+2026-02-19 16:31:59,754 INFO yield speech len 8.0, rtf 0.17643290758132935
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  43%|████▎     | 43/100 [00:50<01:26,  1.51s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:00,069 INFO synthesis text El respeto por las diferencias culturales enriquece nuestra convivencia diaria.
+2026-02-19 16:32:01,420 INFO yield speech len 7.6, rtf 0.17768514783758868
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  44%|████▍     | 44/100 [00:52<01:27,  1.56s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:01,746 INFO synthesis text Los programas educativos deben adaptarse a las necesidades del siglo actual.
+2026-02-19 16:32:03,991 INFO yield speech len 12.76, rtf 0.17590739510276102
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  45%|████▌     | 45/100 [00:54<01:42,  1.86s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:04,302 INFO synthesis text La música clásica sigue emocionando a audiencias de todas las edades.
+2026-02-19 16:32:04,792 INFO yield speech len 2.28, rtf 0.21495024363199872
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  46%|████▌     | 46/100 [00:55<01:23,  1.54s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:05,107 INFO synthesis text El reciclaje reduce el impacto ambiental de nuestro consumo diario.
+2026-02-19 16:32:06,386 INFO yield speech len 7.04, rtf 0.18169209361076355
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  47%|████▋     | 47/100 [00:57<01:22,  1.56s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:06,717 INFO synthesis text Los servicios públicos son esenciales para el bienestar de la comunidad.
+2026-02-19 16:32:08,545 INFO yield speech len 10.36, rtf 0.17649980125279963
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  48%|████▊     | 48/100 [00:59<01:30,  1.74s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:08,856 INFO synthesis text La fotografía captura momentos que permanecen en nuestra memoria para siempre.
+2026-02-19 16:32:10,498 INFO yield speech len 9.36, rtf 0.17552380887871116
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  49%|████▉     | 49/100 [01:01<01:31,  1.80s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:10,813 INFO synthesis text El deporte fomenta valores como el trabajo en equipo y la disciplina.
+2026-02-19 16:32:11,844 INFO yield speech len 5.68, rtf 0.18138902288087658
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  50%|█████     | 50/100 [01:02<01:23,  1.67s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:12,161 INFO synthesis text La poesía expresa emociones profundas de maneras únicas y conmovedoras.
+2026-02-19 16:32:14,079 INFO yield speech len 10.8, rtf 0.17765504342538338
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  51%|█████     | 51/100 [01:04<01:29,  1.84s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:14,389 INFO synthesis text Los avances en telecomunicaciones conectan personas en diferentes continentes instantáneamente.
+2026-02-19 16:32:16,058 INFO yield speech len 9.44, rtf 0.17671458801980747
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  52%|█████▏    | 52/100 [01:06<01:30,  1.88s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:16,405 INFO synthesis text La agricultura orgánica produce alimentos sin químicos artificiales dañinos.
+2026-02-19 16:32:17,255 INFO yield speech len 4.52, rtf 0.18799072873275893
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  53%|█████▎    | 53/100 [01:07<01:18,  1.68s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:17,582 INFO synthesis text El ballet combina gracia física con expresión artística de forma hermosa.
+2026-02-19 16:32:18,722 INFO yield speech len 6.44, rtf 0.17703197757649866
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  54%|█████▍    | 54/100 [01:09<01:14,  1.61s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:19,037 INFO synthesis text Los programas sociales apoyan a familias en situaciones de vulnerabilidad.
+2026-02-19 16:32:19,170 INFO yield speech len 0.08, rtf 1.6717404127120972
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  55%|█████▌    | 55/100 [01:09<00:56,  1.26s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:19,484 INFO synthesis text La astronomía nos ayuda a comprender nuestro lugar en el universo.
+2026-02-19 16:32:20,875 INFO yield speech len 7.8, rtf 0.17826893390753332
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  56%|█████▌    | 56/100 [01:11<01:01,  1.40s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:21,190 INFO synthesis text El diseño gráfico comunica ideas visualmente de manera efectiva y atractiva.
+2026-02-19 16:32:22,531 INFO yield speech len 7.4, rtf 0.1813032176043536
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  57%|█████▋    | 57/100 [01:13<01:03,  1.47s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:22,845 INFO synthesis text Los bosques tropicales albergan una increíble diversidad de vida silvestre.
+2026-02-19 16:32:23,710 INFO yield speech len 4.4, rtf 0.1964095505801114
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  58%|█████▊    | 58/100 [01:14<00:58,  1.39s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:24,041 INFO synthesis text La radio sigue siendo un medio de comunicación importante en zonas rurales.
+2026-02-19 16:32:25,227 INFO yield speech len 6.68, rtf 0.1775112694608951
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  59%|█████▉    | 59/100 [01:15<00:58,  1.42s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:25,544 INFO synthesis text El yoga y la meditación promueven el bienestar físico y mental.
+2026-02-19 16:32:25,670 INFO yield speech len 0.04, rtf 3.159475326538086
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  60%|██████    | 60/100 [01:16<00:45,  1.13s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:25,984 INFO synthesis text Los descubrimientos arqueológicos revelan secretos de civilizaciones antiguas perdidas.
+2026-02-19 16:32:28,072 INFO yield speech len 11.52, rtf 0.18127960049443775
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  61%|██████    | 61/100 [01:18<00:58,  1.51s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:28,384 INFO synthesis text La moda refleja cambios sociales y culturales a través del tiempo.
+2026-02-19 16:32:28,518 INFO yield speech len 0.08, rtf 1.6756504774093628
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  62%|██████▏   | 62/100 [01:19<00:45,  1.19s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:28,844 INFO synthesis text Los humedales son ecosistemas vitales que necesitan protección urgente ahora.
+2026-02-19 16:32:29,601 INFO yield speech len 3.92, rtf 0.19322098517904476
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  63%|██████▎   | 63/100 [01:20<00:42,  1.16s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:29,922 INFO synthesis text El ajedrez desarrolla habilidades de pensamiento estratégico y concentración mental.
+2026-02-19 16:32:30,880 INFO yield speech len 5.2, rtf 0.18427784626300517
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  64%|██████▍   | 64/100 [01:21<00:43,  1.20s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:31,204 INFO synthesis text La danza folklórica preserva tradiciones transmitidas de generación en generación.
+2026-02-19 16:32:33,136 INFO yield speech len 10.88, rtf 0.17753331100239472
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  65%|██████▌   | 65/100 [01:23<00:52,  1.51s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:33,446 INFO synthesis text Los observatorios astronómicos permiten estudiar objetos celestes distantes con precisión.
+2026-02-19 16:32:35,987 INFO yield speech len 14.16, rtf 0.1794527816233662
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  66%|██████▌   | 66/100 [01:26<01:05,  1.92s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:36,304 INFO synthesis text La cerámica artesanal representa técnicas heredadas durante miles de años.
+2026-02-19 16:32:38,278 INFO yield speech len 11.32, rtf 0.17444562996234153
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  67%|██████▋   | 67/100 [01:29<01:06,  2.03s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:38,590 INFO synthesis text El senderismo ofrece oportunidades para conectar con la naturaleza profundamente.
+2026-02-19 16:32:38,724 INFO yield speech len 0.08, rtf 1.6714900732040405
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  68%|██████▊   | 68/100 [01:29<00:49,  1.55s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:39,042 INFO synthesis text Los acuarios educan al público sobre la vida marina y su conservación.
+2026-02-19 16:32:39,219 INFO yield speech len 0.24, rtf 0.7391810417175293
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  69%|██████▉   | 69/100 [01:29<00:38,  1.24s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:39,533 INFO synthesis text La escultura transforma materiales simples en obras de arte extraordinarias.
+2026-02-19 16:32:41,009 INFO yield speech len 8.28, rtf 0.17835892340987203
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  70%|███████   | 70/100 [01:31<00:42,  1.40s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:41,324 INFO synthesis text Los jardines botánicos conservan especies vegetales de todo el planeta.
+2026-02-19 16:32:42,876 INFO yield speech len 8.84, rtf 0.17557877760667068
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  71%|███████   | 71/100 [01:33<00:44,  1.54s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:43,192 INFO synthesis text El periodismo de investigación destapa irregularidades que afectan al público.
+2026-02-19 16:32:44,506 INFO yield speech len 7.28, rtf 0.1805795418037163
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  72%|███████▏  | 72/100 [01:35<00:43,  1.57s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:44,825 INFO synthesis text La ópera combina música y drama en espectáculos verdaderamente grandiosos.
+2026-02-19 16:32:45,373 INFO yield speech len 2.56, rtf 0.21375194191932678
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  73%|███████▎  | 73/100 [01:36<00:36,  1.36s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:45,716 INFO synthesis text Los refugios de animales cuidan mascotas abandonadas buscando nuevos hogares.
+2026-02-19 16:32:46,763 INFO yield speech len 5.68, rtf 0.18438562540940837
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  74%|███████▍  | 74/100 [01:37<00:35,  1.37s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:47,081 INFO synthesis text La caligrafía es un arte que requiere paciencia y precisión constante.
+2026-02-19 16:32:48,104 INFO yield speech len 5.64, rtf 0.181351697191279
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  75%|███████▌  | 75/100 [01:38<00:33,  1.36s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:48,425 INFO synthesis text El alpinismo desafía los límites físicos y mentales de los escaladores.
+2026-02-19 16:32:49,622 INFO yield speech len 6.72, rtf 0.1781601281393142
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  76%|███████▌  | 76/100 [01:40<00:33,  1.41s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:49,942 INFO synthesis text Los planetarios ofrecen experiencias educativas sobre el cosmos fascinantes para todos.
+2026-02-19 16:32:50,498 INFO yield speech len 2.68, rtf 0.2074684669722372
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  77%|███████▋  | 77/100 [01:41<00:28,  1.25s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:50,821 INFO synthesis text La orfebrería convierte metales preciosos en joyas de gran belleza artística.
+2026-02-19 16:32:50,956 INFO yield speech len 0.08, rtf 1.6806930303573608
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  78%|███████▊  | 78/100 [01:41<00:22,  1.01s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:51,271 INFO synthesis text El ciclismo urbano reduce la contaminación y mejora la salud personal.
+2026-02-19 16:32:52,207 INFO yield speech len 5.2, rtf 0.1799241854594304
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  79%|███████▉  | 79/100 [01:42<00:22,  1.08s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:52,525 INFO synthesis text Los santuarios naturales ofrecen refugio a especies amenazadas de extinción.
+2026-02-19 16:32:53,264 INFO yield speech len 3.8, rtf 0.19453092625266627
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  80%|████████  | 80/100 [01:44<00:21,  1.08s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:53,585 INFO synthesis text La ilustración infantil estimula la creatividad y el amor por la lectura.
+2026-02-19 16:32:53,712 INFO yield speech len 0.04, rtf 3.165668249130249
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  81%|████████  | 81/100 [01:44<00:16,  1.13it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:54,028 INFO synthesis text El surf conecta a las personas con el poder del océano directamente.
+2026-02-19 16:32:55,335 INFO yield speech len 6.96, rtf 0.18772945321839432
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  82%|████████▏ | 82/100 [01:46<00:19,  1.11s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:55,668 INFO synthesis text Los archivos históricos preservan documentos importantes para la investigación académica.
+2026-02-19 16:32:57,449 INFO yield speech len 10.04, rtf 0.1773508421453347
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  83%|████████▎ | 83/100 [01:48<00:23,  1.41s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:57,770 INFO synthesis text La jardinería urbana transforma espacios grises en oasis verdes comunitarios.
+2026-02-19 16:32:59,615 INFO yield speech len 10.48, rtf 0.17598132595761132
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES fixed:  84%|████████▍ | 84/100 [01:50<00:26,  1.64s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:32:59,933 INFO synthesis text El patinaje artístico combina atletismo con expresión artística sobre el hielo.
+2026-02-19 16:33:00,067 INFO yield speech len 0.08, rtf 1.67006254196167
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  85%|████████▌ | 85/100 [01:50<00:19,  1.28s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:00,388 INFO synthesis text Los centros culturales promueven actividades artísticas accesibles para toda la comunidad.
+2026-02-19 16:33:01,474 INFO yield speech len 6.08, rtf 0.17871472396348653
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  86%|████████▌ | 86/100 [01:52<00:18,  1.32s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:01,789 INFO synthesis text La apicultura sostenible protege a las abejas y la polinización natural.
+2026-02-19 16:33:01,915 INFO yield speech len 0.04, rtf 3.165709972381592
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  87%|████████▋ | 87/100 [01:52<00:13,  1.06s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:02,234 INFO synthesis text El origami transforma papel simple en figuras tridimensionales sorprendentes y bellas.
+2026-02-19 16:33:03,277 INFO yield speech len 5.8, rtf 0.17981771765084104
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  88%|████████▊ | 88/100 [01:54<00:13,  1.15s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:03,594 INFO synthesis text Los faros históricos guiaron navegantes durante siglos en costas peligrosas.
+2026-02-19 16:33:03,791 INFO yield speech len 0.4, rtf 0.4912823438644409
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES fixed:  89%|████████▉ | 89/100 [01:54<00:10,  1.04it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:04,109 INFO synthesis text La viticultura produce vinos que reflejan el carácter único del terreno.
+2026-02-19 16:33:05,008 INFO yield speech len 4.84, rtf 0.1858728976289103
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  90%|█████████ | 90/100 [01:55<00:10,  1.04s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:05,326 INFO synthesis text El kayak permite explorar ríos y costas desde una perspectiva única.
+2026-02-19 16:33:06,417 INFO yield speech len 6.16, rtf 0.17718839180933965
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  91%|█████████ | 91/100 [01:57<00:10,  1.15s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:06,732 INFO synthesis text Los murales urbanos transforman paredes grises en galerías de arte público.
+2026-02-19 16:33:08,322 INFO yield speech len 8.96, rtf 0.17743060099227087
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  92%|█████████▏| 92/100 [01:59<00:10,  1.37s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:08,637 INFO synthesis text La ebanistería crea muebles funcionales que también son obras de arte.
+2026-02-19 16:33:10,286 INFO yield speech len 9.28, rtf 0.17772180766894902
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  93%|█████████▎| 93/100 [02:01<00:10,  1.55s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:10,601 INFO synthesis text El buceo revela mundos submarinos de increíble belleza y diversidad biológica.
+2026-02-19 16:33:11,902 INFO yield speech len 7.04, rtf 0.1848744736476378
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  94%|█████████▍| 94/100 [02:02<00:09,  1.57s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:12,233 INFO synthesis text Los mercados artesanales exhiben productos únicos hechos con dedicación y talento.
+2026-02-19 16:33:13,692 INFO yield speech len 8.2, rtf 0.1779352746358732
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  95%|█████████▌| 95/100 [02:04<00:08,  1.64s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:14,007 INFO synthesis text La equitación desarrolla conexiones profundas entre jinetes y sus caballos.
+2026-02-19 16:33:14,790 INFO yield speech len 4.12, rtf 0.18999900632691613
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  96%|█████████▌| 96/100 [02:05<00:05,  1.48s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:15,105 INFO synthesis text Los festivales gastronómicos celebran sabores tradicionales y creaciones culinarias innovadoras.
+2026-02-19 16:33:15,844 INFO yield speech len 3.92, rtf 0.18872813302643446
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  97%|█████████▋| 97/100 [02:06<00:04,  1.35s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:16,173 INFO synthesis text La navegación a vela enseña sobre el viento y las corrientes marinas.
+2026-02-19 16:33:17,330 INFO yield speech len 6.6, rtf 0.17520156773653897
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed:  98%|█████████▊| 98/100 [02:08<00:02,  1.39s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:17,650 INFO synthesis text Los talleres comunitarios transmiten oficios tradicionales a nuevas generaciones de artesanos.
+2026-02-19 16:33:20,800 INFO yield speech len 17.6, rtf 0.17895656553181732
+  0%|          | 0/1 [00:03<?, ?it/s]
+CosyVoice3 ES fixed:  99%|█████████▉| 99/100 [02:11<00:02,  2.01s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:21,112 INFO synthesis text La observación de aves conecta a las personas con la naturaleza silvestre.
+2026-02-19 16:33:22,224 INFO yield speech len 6.2, rtf 0.17934753048804497
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES fixed: 100%|██████████| 100/100 [02:12<00:00,  1.84s/it]CosyVoice3 ES fixed: 100%|██████████| 100/100 [02:12<00:00,  1.33s/it]
+
+Generating random: 100 sentences
+CosyVoice3 ES random:   0%|          | 0/100 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:22,551 INFO synthesis text El ayuntamiento aprobó nuevas regulaciones para el estacionamiento del centro ayer.
+2026-02-19 16:33:23,906 INFO yield speech len 7.52, rtf 0.18014067665059516
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:   1%|          | 1/100 [00:01<02:46,  1.68s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:24,221 INFO synthesis text Los científicos descubrieron una alta concentración de minerales raros en las muestras.
+2026-02-19 16:33:26,453 INFO yield speech len 12.68, rtf 0.17602417371250478
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES random:   2%|▏         | 2/100 [00:04<03:34,  2.19s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:26,764 INFO synthesis text La empresa tecnológica anunció planes para abrir una nueva sede en Madrid.
+2026-02-19 16:33:26,987 INFO yield speech len 0.56, rtf 0.39808750152587885
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:   3%|▎         | 3/100 [00:04<02:19,  1.43s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:27,301 INFO synthesis text Los meteorólogos predicen que las temperaturas bajarán significativamente este fin de semana.
+2026-02-19 16:33:29,219 INFO yield speech len 10.88, rtf 0.17632313949220318
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES random:   4%|▍         | 4/100 [00:06<02:47,  1.75s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:29,531 INFO synthesis text El equipo nacional aseguró una victoria decisiva en las finales del campeonato.
+2026-02-19 16:33:30,612 INFO yield speech len 5.96, rtf 0.18142645791072973
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:   5%|▌         | 5/100 [00:08<02:34,  1.62s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:30,939 INFO synthesis text Los investigadores publicaron hallazgos que vinculan el ejercicio con mejor función cognitiva.
+2026-02-19 16:33:32,270 INFO yield speech len 7.36, rtf 0.18090900519619815
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:   6%|▌         | 6/100 [00:10<02:33,  1.63s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:32,585 INFO synthesis text El teatro histórico será renovado a partir de la próxima primavera.
+2026-02-19 16:33:33,569 INFO yield speech len 4.96, rtf 0.19840338537769933
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:   7%|▋         | 7/100 [00:11<02:21,  1.52s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:33,888 INFO synthesis text Los negocios locales reportaron mayores ventas durante el período de compras navideñas.
+2026-02-19 16:33:34,022 INFO yield speech len 0.08, rtf 1.6728639602661133
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:   8%|▊         | 8/100 [00:11<01:48,  1.18s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:34,345 INFO synthesis text La universidad recibió una donación importante para su programa de becas.
+2026-02-19 16:33:35,372 INFO yield speech len 5.76, rtf 0.17834529280662537
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:   9%|▉         | 9/100 [00:13<01:52,  1.24s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:35,689 INFO synthesis text Los grupos ambientalistas celebraron la aprobación de nueva legislación de conservación.
+2026-02-19 16:33:37,101 INFO yield speech len 7.96, rtf 0.17746546160635637
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  10%|█         | 10/100 [00:14<02:04,  1.39s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:37,438 INFO synthesis text Creo que deberíamos considerar todas las opciones antes de tomar una decisión.
+2026-02-19 16:33:37,591 INFO yield speech len 0.08, rtf 1.9216537475585938
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  11%|█         | 11/100 [00:15<01:39,  1.11s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:37,910 INFO synthesis text ¿Alguna vez te has preguntado por qué el cielo parece azul durante el día?
+2026-02-19 16:33:38,050 INFO yield speech len 0.12, rtf 1.166882117589315
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  12%|█▏        | 12/100 [00:15<01:20,  1.09it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:38,366 INFO synthesis text Lo mejor de viajar es experimentar diferentes culturas de primera mano.
+2026-02-19 16:33:39,455 INFO yield speech len 6.0, rtf 0.18153862158457437
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  13%|█▎        | 13/100 [00:17<01:32,  1.06s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:39,773 INFO synthesis text Mi abuela siempre decía que la paciencia es la clave del éxito.
+2026-02-19 16:33:40,722 INFO yield speech len 5.28, rtf 0.17978964429913144
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  14%|█▍        | 14/100 [00:18<01:36,  1.12s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:41,032 INFO synthesis text Parece que la tecnología está cambiando más rápido de lo que podemos adaptarnos.
+2026-02-19 16:33:41,670 INFO yield speech len 3.12, rtf 0.20454701704856676
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  15%|█▌        | 15/100 [00:19<01:31,  1.07s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:41,985 INFO synthesis text La película fue mucho mejor de lo que esperaba honestamente.
+2026-02-19 16:33:42,404 INFO yield speech len 1.76, rtf 0.23808181285858154
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  16%|█▌        | 16/100 [00:20<01:21,  1.03it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:42,735 INFO synthesis text A veces las soluciones más simples son las más efectivas disponibles.
+2026-02-19 16:33:43,525 INFO yield speech len 4.12, rtf 0.19196798500505466
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  17%|█▋        | 17/100 [00:21<01:24,  1.02s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:43,840 INFO synthesis text Recuerdo cuando este vecindario se veía completamente diferente hace años.
+2026-02-19 16:33:45,228 INFO yield speech len 7.72, rtf 0.17979151226695955
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  18%|█▊        | 18/100 [00:23<01:40,  1.22s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:45,555 INFO synthesis text La receta requiere ingredientes frescos del mercado de agricultores local.
+2026-02-19 16:33:45,899 INFO yield speech len 1.36, rtf 0.25301119860480814
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  19%|█▉        | 19/100 [00:23<01:25,  1.06s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:46,213 INFO synthesis text Aprender un nuevo idioma abre puertas para entender diferentes perspectivas.
+2026-02-19 16:33:46,931 INFO yield speech len 3.64, rtf 0.1972988411620423
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  20%|██        | 20/100 [00:24<01:23,  1.05s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:47,246 INFO synthesis text El antiguo castillo se alzaba majestuosamente sobre el acantilado frente al mar.
+2026-02-19 16:33:48,869 INFO yield speech len 9.16, rtf 0.1771585389516239
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  21%|██        | 21/100 [00:26<01:43,  1.32s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:49,184 INFO synthesis text Las hojas de otoño pintaron el suelo del bosque en tonos dorados y carmesí.
+2026-02-19 16:33:50,535 INFO yield speech len 7.48, rtf 0.18069339308509214
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  22%|██▏       | 22/100 [00:28<01:50,  1.42s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:50,851 INFO synthesis text El bullicioso mercado estaba lleno de vendedores ofreciendo especias exóticas.
+2026-02-19 16:33:52,861 INFO yield speech len 11.44, rtf 0.17569494414162803
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES random:  23%|██▎       | 23/100 [00:30<02:10,  1.69s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:53,177 INFO synthesis text Un arroyo tranquilo serpenteaba a través del pacífico valle montañoso.
+2026-02-19 16:33:54,557 INFO yield speech len 7.68, rtf 0.17978943263490996
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  24%|██▍       | 24/100 [00:32<02:08,  1.69s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:54,877 INFO synthesis text El haz del faro atravesaba la espesa niebla guiando los barcos.
+2026-02-19 16:33:55,381 INFO yield speech len 2.32, rtf 0.2172378630473696
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  25%|██▌       | 25/100 [00:33<01:47,  1.43s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:55,694 INFO synthesis text Las estrellas brillaban intensamente en el cielo nocturno sobre el desierto.
+2026-02-19 16:33:57,296 INFO yield speech len 9.04, rtf 0.17727613449096682
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  26%|██▌       | 26/100 [00:35<01:56,  1.58s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:57,610 INFO synthesis text El aroma del pan recién horneado llenaba la acogedora cocina completamente.
+2026-02-19 16:33:59,394 INFO yield speech len 10.04, rtf 0.1776515725124405
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES random:  27%|██▋       | 27/100 [00:37<02:06,  1.73s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:33:59,708 INFO synthesis text Las olas rompían rítmicamente contra la costa rocosa al atardecer hoy.
+2026-02-19 16:33:59,841 INFO yield speech len 0.08, rtf 1.66892409324646
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  28%|██▊       | 28/100 [00:37<01:37,  1.35s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:00,158 INFO synthesis text El jardín estaba lleno de coloridas mariposas y abejas zumbando.
+2026-02-19 16:34:00,562 INFO yield speech len 1.6, rtf 0.2522921562194824
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  29%|██▉       | 29/100 [00:38<01:22,  1.16s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:00,876 INFO synthesis text La nieve cubrió los tejados creando un pintoresco paisaje invernal.
+2026-02-19 16:34:01,709 INFO yield speech len 4.28, rtf 0.19459685432576687
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  30%|███       | 30/100 [00:39<01:20,  1.16s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:02,023 INFO synthesis text La nueva actualización de software incluye características de seguridad mejoradas.
+2026-02-19 16:34:03,574 INFO yield speech len 8.68, rtf 0.17867124025722803
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  31%|███       | 31/100 [00:41<01:34,  1.37s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:03,887 INFO synthesis text Los vehículos eléctricos se están volviendo más asequibles cada año.
+2026-02-19 16:34:06,513 INFO yield speech len 14.8, rtf 0.17745796087625865
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES random:  32%|███▏      | 32/100 [00:44<02:05,  1.84s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:06,824 INFO synthesis text El cerebro humano contiene aproximadamente ochenta y seis mil millones de neuronas.
+2026-02-19 16:34:07,300 INFO yield speech len 2.28, rtf 0.20844873629118268
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  33%|███▎      | 33/100 [00:45<01:42,  1.52s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:07,614 INFO synthesis text Las fuentes de energía renovable ahora representan el treinta por ciento.
+2026-02-19 16:34:08,120 INFO yield speech len 2.36, rtf 0.21441326302997138
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  34%|███▍      | 34/100 [00:45<01:26,  1.31s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:08,435 INFO synthesis text El telescopio puede detectar objetos a miles de millones de años luz.
+2026-02-19 16:34:09,632 INFO yield speech len 6.76, rtf 0.17710620834982607
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  35%|███▌      | 35/100 [00:47<01:29,  1.37s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:09,947 INFO synthesis text Los algoritmos de inteligencia artificial aprenden patrones de grandes conjuntos de datos.
+2026-02-19 16:34:12,204 INFO yield speech len 12.76, rtf 0.17690832338363027
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES random:  36%|███▌      | 36/100 [00:50<01:53,  1.78s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:12,679 INFO synthesis text El medicamento debe tomarse dos veces al día con comida.
+2026-02-19 16:34:12,813 INFO yield speech len 0.08, rtf 1.6796231269836426
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  37%|███▋      | 37/100 [00:50<01:31,  1.46s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:13,385 INFO synthesis text La computación en la nube permite a las empresas escalar operaciones.
+2026-02-19 16:34:14,444 INFO yield speech len 5.88, rtf 0.17998802418611487
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  38%|███▊      | 38/100 [00:52<01:34,  1.53s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:15,084 INFO synthesis text La reacción química produce calor como subproducto del proceso.
+2026-02-19 16:34:16,099 INFO yield speech len 5.56, rtf 0.18248579484953298
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  39%|███▉      | 39/100 [00:53<01:29,  1.47s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:16,431 INFO synthesis text La hidratación adecuada es esencial para mantener un rendimiento físico óptimo.
+2026-02-19 16:34:17,511 INFO yield speech len 6.04, rtf 0.17884464453387733
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  40%|████      | 40/100 [00:55<01:27,  1.46s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:17,833 INFO synthesis text ¿Qué harías si ganaras la lotería mañana por la mañana?
+2026-02-19 16:34:17,967 INFO yield speech len 0.08, rtf 1.6728878021240234
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  41%|████      | 41/100 [00:55<01:08,  1.15s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:18,290 INFO synthesis text La reunión ha sido reprogramada para las tres de la tarde.
+2026-02-19 16:34:19,114 INFO yield speech len 4.36, rtf 0.18889718099471625
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  42%|████▏     | 42/100 [00:56<01:06,  1.16s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:19,453 INFO synthesis text Por favor recuerda enviar tu informe antes de la fecha límite.
+2026-02-19 16:34:20,280 INFO yield speech len 4.36, rtf 0.18976035468075253
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  43%|████▎     | 43/100 [00:58<01:06,  1.16s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:20,619 INFO synthesis text ¿Podrías explicar cómo funciona esta máquina en términos simples?
+2026-02-19 16:34:21,415 INFO yield speech len 4.32, rtf 0.18419104593771474
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  44%|████▍     | 44/100 [00:59<01:04,  1.15s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:21,755 INFO synthesis text La garantía cubre reparaciones por hasta dos años desde la compra.
+2026-02-19 16:34:22,726 INFO yield speech len 5.12, rtf 0.18961336463689804
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  45%|████▌     | 45/100 [01:00<01:06,  1.20s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:23,084 INFO synthesis text Creo que todos merecen acceso a educación y atención médica de calidad.
+2026-02-19 16:34:24,809 INFO yield speech len 9.72, rtf 0.17748771871558922
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES random:  46%|████▌     | 46/100 [01:02<01:19,  1.47s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:25,165 INFO synthesis text El vuelo sale a las siete y media y llega a las diez.
+2026-02-19 16:34:25,299 INFO yield speech len 0.08, rtf 1.6714304685592651
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  47%|████▋     | 47/100 [01:03<01:01,  1.17s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:25,615 INFO synthesis text ¿Preferirías sentarte adentro o en la terraza al aire libre?
+2026-02-19 16:34:25,953 INFO yield speech len 1.32, rtf 0.2559808167544278
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  48%|████▊     | 48/100 [01:03<00:53,  1.03s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:26,341 INFO synthesis text Las instrucciones indican claramente que el montaje requiere dos personas.
+2026-02-19 16:34:28,280 INFO yield speech len 11.0, rtf 0.17626235701821066
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES random:  49%|████▉     | 49/100 [01:06<01:12,  1.43s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:28,690 INFO synthesis text Avísame si tienes alguna pregunta sobre la presentación por favor.
+2026-02-19 16:34:28,844 INFO yield speech len 0.08, rtf 1.9223570823669434
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  50%|█████     | 50/100 [01:06<00:57,  1.15s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:29,200 INFO synthesis text La tecnología está cambiando rápidamente en todo el mundo.
+2026-02-19 16:34:30,078 INFO yield speech len 4.76, rtf 0.18454374385481123
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  51%|█████     | 51/100 [01:07<00:57,  1.17s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:30,394 INFO synthesis text Me gustaría reservar una mesa para dos personas esta noche.
+2026-02-19 16:34:31,061 INFO yield speech len 3.16, rtf 0.210933519315116
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  52%|█████▏    | 52/100 [01:08<00:54,  1.13s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:31,447 INFO synthesis text El cambio climático es uno de los mayores desafíos de nuestra era.
+2026-02-19 16:34:32,258 INFO yield speech len 4.32, rtf 0.1876918805970086
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  53%|█████▎    | 53/100 [01:10<00:53,  1.13s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:32,575 INFO synthesis text ¿Podrías explicarme cómo funciona este sistema?
+2026-02-19 16:34:32,961 INFO yield speech len 1.6, rtf 0.24154499173164368
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  54%|█████▍    | 54/100 [01:10<00:46,  1.01s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:33,300 INFO synthesis text La música clásica siempre me ayuda a concentrarme mejor.
+2026-02-19 16:34:33,446 INFO yield speech len 0.04, rtf 3.6366701126098633
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  55%|█████▌    | 55/100 [01:11<00:38,  1.17it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:33,804 INFO synthesis text Necesitamos encontrar soluciones sostenibles para el futuro.
+2026-02-19 16:34:33,950 INFO yield speech len 0.04, rtf 3.6574900150299072
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  56%|█████▌    | 56/100 [01:11<00:32,  1.35it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:34,271 INFO synthesis text El partido de fútbol terminó con un resultado sorprendente.
+2026-02-19 16:34:35,839 INFO yield speech len 8.64, rtf 0.18155210547977021
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  57%|█████▋    | 57/100 [01:13<00:46,  1.09s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:36,161 INFO synthesis text ¿Cuánto tiempo tardará en llegar el paquete?
+2026-02-19 16:34:36,329 INFO yield speech len 0.2, rtf 0.8375060558319092
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  58%|█████▊    | 58/100 [01:14<00:37,  1.11it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:36,638 INFO synthesis text La educación es fundamental para el desarrollo de la sociedad.
+2026-02-19 16:34:36,765 INFO yield speech len 0.04, rtf 3.1811892986297607
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  59%|█████▉    | 59/100 [01:14<00:31,  1.29it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:37,131 INFO synthesis text Este restaurante tiene la mejor comida italiana de la ciudad.
+2026-02-19 16:34:37,870 INFO yield speech len 3.92, rtf 0.18842427098021217
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  60%|██████    | 60/100 [01:15<00:34,  1.15it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:38,220 INFO synthesis text Los científicos han descubierto una nueva especie en el océano.
+2026-02-19 16:34:39,223 INFO yield speech len 5.52, rtf 0.18175261608068496
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  61%|██████    | 61/100 [01:17<00:39,  1.02s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:39,573 INFO synthesis text Me encantaría viajar a Japón el próximo año.
+2026-02-19 16:34:39,857 INFO yield speech len 0.96, rtf 0.2956142028172811
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  62%|██████▏   | 62/100 [01:17<00:34,  1.09it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:40,266 INFO synthesis text La inteligencia artificial está transformando muchas industrias.
+2026-02-19 16:34:40,423 INFO yield speech len 0.24, rtf 0.6533523400624593
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  63%|██████▎   | 63/100 [01:18<00:29,  1.27it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:40,748 INFO synthesis text ¿Has visto las noticias sobre el nuevo descubrimiento?
+2026-02-19 16:34:40,875 INFO yield speech len 0.04, rtf 3.15743088722229
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  64%|██████▍   | 64/100 [01:18<00:24,  1.46it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:41,186 INFO synthesis text El libro que me recomendaste fue absolutamente fascinante.
+2026-02-19 16:34:41,420 INFO yield speech len 0.44, rtf 0.5330763079903342
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  65%|██████▌   | 65/100 [01:19<00:23,  1.52it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:41,791 INFO synthesis text Debemos trabajar juntos para lograr nuestros objetivos.
+2026-02-19 16:34:41,917 INFO yield speech len 0.04, rtf 3.1640052795410156
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  66%|██████▌   | 66/100 [01:19<00:20,  1.66it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:42,266 INFO synthesis text La economía global está experimentando cambios significativos.
+2026-02-19 16:34:42,891 INFO yield speech len 3.16, rtf 0.19766273377816887
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  67%|██████▋   | 67/100 [01:20<00:23,  1.40it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:43,218 INFO synthesis text ¿Qué planes tienes para el fin de semana?
+2026-02-19 16:34:43,890 INFO yield speech len 3.36, rtf 0.19998500744501752
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  68%|██████▊   | 68/100 [01:21<00:25,  1.24it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:44,265 INFO synthesis text El arte contemporáneo puede ser difícil de interpretar.
+2026-02-19 16:34:44,399 INFO yield speech len 0.08, rtf 1.6785502433776855
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  69%|██████▉   | 69/100 [01:22<00:21,  1.42it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:44,712 INFO synthesis text La salud mental es tan importante como la salud física.
+2026-02-19 16:34:44,839 INFO yield speech len 0.04, rtf 3.1687140464782715
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  70%|███████   | 70/100 [01:22<00:18,  1.60it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:45,168 INFO synthesis text Los avances médicos han mejorado la calidad de vida.
+2026-02-19 16:34:45,691 INFO yield speech len 2.48, rtf 0.21124241813536612
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  71%|███████   | 71/100 [01:23<00:20,  1.44it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:46,004 INFO synthesis text ¿Puedes ayudarme con este proyecto tan pronto como sea posible?
+2026-02-19 16:34:46,869 INFO yield speech len 4.72, rtf 0.1831937644441249
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  72%|███████▏  | 72/100 [01:24<00:23,  1.19it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:47,181 INFO synthesis text El transporte público necesita mejoras urgentes en esta ciudad.
+2026-02-19 16:34:48,257 INFO yield speech len 6.08, rtf 0.1769857579155972
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  73%|███████▎  | 73/100 [01:26<00:27,  1.00s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:48,571 INFO synthesis text La historia de España es rica y muy diversa.
+2026-02-19 16:34:48,698 INFO yield speech len 0.04, rtf 3.178304433822632
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  74%|███████▍  | 74/100 [01:26<00:21,  1.19it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:49,044 INFO synthesis text Me sorprendió mucho la noticia que recibí esta mañana.
+2026-02-19 16:34:50,044 INFO yield speech len 5.44, rtf 0.18379390239715576
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  75%|███████▌  | 75/100 [01:27<00:24,  1.01it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:50,374 INFO synthesis text El ejercicio regular es esencial para mantenerse saludable.
+2026-02-19 16:34:50,694 INFO yield speech len 1.2, rtf 0.2659078439076742
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  76%|███████▌  | 76/100 [01:28<00:21,  1.13it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:51,013 INFO synthesis text ¿Cuál es tu opinión sobre este tema tan controversial?
+2026-02-19 16:34:51,147 INFO yield speech len 0.08, rtf 1.6724705696105957
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  77%|███████▋  | 77/100 [01:28<00:17,  1.32it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:51,469 INFO synthesis text La arquitectura moderna combina funcionalidad y estética.
+2026-02-19 16:34:53,693 INFO yield speech len 12.52, rtf 0.17759792340068392
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES random:  78%|███████▊  | 78/100 [01:31<00:28,  1.29s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:54,003 INFO synthesis text Los jóvenes de hoy enfrentan desafíos únicos en su vida.
+2026-02-19 16:34:56,238 INFO yield speech len 12.76, rtf 0.17518522597405603
+  0%|          | 0/1 [00:02<?, ?it/s]
+CosyVoice3 ES random:  79%|███████▉  | 79/100 [01:34<00:35,  1.67s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:56,551 INFO synthesis text El cine español ha ganado reconocimiento internacional.
+2026-02-19 16:34:56,700 INFO yield speech len 0.2, rtf 0.7476961612701416
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  80%|████████  | 80/100 [01:34<00:26,  1.31s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:57,012 INFO synthesis text Necesito terminar este informe antes del viernes sin falta.
+2026-02-19 16:34:57,139 INFO yield speech len 0.04, rtf 3.1675875186920166
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  81%|████████  | 81/100 [01:34<00:19,  1.05s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:57,451 INFO synthesis text La gastronomía mexicana es patrimonio de la humanidad.
+2026-02-19 16:34:57,614 INFO yield speech len 0.2, rtf 0.8157658576965332
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  82%|████████▏ | 82/100 [01:35<00:15,  1.14it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:57,926 INFO synthesis text ¿Dónde puedo encontrar información sobre este programa?
+2026-02-19 16:34:58,052 INFO yield speech len 0.04, rtf 3.165239095687866
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  83%|████████▎ | 83/100 [01:35<00:12,  1.34it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:58,377 INFO synthesis text El medio ambiente requiere nuestra atención inmediata.
+2026-02-19 16:34:59,023 INFO yield speech len 3.2, rtf 0.20196795463562012
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  84%|████████▍ | 84/100 [01:36<00:13,  1.23it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:59,348 INFO synthesis text Las redes sociales han cambiado la forma en que nos comunicamos.
+2026-02-19 16:34:59,474 INFO yield speech len 0.04, rtf 3.1512677669525146
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  85%|████████▌ | 85/100 [01:37<00:10,  1.42it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:34:59,800 INFO synthesis text El turismo es una industria muy importante para la economía.
+2026-02-19 16:34:59,927 INFO yield speech len 0.04, rtf 3.166830539703369
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  86%|████████▌ | 86/100 [01:37<00:08,  1.59it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:00,250 INFO synthesis text ¿Crees que podremos resolver este problema juntos?
+2026-02-19 16:35:00,376 INFO yield speech len 0.04, rtf 3.158140182495117
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  87%|████████▋ | 87/100 [01:38<00:07,  1.74it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:00,698 INFO synthesis text La literatura latinoamericana tiene autores muy reconocidos.
+2026-02-19 16:35:00,825 INFO yield speech len 0.04, rtf 3.1617164611816406
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  88%|████████▊ | 88/100 [01:38<00:06,  1.86it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:01,145 INFO synthesis text El trabajo en equipo produce mejores resultados siempre.
+2026-02-19 16:35:01,552 INFO yield speech len 1.68, rtf 0.24235021500360399
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  89%|████████▉ | 89/100 [01:39<00:06,  1.68it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:01,876 INFO synthesis text La biodiversidad del planeta está en peligro grave.
+2026-02-19 16:35:02,009 INFO yield speech len 0.08, rtf 1.664888858795166
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  90%|█████████ | 90/100 [01:39<00:05,  1.81it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:02,324 INFO synthesis text ¿Cuándo será la próxima reunión del equipo de trabajo?
+2026-02-19 16:35:02,458 INFO yield speech len 0.08, rtf 1.6668260097503662
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  91%|█████████ | 91/100 [01:40<00:04,  1.92it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:02,769 INFO synthesis text El aprendizaje de idiomas abre muchas puertas profesionales.
+2026-02-19 16:35:03,671 INFO yield speech len 4.96, rtf 0.1818390142533087
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  92%|█████████▏| 92/100 [01:41<00:05,  1.37it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:03,987 INFO synthesis text La innovación tecnológica impulsa el crecimiento económico mundial.
+2026-02-19 16:35:05,547 INFO yield speech len 8.8, rtf 0.17726050181822342
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  93%|█████████▎| 93/100 [01:43<00:07,  1.08s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:05,872 INFO synthesis text Los derechos humanos deben ser respetados universalmente.
+2026-02-19 16:35:05,998 INFO yield speech len 0.04, rtf 3.1570792198181152
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  94%|█████████▍| 94/100 [01:43<00:05,  1.13it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:06,318 INFO synthesis text ¿Has probado alguna vez la comida tradicional de Perú?
+2026-02-19 16:35:07,362 INFO yield speech len 5.8, rtf 0.18008260891355318
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  95%|█████████▌| 95/100 [01:45<00:05,  1.03s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:07,681 INFO synthesis text El sistema educativo necesita adaptarse a los nuevos tiempos.
+2026-02-19 16:35:09,010 INFO yield speech len 7.52, rtf 0.17683835739785053
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  96%|█████████▌| 96/100 [01:46<00:04,  1.22s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:09,331 INFO synthesis text La música latina se ha popularizado en todo el mundo.
+2026-02-19 16:35:09,479 INFO yield speech len 0.04, rtf 3.7017881870269775
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random:  97%|█████████▋| 97/100 [01:47<00:02,  1.01it/s]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:09,801 INFO synthesis text Debemos cuidar los recursos naturales para las futuras generaciones.
+2026-02-19 16:35:11,382 INFO yield speech len 8.96, rtf 0.1765279099345207
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  98%|█████████▊| 98/100 [01:49<00:02,  1.27s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:11,713 INFO synthesis text El comercio electrónico ha revolucionado las compras completamente.
+2026-02-19 16:35:12,648 INFO yield speech len 5.08, rtf 0.18406195903387595
+  0%|          | 0/1 [00:01<?, ?it/s]
+CosyVoice3 ES random:  99%|█████████▉| 99/100 [01:50<00:01,  1.27s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A2026-02-19 16:35:12,989 INFO synthesis text La cooperación internacional es clave para resolver problemas globales.
+2026-02-19 16:35:13,122 INFO yield speech len 0.08, rtf 1.6707241535186768
+  0%|          | 0/1 [00:00<?, ?it/s]
+CosyVoice3 ES random: 100%|██████████| 100/100 [01:50<00:00,  1.03s/it]CosyVoice3 ES random: 100%|██████████| 100/100 [01:50<00:00,  1.11s/it]
+
+==================================================
+✓ CosyVoice3 Spanish: 200 generated, 0 failed
+  Fixed: 100
+  Random: 100
+2026-02-19 16:35:13,131 DEBUG Attempting to acquire lock 123232392956576 on /home/sharma/.triton/autotune/Fp16Matmul_2d_kernel.pickle.lock
+2026-02-19 16:35:13,131 DEBUG Lock 123232392956576 acquired on /home/sharma/.triton/autotune/Fp16Matmul_2d_kernel.pickle.lock
+2026-02-19 16:35:13,131 DEBUG Attempting to release lock 123232392956576 on /home/sharma/.triton/autotune/Fp16Matmul_2d_kernel.pickle.lock
+2026-02-19 16:35:13,131 DEBUG Lock 123232392956576 released on /home/sharma/.triton/autotune/Fp16Matmul_2d_kernel.pickle.lock
+2026-02-19 16:35:13,133 DEBUG Attempting to acquire lock 123232400173600 on /home/sharma/.triton/autotune/Fp16Matmul_4d_kernel.pickle.lock
+2026-02-19 16:35:13,133 DEBUG Lock 123232400173600 acquired on /home/sharma/.triton/autotune/Fp16Matmul_4d_kernel.pickle.lock
+2026-02-19 16:35:13,134 DEBUG Attempting to release lock 123232400173600 on /home/sharma/.triton/autotune/Fp16Matmul_4d_kernel.pickle.lock
+2026-02-19 16:35:13,134 DEBUG Lock 123232400173600 released on /home/sharma/.triton/autotune/Fp16Matmul_4d_kernel.pickle.lock

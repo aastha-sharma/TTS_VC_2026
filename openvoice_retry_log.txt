@@ -1,0 +1,129 @@
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/jieba/_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/torch/functional.py:730: UserWarning: stft with return_complex=False is deprecated. In a future pytorch release, stft will return complex tensors for all inputs, and return_complex=False will raise an error.
+Note: you can still call torch.view_as_real on the complex output to recover the old return format. (Triggered internally at /pytorch/aten/src/ATen/native/SpectralOps.cpp:875.)
+  return _VF.stft(  # type: ignore[attr-defined]
+Loaded checkpoint 'models/OpenVoice/checkpoints_v2/converter/checkpoint.pth'
+missing/unexpected keys: [] []
+✓ OpenVoice v2 loaded
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ english 18 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ english 66 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ english 72 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ english 120 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ english 224 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ english 348 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ english 389 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 28 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 104 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 158 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 159 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 163 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 170 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 174 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 180 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 200 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 213 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 218 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 222 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+  ✓ spanish 317 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 326 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 353 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 360 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 405 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 420 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 427 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 429 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 430 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 434 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 447 fixed (replacement)
+OpenVoice version: v2
+OpenVoice version: v2
+  ✓ spanish 498 fixed (replacement)
+
+==================================================
+Fixed: 31, Still failed: 0
+English: 500/500
+Spanish: 500/500

@@ -1,0 +1,1802 @@
+[
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 78,
+    "text": "The film festival showcases independent movies from talented emerging directors.",
+    "path": "generated/english/glm_tts/fixed/fixed_078.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 13,
+    "text": "Musicians often spend years perfecting their craft before achieving recognition.",
+    "path": "generated/english/glm_tts/fixed/fixed_013.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 29,
+    "text": "Modern architecture blends functionality with innovative aesthetic design principles.",
+    "path": "generated/english/glm_tts/fixed/fixed_029.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 40,
+    "text": "The breakthrough medication offers hope to patients with previously untreatable conditions.",
+    "path": "generated/english/glm_tts/fixed/fixed_040.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 27,
+    "text": "The documentary film shed light on important environmental conservation issues.",
+    "path": "generated/english/glm_tts/fixed/fixed_027.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 4,
+    "text": "The rainbow is a division of white light into many beautiful colors.",
+    "path": "generated/english/glm_tts/fixed/fixed_004.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 21,
+    "text": "Space exploration continues to reveal mysteries about our vast universe.",
+    "path": "generated/english/glm_tts/fixed/fixed_021.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 94,
+    "text": "The startup incubator helps entrepreneurs develop their business ideas successfully.",
+    "path": "generated/english/glm_tts/fixed/fixed_094.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 44,
+    "text": "The marathon runners pushed through exhaustion to reach the finish line.",
+    "path": "generated/english/glm_tts/fixed/fixed_044.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 61,
+    "text": "Public art installations transform ordinary spaces into vibrant cultural experiences.",
+    "path": "generated/english/glm_tts/fixed/fixed_061.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 86,
+    "text": "The farmers market offers fresh seasonal produce directly from local growers.",
+    "path": "generated/english/glm_tts/fixed/fixed_086.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 83,
+    "text": "Biodiversity conservation efforts protect ecosystems and the species within them.",
+    "path": "generated/english/glm_tts/fixed/fixed_083.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 20,
+    "text": "The chef prepared an exquisite meal using only locally sourced ingredients.",
+    "path": "generated/english/glm_tts/fixed/fixed_020.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 75,
+    "text": "Digital currencies are changing how people think about money and transactions.",
+    "path": "generated/english/glm_tts/fixed/fixed_075.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 10,
+    "text": "Many scientists believe that climate change poses a serious threat to humanity.",
+    "path": "generated/english/glm_tts/fixed/fixed_010.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 16,
+    "text": "Children learn best when education is combined with creative play activities.",
+    "path": "generated/english/glm_tts/fixed/fixed_016.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 54,
+    "text": "The software update includes several security patches and new features.",
+    "path": "generated/english/glm_tts/fixed/fixed_054.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 93,
+    "text": "Data privacy regulations protect consumers from unauthorized information collection.",
+    "path": "generated/english/glm_tts/fixed/fixed_093.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 72,
+    "text": "The graduation ceremony celebrated the achievements of the graduating class.",
+    "path": "generated/english/glm_tts/fixed/fixed_072.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 60,
+    "text": "The cooking class taught participants techniques from various world cuisines.",
+    "path": "generated/english/glm_tts/fixed/fixed_060.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 70,
+    "text": "The trade agreement will boost economic cooperation between the participating nations.",
+    "path": "generated/english/glm_tts/fixed/fixed_070.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 58,
+    "text": "The nature trail winds through forests and meadows offering scenic views.",
+    "path": "generated/english/glm_tts/fixed/fixed_058.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 64,
+    "text": "The emergency response team arrived quickly to assist those in need.",
+    "path": "generated/english/glm_tts/fixed/fixed_064.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 37,
+    "text": "Urban planners are designing cities that prioritize pedestrian and cyclist safety.",
+    "path": "generated/english/glm_tts/fixed/fixed_037.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 90,
+    "text": "The humanitarian organization provides aid to communities affected by disasters.",
+    "path": "generated/english/glm_tts/fixed/fixed_090.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 45,
+    "text": "Innovative startups are disrupting traditional industries with new business models.",
+    "path": "generated/english/glm_tts/fixed/fixed_045.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 48,
+    "text": "The coral reefs support diverse marine ecosystems that need our protection.",
+    "path": "generated/english/glm_tts/fixed/fixed_048.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 15,
+    "text": "Fresh vegetables from the local market taste better than imported produce.",
+    "path": "generated/english/glm_tts/fixed/fixed_015.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 39,
+    "text": "Volunteers dedicated countless hours to supporting their local community programs.",
+    "path": "generated/english/glm_tts/fixed/fixed_039.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 30,
+    "text": "The research team published groundbreaking findings in a prestigious scientific journal.",
+    "path": "generated/english/glm_tts/fixed/fixed_030.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 41,
+    "text": "Social media platforms have changed how people communicate and share information.",
+    "path": "generated/english/glm_tts/fixed/fixed_041.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 52,
+    "text": "The debate tournament challenged students to think critically and argue persuasively.",
+    "path": "generated/english/glm_tts/fixed/fixed_052.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 42,
+    "text": "The wildlife sanctuary provides refuge for endangered species facing habitat loss.",
+    "path": "generated/english/glm_tts/fixed/fixed_042.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 18,
+    "text": "Digital photography has revolutionized how we capture and share our memories.",
+    "path": "generated/english/glm_tts/fixed/fixed_018.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 100,
+    "text": "The archaeological discovery provided new insights into ancient human civilization.",
+    "path": "generated/english/glm_tts/fixed/fixed_100.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 36,
+    "text": "The podcast series explores fascinating stories from history and modern culture.",
+    "path": "generated/english/glm_tts/fixed/fixed_036.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 51,
+    "text": "Electric vehicles are gaining popularity as battery technology continues improving.",
+    "path": "generated/english/glm_tts/fixed/fixed_051.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 89,
+    "text": "Online learning platforms make education accessible to people everywhere.",
+    "path": "generated/english/glm_tts/fixed/fixed_089.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 24,
+    "text": "Renewable energy sources are becoming more affordable and widely available.",
+    "path": "generated/english/glm_tts/fixed/fixed_024.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 2,
+    "text": "The quick brown fox jumps over the lazy dog near the riverbank.",
+    "path": "generated/english/glm_tts/fixed/fixed_002.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 7,
+    "text": "We all know that a proper education is the key to success in life.",
+    "path": "generated/english/glm_tts/fixed/fixed_007.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 26,
+    "text": "Small businesses are the backbone of many local community economies.",
+    "path": "generated/english/glm_tts/fixed/fixed_026.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 73,
+    "text": "Wearable technology devices help people monitor their fitness and health.",
+    "path": "generated/english/glm_tts/fixed/fixed_073.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 6,
+    "text": "People look but they do not see the beauty around them every day.",
+    "path": "generated/english/glm_tts/fixed/fixed_006.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 57,
+    "text": "Professional development opportunities help employees advance in their careers.",
+    "path": "generated/english/glm_tts/fixed/fixed_057.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 47,
+    "text": "Financial literacy education helps young people make better money decisions.",
+    "path": "generated/english/glm_tts/fixed/fixed_047.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 71,
+    "text": "Organic farming methods avoid synthetic pesticides and chemical fertilizers entirely.",
+    "path": "generated/english/glm_tts/fixed/fixed_071.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 81,
+    "text": "Local journalism plays a vital role in keeping communities informed.",
+    "path": "generated/english/glm_tts/fixed/fixed_081.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 88,
+    "text": "The architectural landmark has become a popular tourist destination worldwide.",
+    "path": "generated/english/glm_tts/fixed/fixed_088.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 32,
+    "text": "The vintage car collection attracted enthusiasts from around the entire world.",
+    "path": "generated/english/glm_tts/fixed/fixed_032.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 79,
+    "text": "Preventive healthcare measures can significantly reduce long term medical costs.",
+    "path": "generated/english/glm_tts/fixed/fixed_079.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 85,
+    "text": "Virtual reality technology creates immersive experiences for entertainment and training.",
+    "path": "generated/english/glm_tts/fixed/fixed_085.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 74,
+    "text": "The restoration project preserved the historic building for future generations.",
+    "path": "generated/english/glm_tts/fixed/fixed_074.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 82,
+    "text": "The renewable energy project will provide clean power to thousands.",
+    "path": "generated/english/glm_tts/fixed/fixed_082.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 96,
+    "text": "The transportation infrastructure project will improve regional connectivity significantly.",
+    "path": "generated/english/glm_tts/fixed/fixed_096.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 46,
+    "text": "The art exhibition showcased works from both emerging and established artists.",
+    "path": "generated/english/glm_tts/fixed/fixed_046.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 1,
+    "text": "Please call Stella and ask her to bring these things with her from the store.",
+    "path": "generated/english/glm_tts/fixed/fixed_001.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 11,
+    "text": "The stock market showed significant gains following the economic report release.",
+    "path": "generated/english/glm_tts/fixed/fixed_011.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 66,
+    "text": "The book club meets monthly to discuss selected literary works together.",
+    "path": "generated/english/glm_tts/fixed/fixed_066.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 23,
+    "text": "The library contains thousands of books spanning every subject imaginable.",
+    "path": "generated/english/glm_tts/fixed/fixed_023.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 43,
+    "text": "Culinary traditions are passed down through generations preserving cultural heritage.",
+    "path": "generated/english/glm_tts/fixed/fixed_043.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 91,
+    "text": "Precision agriculture techniques help farmers optimize crop yields sustainably.",
+    "path": "generated/english/glm_tts/fixed/fixed_091.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 69,
+    "text": "Mental health awareness campaigns help reduce stigma surrounding psychological issues.",
+    "path": "generated/english/glm_tts/fixed/fixed_069.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 9,
+    "text": "Artificial intelligence is transforming how we interact with computers daily.",
+    "path": "generated/english/glm_tts/fixed/fixed_009.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 12,
+    "text": "Healthcare workers deserve recognition for their dedication during difficult times.",
+    "path": "generated/english/glm_tts/fixed/fixed_012.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 84,
+    "text": "The mentorship program connects experienced professionals with aspiring newcomers.",
+    "path": "generated/english/glm_tts/fixed/fixed_084.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 97,
+    "text": "Citizen science initiatives engage the public in meaningful research activities.",
+    "path": "generated/english/glm_tts/fixed/fixed_097.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 77,
+    "text": "Inclusive education ensures all students have equal learning opportunities.",
+    "path": "generated/english/glm_tts/fixed/fixed_077.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 25,
+    "text": "The concert hall was filled with enthusiastic fans awaiting the performance.",
+    "path": "generated/english/glm_tts/fixed/fixed_025.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 99,
+    "text": "Smart city technologies improve urban services and quality of life.",
+    "path": "generated/english/glm_tts/fixed/fixed_099.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 34,
+    "text": "The theatrical production received standing ovations from the captivated audience.",
+    "path": "generated/english/glm_tts/fixed/fixed_034.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 31,
+    "text": "International cooperation is essential for addressing global challenges effectively.",
+    "path": "generated/english/glm_tts/fixed/fixed_031.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 98,
+    "text": "The wellness retreat offers programs focused on relaxation and rejuvenation.",
+    "path": "generated/english/glm_tts/fixed/fixed_098.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 59,
+    "text": "Cybersecurity measures are essential for protecting sensitive personal data online.",
+    "path": "generated/english/glm_tts/fixed/fixed_059.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 68,
+    "text": "The science fair projects demonstrated creativity and scientific thinking skills.",
+    "path": "generated/english/glm_tts/fixed/fixed_068.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 8,
+    "text": "The technology sector continues to grow at an unprecedented rate this year.",
+    "path": "generated/english/glm_tts/fixed/fixed_008.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 80,
+    "text": "The robotics competition challenged teams to build innovative automated machines.",
+    "path": "generated/english/glm_tts/fixed/fixed_080.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 22,
+    "text": "Regular exercise combined with proper nutrition leads to better health outcomes.",
+    "path": "generated/english/glm_tts/fixed/fixed_022.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 49,
+    "text": "Remote work arrangements have become increasingly common in many industries today.",
+    "path": "generated/english/glm_tts/fixed/fixed_049.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 14,
+    "text": "The ancient ruins tell stories of civilizations that flourished long ago.",
+    "path": "generated/english/glm_tts/fixed/fixed_014.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 87,
+    "text": "Childhood vaccination programs have dramatically reduced the spread of diseases.",
+    "path": "generated/english/glm_tts/fixed/fixed_087.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 76,
+    "text": "The volunteer firefighters risk their lives to protect community members.",
+    "path": "generated/english/glm_tts/fixed/fixed_076.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 17,
+    "text": "The mountain peaks were covered with snow even in the summer months.",
+    "path": "generated/english/glm_tts/fixed/fixed_017.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 53,
+    "text": "Meditation and mindfulness practices can reduce stress and improve mental clarity.",
+    "path": "generated/english/glm_tts/fixed/fixed_053.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 19,
+    "text": "Public transportation systems help reduce traffic congestion in urban areas.",
+    "path": "generated/english/glm_tts/fixed/fixed_019.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 38,
+    "text": "The symphony orchestra performed classical masterpieces with exceptional precision tonight.",
+    "path": "generated/english/glm_tts/fixed/fixed_038.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 3,
+    "text": "She had your dark suit in greasy wash water all year long.",
+    "path": "generated/english/glm_tts/fixed/fixed_003.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 65,
+    "text": "Genetic research is advancing our understanding of inherited diseases significantly.",
+    "path": "generated/english/glm_tts/fixed/fixed_065.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 35,
+    "text": "Sustainable farming practices help preserve soil health for future generations.",
+    "path": "generated/english/glm_tts/fixed/fixed_035.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 50,
+    "text": "The historical novel brings past events to life through compelling storytelling.",
+    "path": "generated/english/glm_tts/fixed/fixed_050.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 28,
+    "text": "Professional athletes train intensively to maintain their competitive edge always.",
+    "path": "generated/english/glm_tts/fixed/fixed_028.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 62,
+    "text": "The scholarship program supports talented students from disadvantaged backgrounds.",
+    "path": "generated/english/glm_tts/fixed/fixed_062.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 63,
+    "text": "Streaming services have changed how people consume entertainment media content.",
+    "path": "generated/english/glm_tts/fixed/fixed_063.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 67,
+    "text": "Affordable housing initiatives aim to address growing urban accommodation challenges.",
+    "path": "generated/english/glm_tts/fixed/fixed_067.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 92,
+    "text": "The music festival attracts performers and audiences from around the world.",
+    "path": "generated/english/glm_tts/fixed/fixed_092.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 55,
+    "text": "Community gardens bring neighbors together while providing fresh local produce.",
+    "path": "generated/english/glm_tts/fixed/fixed_055.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 33,
+    "text": "Quality customer service builds lasting relationships between businesses and clients.",
+    "path": "generated/english/glm_tts/fixed/fixed_033.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 56,
+    "text": "The investigative report uncovered important information about corporate practices.",
+    "path": "generated/english/glm_tts/fixed/fixed_056.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 5,
+    "text": "When the sunlight strikes raindrops in the air, they act as a prism.",
+    "path": "generated/english/glm_tts/fixed/fixed_005.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "fixed",
+    "index": 95,
+    "text": "Community theater productions provide opportunities for local performing artists.",
+    "path": "generated/english/glm_tts/fixed/fixed_095.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 78,
+    "text": "The festival celebrates cultural traditions passed down through many generations.",
+    "path": "generated/english/glm_tts/random/random_078.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 13,
+    "text": "Recycled materials were used extensively in the building's construction process.",
+    "path": "generated/english/glm_tts/random/random_013.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 29,
+    "text": "Fresh seafood is delivered to the restaurant every morning without fail.",
+    "path": "generated/english/glm_tts/random/random_029.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 40,
+    "text": "Food banks have seen increased demand during the economic downturn period.",
+    "path": "generated/english/glm_tts/random/random_040.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 27,
+    "text": "The symphony orchestra will perform works by Mozart and Beethoven tonight.",
+    "path": "generated/english/glm_tts/random/random_027.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 4,
+    "text": "Scientists discovered a high high high concentration of rare minerals in the asteroid samples.",
+    "path": "generated/english/glm_tts/random/random_004.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 21,
+    "text": "Autumn leaves painted the forest floor in shades of gold and crimson.",
+    "path": "generated/english/glm_tts/random/random_021.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 94,
+    "text": "Cloud computing allows businesses to scale their operations more flexibly.",
+    "path": "generated/english/glm_tts/random/random_094.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 44,
+    "text": "The app uses artificial intelligence to identify plants from photographs instantly.",
+    "path": "generated/english/glm_tts/random/random_044.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 61,
+    "text": "Autonomous vehicles are being tested on public roads in several cities.",
+    "path": "generated/english/glm_tts/random/random_061.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 86,
+    "text": "Mindfulness training has been incorporated into some school curriculums recently.",
+    "path": "generated/english/glm_tts/random/random_086.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 83,
+    "text": "The estuary serves as a nursery habitat for many commercial fish species.",
+    "path": "generated/english/glm_tts/random/random_083.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 20,
+    "text": "Traditional crafts are being preserved through community education programs now.",
+    "path": "generated/english/glm_tts/random/random_020.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 75,
+    "text": "The documentary examines the history and future of public transportation systems.",
+    "path": "generated/english/glm_tts/random/random_075.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 10,
+    "text": "The debate tournament attracts high school students from across the state.",
+    "path": "generated/english/glm_tts/random/random_010.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 16,
+    "text": "The architecture reflects influences from both European and indigenous traditions.",
+    "path": "generated/english/glm_tts/random/random_016.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 54,
+    "text": "The podcast interviews people who have made major career changes successfully.",
+    "path": "generated/english/glm_tts/random/random_054.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 93,
+    "text": "The fitness app tracks workouts and provides personalized training recommendations daily.",
+    "path": "generated/english/glm_tts/random/random_093.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 72,
+    "text": "Proper hydration is essential for maintaining optimal physical performance levels.",
+    "path": "generated/english/glm_tts/random/random_072.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 60,
+    "text": "The investigation uncovered evidence of financial irregularities in the organization.",
+    "path": "generated/english/glm_tts/random/random_060.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 70,
+    "text": "The documentary follows farmers transitioning to regenerative agriculture practices.",
+    "path": "generated/english/glm_tts/random/random_070.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 58,
+    "text": "The choir performed traditional songs from various cultures around the world.",
+    "path": "generated/english/glm_tts/random/random_058.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 64,
+    "text": "Streaming services have fundamentally changed the entertainment industry landscape completely.",
+    "path": "generated/english/glm_tts/random/random_064.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 37,
+    "text": "The meeting has been rescheduled to three o'clock this afternoon.",
+    "path": "generated/english/glm_tts/random/random_037.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 90,
+    "text": "The art installation transforms the public space into an immersive experience.",
+    "path": "generated/english/glm_tts/random/random_090.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 45,
+    "text": "The anthology brings together writing about the immigrant experience in America.",
+    "path": "generated/english/glm_tts/random/random_045.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 48,
+    "text": "Adaptive reuse projects have converted old factories into vibrant mixed use spaces.",
+    "path": "generated/english/glm_tts/random/random_048.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 15,
+    "text": "The city council approved new regulations for downtown parking yesterday.",
+    "path": "generated/english/glm_tts/random/random_015.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 39,
+    "text": "The aroma of freshly baked bread filled the cozy kitchen completely.",
+    "path": "generated/english/glm_tts/random/random_039.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 30,
+    "text": "The flight departs at seven thirty and arrives at ten fifteen.",
+    "path": "generated/english/glm_tts/random/random_030.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 41,
+    "text": "The botanical survey identified several plant species new to scientific records.",
+    "path": "generated/english/glm_tts/random/random_041.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 52,
+    "text": "Online tutoring platforms connect students with teachers around the world easily.",
+    "path": "generated/english/glm_tts/random/random_052.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 42,
+    "text": "The national team secured a decisive victory in the championship finals.",
+    "path": "generated/english/glm_tts/random/random_042.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 18,
+    "text": "The accelerator program helps social entrepreneurs scale their impact effectively.",
+    "path": "generated/english/glm_tts/random/random_018.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 100,
+    "text": "Electric ferries are being introduced on routes in several coastal cities.",
+    "path": "generated/english/glm_tts/random/random_100.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 36,
+    "text": "Snow covered the rooftops creating a picturesque winter wonderland scene.",
+    "path": "generated/english/glm_tts/random/random_036.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 51,
+    "text": "The scholarship program supports first generation college students financially each year.",
+    "path": "generated/english/glm_tts/random/random_051.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 89,
+    "text": "Citizen science projects engage the public in collecting valuable research data.",
+    "path": "generated/english/glm_tts/random/random_089.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 24,
+    "text": "The grant supports projects that use art to promote community healing.",
+    "path": "generated/english/glm_tts/random/random_024.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 2,
+    "text": "Electric buses are replacing diesel vehicles in the city's transit fleet.",
+    "path": "generated/english/glm_tts/random/random_002.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 7,
+    "text": "Online forums provide support communities for people with rare medical conditions.",
+    "path": "generated/english/glm_tts/random/random_007.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 26,
+    "text": "The ancient manuscript was carefully restored by conservation experts recently.",
+    "path": "generated/english/glm_tts/random/random_026.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 73,
+    "text": "The exhibition explores the intersection of technology and traditional craft practices.",
+    "path": "generated/english/glm_tts/random/random_073.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 6,
+    "text": "The exhibition showcases designs for more sustainable consumer products overall.",
+    "path": "generated/english/glm_tts/random/random_006.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 57,
+    "text": "The memoir describes the author's journey from poverty to professional success.",
+    "path": "generated/english/glm_tts/random/random_057.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 47,
+    "text": "Artificial intelligence algorithms learn patterns from large datasets efficiently.",
+    "path": "generated/english/glm_tts/random/random_047.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 71,
+    "text": "Digital payment systems are replacing cash transactions in many countries rapidly.",
+    "path": "generated/english/glm_tts/random/random_071.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 81,
+    "text": "What would you do if you won the lottery tomorrow morning?",
+    "path": "generated/english/glm_tts/random/random_081.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 88,
+    "text": "Craft breweries have revitalized downtown areas in many small towns recently.",
+    "path": "generated/english/glm_tts/random/random_088.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 32,
+    "text": "Meditation apps have introduced millions of people to mindfulness practices now.",
+    "path": "generated/english/glm_tts/random/random_032.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 79,
+    "text": "The fellowship supports researchers studying solutions to plastic pollution problems.",
+    "path": "generated/english/glm_tts/random/random_079.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 85,
+    "text": "The volcano has shown signs of increased activity in recent weeks.",
+    "path": "generated/english/glm_tts/random/random_085.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 74,
+    "text": "Citizen assemblies bring together randomly selected residents to deliberate policy.",
+    "path": "generated/english/glm_tts/random/random_074.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 82,
+    "text": "The human brain contains approximately eighty six billion neurons total.",
+    "path": "generated/english/glm_tts/random/random_082.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 96,
+    "text": "The dance troupe combines classical technique with contemporary choreography beautifully.",
+    "path": "generated/english/glm_tts/random/random_096.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 46,
+    "text": "Community fridges help reduce food waste while addressing food insecurity issues.",
+    "path": "generated/english/glm_tts/random/random_046.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 1,
+    "text": "The estuary restoration project removed invasive species and planted native vegetation.",
+    "path": "generated/english/glm_tts/random/random_001.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 11,
+    "text": "Sometimes the simplest solutions are the most effective ones available.",
+    "path": "generated/english/glm_tts/random/random_011.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 66,
+    "text": "Archaeological excavations revealed evidence of trade networks spanning multiple continents.",
+    "path": "generated/english/glm_tts/random/random_066.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 23,
+    "text": "Could you explain how this machine works in simple terms please?",
+    "path": "generated/english/glm_tts/random/random_023.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 43,
+    "text": "The new software update includes enhanced security features and bug fixes.",
+    "path": "generated/english/glm_tts/random/random_043.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 91,
+    "text": "The library offers free computer classes for senior citizens every Tuesday.",
+    "path": "generated/english/glm_tts/random/random_091.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 69,
+    "text": "Street art tours have become popular attractions in many major cities.",
+    "path": "generated/english/glm_tts/random/random_069.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 9,
+    "text": "The graphic novel addresses complex social issues through visual storytelling effectively.",
+    "path": "generated/english/glm_tts/random/random_009.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 12,
+    "text": "Tactical urbanism projects test ideas for improving public spaces temporarily first.",
+    "path": "generated/english/glm_tts/random/random_012.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 84,
+    "text": "The symphony commissioned new works from contemporary composers this concert season.",
+    "path": "generated/english/glm_tts/random/random_084.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 97,
+    "text": "Renewable energy sources now account for thirty percent of electricity generation.",
+    "path": "generated/english/glm_tts/random/random_097.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 77,
+    "text": "Social media platforms have become important tools for political organizing today.",
+    "path": "generated/english/glm_tts/random/random_077.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 25,
+    "text": "The best part about traveling is experiencing different cultures firsthand.",
+    "path": "generated/english/glm_tts/random/random_025.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 99,
+    "text": "Migratory birds travel thousands of miles between their seasonal habitats annually.",
+    "path": "generated/english/glm_tts/random/random_099.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 34,
+    "text": "The chef prepared an exquisite five course meal for the guests.",
+    "path": "generated/english/glm_tts/random/random_034.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 31,
+    "text": "Would you prefer to sit inside or on the outdoor patio?",
+    "path": "generated/english/glm_tts/random/random_031.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 98,
+    "text": "Dark sky preserves protect areas where stars can be seen clearly.",
+    "path": "generated/english/glm_tts/random/random_098.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 59,
+    "text": "Green roofs help reduce urban heat island effects in dense cities.",
+    "path": "generated/english/glm_tts/random/random_059.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 68,
+    "text": "The biography reveals little known details about the historical figure's life.",
+    "path": "generated/english/glm_tts/random/random_068.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 8,
+    "text": "Reforestation efforts have planted over one million trees in the region.",
+    "path": "generated/english/glm_tts/random/random_008.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 80,
+    "text": "Traffic congestion has decreased since the new bypass road opened.",
+    "path": "generated/english/glm_tts/random/random_080.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 22,
+    "text": "The shipping company implemented carbon neutral delivery options last quarter.",
+    "path": "generated/english/glm_tts/random/random_022.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 49,
+    "text": "Desalination plants are providing fresh water to drought affected coastal areas.",
+    "path": "generated/english/glm_tts/random/random_049.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 14,
+    "text": "Community development financial institutions provide loans to underserved neighborhoods.",
+    "path": "generated/english/glm_tts/random/random_014.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 87,
+    "text": "Urban beekeeping has become increasingly popular among city dwelling hobbyists.",
+    "path": "generated/english/glm_tts/random/random_087.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 76,
+    "text": "The instructions clearly state that assembly requires two people minimum.",
+    "path": "generated/english/glm_tts/random/random_076.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 17,
+    "text": "The fashion industry is moving toward more sustainable production methods now.",
+    "path": "generated/english/glm_tts/random/random_017.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 53,
+    "text": "Seed libraries allow gardeners to share and preserve heirloom plant varieties.",
+    "path": "generated/english/glm_tts/random/random_053.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 19,
+    "text": "The historic theater will undergo renovations starting next spring season.",
+    "path": "generated/english/glm_tts/random/random_019.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 38,
+    "text": "Scientists warn that coral reefs face extinction without immediate action.",
+    "path": "generated/english/glm_tts/random/random_038.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 3,
+    "text": "The newspaper has been published continuously for over one hundred fifty years.",
+    "path": "generated/english/glm_tts/random/random_003.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 65,
+    "text": "The renovation preserved the building's historic character while adding modern amenities.",
+    "path": "generated/english/glm_tts/random/random_065.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 35,
+    "text": "Participatory budgeting allows residents to decide how public funds are spent.",
+    "path": "generated/english/glm_tts/random/random_035.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 50,
+    "text": "The nature reserve provides habitat for several endangered species of birds.",
+    "path": "generated/english/glm_tts/random/random_050.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 28,
+    "text": "Repair cafes teach people how to fix broken items instead of discarding.",
+    "path": "generated/english/glm_tts/random/random_028.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 62,
+    "text": "Podcasts have emerged as a popular medium for storytelling and journalism.",
+    "path": "generated/english/glm_tts/random/random_062.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 63,
+    "text": "The theater company produces plays written by emerging local playwrights annually.",
+    "path": "generated/english/glm_tts/random/random_063.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 67,
+    "text": "The anthology features essays examining technology's impact on modern relationships.",
+    "path": "generated/english/glm_tts/random/random_067.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 92,
+    "text": "The committee will review all applications and announce decisions next month.",
+    "path": "generated/english/glm_tts/random/random_092.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 55,
+    "text": "The documentary series profiles individuals working on climate change solutions.",
+    "path": "generated/english/glm_tts/random/random_055.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 33,
+    "text": "Retirement savings should begin as early as possible for best results.",
+    "path": "generated/english/glm_tts/random/random_033.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 56,
+    "text": "The podcast explores unsolved mysteries from history using modern investigation techniques.",
+    "path": "generated/english/glm_tts/random/random_056.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 5,
+    "text": "Online shopping has transformed how consumers purchase everyday products now.",
+    "path": "generated/english/glm_tts/random/random_005.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "glm_tts",
+    "language": "english",
+    "type": "random",
+    "index": 95,
+    "text": "Community land trusts help maintain affordable housing in gentrifying neighborhoods.",
+    "path": "generated/english/glm_tts/random/random_095.wav",
+    "sample_rate": 24000
+  }
+]

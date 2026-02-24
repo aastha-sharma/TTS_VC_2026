@@ -1,0 +1,1802 @@
+[
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 1,
+    "text": "Por favor llama a María y pídele que traiga estas cosas de la tienda.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_001.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 2,
+    "text": "El rápido zorro marrón salta sobre el perro perezoso cerca del río.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_002.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 3,
+    "text": "La tecnología está cambiando la forma en que vivimos y trabajamos.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_003.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 4,
+    "text": "Los científicos descubrieron nuevas especies en la selva amazónica recientemente.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_004.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 5,
+    "text": "La educación es fundamental para el desarrollo de cualquier sociedad moderna.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_005.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 6,
+    "text": "El cambio climático afecta a comunidades en todo el mundo cada día.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_006.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 7,
+    "text": "La música tradicional refleja la rica historia cultural de cada región.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_007.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 8,
+    "text": "Los estudiantes universitarios se preparan para enfrentar nuevos desafíos profesionales.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_008.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 9,
+    "text": "El sistema de salud necesita reformas para atender mejor a la población.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_009.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 10,
+    "text": "Las energías renovables son esenciales para un futuro más sostenible.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_010.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 11,
+    "text": "El arte contemporáneo desafía las convenciones establecidas de maneras interesantes.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_011.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 12,
+    "text": "Los agricultores trabajan arduamente para alimentar a millones de personas.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_012.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 13,
+    "text": "La literatura latinoamericana ha ganado reconocimiento internacional en décadas recientes.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_013.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 14,
+    "text": "El transporte público reduce la contaminación en las grandes ciudades.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_014.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 15,
+    "text": "Los deportistas entrenan durante años para competir en eventos internacionales.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_015.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 16,
+    "text": "La gastronomía española es reconocida mundialmente por su variedad y sabor.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_016.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 17,
+    "text": "Los avances médicos han aumentado significativamente la esperanza de vida.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_017.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 18,
+    "text": "El turismo sostenible protege los recursos naturales y culturales locales.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_018.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 19,
+    "text": "La democracia requiere la participación activa de todos los ciudadanos.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_019.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 20,
+    "text": "Los emprendedores crean empleos y estimulan la economía de sus comunidades.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_020.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 21,
+    "text": "El aprendizaje de idiomas abre puertas a nuevas oportunidades laborales.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_021.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 22,
+    "text": "La arquitectura moderna combina funcionalidad con diseño estético innovador.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_022.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 23,
+    "text": "Los derechos humanos deben ser respetados en todas las naciones del mundo.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_023.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 24,
+    "text": "El comercio electrónico ha transformado la manera de comprar productos.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_024.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 25,
+    "text": "La conservación de la biodiversidad es crucial para el equilibrio ecológico.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_025.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 26,
+    "text": "Los medios de comunicación informan sobre eventos importantes cada día.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_026.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 27,
+    "text": "La inteligencia artificial está revolucionando múltiples industrias actualmente.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_027.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 28,
+    "text": "El voluntariado fortalece los lazos comunitarios y ayuda a quienes necesitan.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_028.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 29,
+    "text": "La investigación científica busca soluciones a los problemas más urgentes.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_029.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 30,
+    "text": "El cine español ha producido películas aclamadas internacionalmente.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_030.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 31,
+    "text": "La igualdad de género es un objetivo fundamental para la sociedad.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_031.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 32,
+    "text": "Los museos preservan y exhiben tesoros culturales para futuras generaciones.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_032.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 33,
+    "text": "El desarrollo urbano debe considerar la calidad de vida de los habitantes.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_033.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 34,
+    "text": "La lectura estimula la imaginación y expande el conocimiento personal.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_034.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 35,
+    "text": "Los festivales culturales celebran las tradiciones y la diversidad regional.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_035.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 36,
+    "text": "La seguridad alimentaria es una preocupación global que requiere atención.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_036.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 37,
+    "text": "El periodismo independiente es vital para una sociedad bien informada.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_037.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 38,
+    "text": "Los parques nacionales protegen ecosistemas únicos y especies en peligro.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_038.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 39,
+    "text": "La cooperación internacional facilita el progreso en múltiples áreas importantes.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_039.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 40,
+    "text": "El teatro continúa siendo una forma de expresión artística muy valorada.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_040.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 41,
+    "text": "La salud mental merece la misma atención que la salud física.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_041.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 42,
+    "text": "Los mercados locales ofrecen productos frescos directamente de los productores.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_042.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 43,
+    "text": "La innovación tecnológica impulsa el crecimiento económico en todo el mundo.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_043.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 44,
+    "text": "El respeto por las diferencias culturales enriquece nuestra convivencia diaria.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_044.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 45,
+    "text": "Los programas educativos deben adaptarse a las necesidades del siglo actual.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_045.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 46,
+    "text": "La música clásica sigue emocionando a audiencias de todas las edades.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_046.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 47,
+    "text": "El reciclaje reduce el impacto ambiental de nuestro consumo diario.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_047.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 48,
+    "text": "Los servicios públicos son esenciales para el bienestar de la comunidad.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_048.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 49,
+    "text": "La fotografía captura momentos que permanecen en nuestra memoria para siempre.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_049.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 50,
+    "text": "El deporte fomenta valores como el trabajo en equipo y la disciplina.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_050.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 51,
+    "text": "La poesía expresa emociones profundas de maneras únicas y conmovedoras.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_051.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 52,
+    "text": "Los avances en telecomunicaciones conectan personas en diferentes continentes instantáneamente.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_052.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 53,
+    "text": "La agricultura orgánica produce alimentos sin químicos artificiales dañinos.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_053.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 54,
+    "text": "El ballet combina gracia física con expresión artística de forma hermosa.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_054.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 55,
+    "text": "Los programas sociales apoyan a familias en situaciones de vulnerabilidad.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_055.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 56,
+    "text": "La astronomía nos ayuda a comprender nuestro lugar en el universo.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_056.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 57,
+    "text": "El diseño gráfico comunica ideas visualmente de manera efectiva y atractiva.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_057.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 58,
+    "text": "Los bosques tropicales albergan una increíble diversidad de vida silvestre.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_058.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 59,
+    "text": "La radio sigue siendo un medio de comunicación importante en zonas rurales.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_059.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 60,
+    "text": "El yoga y la meditación promueven el bienestar físico y mental.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_060.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 61,
+    "text": "Los descubrimientos arqueológicos revelan secretos de civilizaciones antiguas perdidas.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_061.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 62,
+    "text": "La moda refleja cambios sociales y culturales a través del tiempo.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_062.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 63,
+    "text": "Los humedales son ecosistemas vitales que necesitan protección urgente ahora.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_063.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 64,
+    "text": "El ajedrez desarrolla habilidades de pensamiento estratégico y concentración mental.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_064.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 65,
+    "text": "La danza folklórica preserva tradiciones transmitidas de generación en generación.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_065.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 66,
+    "text": "Los observatorios astronómicos permiten estudiar objetos celestes distantes con precisión.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_066.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 67,
+    "text": "La cerámica artesanal representa técnicas heredadas durante miles de años.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_067.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 68,
+    "text": "El senderismo ofrece oportunidades para conectar con la naturaleza profundamente.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_068.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 69,
+    "text": "Los acuarios educan al público sobre la vida marina y su conservación.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_069.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 70,
+    "text": "La escultura transforma materiales simples en obras de arte extraordinarias.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_070.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 71,
+    "text": "Los jardines botánicos conservan especies vegetales de todo el planeta.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_071.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 72,
+    "text": "El periodismo de investigación destapa irregularidades que afectan al público.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_072.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 73,
+    "text": "La ópera combina música y drama en espectáculos verdaderamente grandiosos.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_073.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 74,
+    "text": "Los refugios de animales cuidan mascotas abandonadas buscando nuevos hogares.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_074.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 75,
+    "text": "La caligrafía es un arte que requiere paciencia y precisión constante.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_075.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 76,
+    "text": "El alpinismo desafía los límites físicos y mentales de los escaladores.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_076.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 77,
+    "text": "Los planetarios ofrecen experiencias educativas sobre el cosmos fascinantes para todos.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_077.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 78,
+    "text": "La orfebrería convierte metales preciosos en joyas de gran belleza artística.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_078.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 79,
+    "text": "El ciclismo urbano reduce la contaminación y mejora la salud personal.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_079.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 80,
+    "text": "Los santuarios naturales ofrecen refugio a especies amenazadas de extinción.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_080.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 81,
+    "text": "La ilustración infantil estimula la creatividad y el amor por la lectura.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_081.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 82,
+    "text": "El surf conecta a las personas con el poder del océano directamente.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_082.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 83,
+    "text": "Los archivos históricos preservan documentos importantes para la investigación académica.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_083.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 84,
+    "text": "La jardinería urbana transforma espacios grises en oasis verdes comunitarios.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_084.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 85,
+    "text": "El patinaje artístico combina atletismo con expresión artística sobre el hielo.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_085.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 86,
+    "text": "Los centros culturales promueven actividades artísticas accesibles para toda la comunidad.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_086.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 87,
+    "text": "La apicultura sostenible protege a las abejas y la polinización natural.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_087.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 88,
+    "text": "El origami transforma papel simple en figuras tridimensionales sorprendentes y bellas.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_088.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 89,
+    "text": "Los faros históricos guiaron navegantes durante siglos en costas peligrosas.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_089.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 90,
+    "text": "La viticultura produce vinos que reflejan el carácter único del terreno.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_090.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 91,
+    "text": "El kayak permite explorar ríos y costas desde una perspectiva única.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_091.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 92,
+    "text": "Los murales urbanos transforman paredes grises en galerías de arte público.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_092.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 93,
+    "text": "La ebanistería crea muebles funcionales que también son obras de arte.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_093.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 94,
+    "text": "El buceo revela mundos submarinos de increíble belleza y diversidad biológica.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_094.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 95,
+    "text": "Los mercados artesanales exhiben productos únicos hechos con dedicación y talento.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_095.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 96,
+    "text": "La equitación desarrolla conexiones profundas entre jinetes y sus caballos.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_096.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 97,
+    "text": "Los festivales gastronómicos celebran sabores tradicionales y creaciones culinarias innovadoras.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_097.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 98,
+    "text": "La navegación a vela enseña sobre el viento y las corrientes marinas.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_098.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 99,
+    "text": "Los talleres comunitarios transmiten oficios tradicionales a nuevas generaciones de artesanos.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_099.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "fixed",
+    "index": 100,
+    "text": "La observación de aves conecta a las personas con la naturaleza silvestre.",
+    "path": "generated/spanish/chatterbox_ml/fixed/fixed_100.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 1,
+    "text": "El ayuntamiento aprobó nuevas regulaciones para el estacionamiento del centro ayer.",
+    "path": "generated/spanish/chatterbox_ml/random/random_001.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 2,
+    "text": "Los científicos descubrieron una alta concentración de minerales raros en las muestras.",
+    "path": "generated/spanish/chatterbox_ml/random/random_002.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 3,
+    "text": "La empresa tecnológica anunció planes para abrir una nueva sede en Madrid.",
+    "path": "generated/spanish/chatterbox_ml/random/random_003.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 4,
+    "text": "Los meteorólogos predicen que las temperaturas bajarán significativamente este fin de semana.",
+    "path": "generated/spanish/chatterbox_ml/random/random_004.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 5,
+    "text": "El equipo nacional aseguró una victoria decisiva en las finales del campeonato.",
+    "path": "generated/spanish/chatterbox_ml/random/random_005.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 6,
+    "text": "Los investigadores publicaron hallazgos que vinculan el ejercicio con mejor función cognitiva.",
+    "path": "generated/spanish/chatterbox_ml/random/random_006.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 7,
+    "text": "El teatro histórico será renovado a partir de la próxima primavera.",
+    "path": "generated/spanish/chatterbox_ml/random/random_007.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 8,
+    "text": "Los negocios locales reportaron mayores ventas durante el período de compras navideñas.",
+    "path": "generated/spanish/chatterbox_ml/random/random_008.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 9,
+    "text": "La universidad recibió una donación importante para su programa de becas.",
+    "path": "generated/spanish/chatterbox_ml/random/random_009.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 10,
+    "text": "Los grupos ambientalistas celebraron la aprobación de nueva legislación de conservación.",
+    "path": "generated/spanish/chatterbox_ml/random/random_010.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 11,
+    "text": "Creo que deberíamos considerar todas las opciones antes de tomar una decisión.",
+    "path": "generated/spanish/chatterbox_ml/random/random_011.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 12,
+    "text": "¿Alguna vez te has preguntado por qué el cielo parece azul durante el día?",
+    "path": "generated/spanish/chatterbox_ml/random/random_012.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 13,
+    "text": "Lo mejor de viajar es experimentar diferentes culturas de primera mano.",
+    "path": "generated/spanish/chatterbox_ml/random/random_013.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 14,
+    "text": "Mi abuela siempre decía que la paciencia es la clave del éxito.",
+    "path": "generated/spanish/chatterbox_ml/random/random_014.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 15,
+    "text": "Parece que la tecnología está cambiando más rápido de lo que podemos adaptarnos.",
+    "path": "generated/spanish/chatterbox_ml/random/random_015.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 16,
+    "text": "La película fue mucho mejor de lo que esperaba honestamente.",
+    "path": "generated/spanish/chatterbox_ml/random/random_016.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 17,
+    "text": "A veces las soluciones más simples son las más efectivas disponibles.",
+    "path": "generated/spanish/chatterbox_ml/random/random_017.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 18,
+    "text": "Recuerdo cuando este vecindario se veía completamente diferente hace años.",
+    "path": "generated/spanish/chatterbox_ml/random/random_018.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 19,
+    "text": "La receta requiere ingredientes frescos del mercado de agricultores local.",
+    "path": "generated/spanish/chatterbox_ml/random/random_019.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 20,
+    "text": "Aprender un nuevo idioma abre puertas para entender diferentes perspectivas.",
+    "path": "generated/spanish/chatterbox_ml/random/random_020.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 21,
+    "text": "El antiguo castillo se alzaba majestuosamente sobre el acantilado frente al mar.",
+    "path": "generated/spanish/chatterbox_ml/random/random_021.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 22,
+    "text": "Las hojas de otoño pintaron el suelo del bosque en tonos dorados y carmesí.",
+    "path": "generated/spanish/chatterbox_ml/random/random_022.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 23,
+    "text": "El bullicioso mercado estaba lleno de vendedores ofreciendo especias exóticas.",
+    "path": "generated/spanish/chatterbox_ml/random/random_023.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 24,
+    "text": "Un arroyo tranquilo serpenteaba a través del pacífico valle montañoso.",
+    "path": "generated/spanish/chatterbox_ml/random/random_024.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 25,
+    "text": "El haz del faro atravesaba la espesa niebla guiando los barcos.",
+    "path": "generated/spanish/chatterbox_ml/random/random_025.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 26,
+    "text": "Las estrellas brillaban intensamente en el cielo nocturno sobre el desierto.",
+    "path": "generated/spanish/chatterbox_ml/random/random_026.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 27,
+    "text": "El aroma del pan recién horneado llenaba la acogedora cocina completamente.",
+    "path": "generated/spanish/chatterbox_ml/random/random_027.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 28,
+    "text": "Las olas rompían rítmicamente contra la costa rocosa al atardecer hoy.",
+    "path": "generated/spanish/chatterbox_ml/random/random_028.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 29,
+    "text": "El jardín estaba lleno de coloridas mariposas y abejas zumbando.",
+    "path": "generated/spanish/chatterbox_ml/random/random_029.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 30,
+    "text": "La nieve cubrió los tejados creando un pintoresco paisaje invernal.",
+    "path": "generated/spanish/chatterbox_ml/random/random_030.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 31,
+    "text": "La nueva actualización de software incluye características de seguridad mejoradas.",
+    "path": "generated/spanish/chatterbox_ml/random/random_031.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 32,
+    "text": "Los vehículos eléctricos se están volviendo más asequibles cada año.",
+    "path": "generated/spanish/chatterbox_ml/random/random_032.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 33,
+    "text": "El cerebro humano contiene aproximadamente ochenta y seis mil millones de neuronas.",
+    "path": "generated/spanish/chatterbox_ml/random/random_033.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 34,
+    "text": "Las fuentes de energía renovable ahora representan el treinta por ciento.",
+    "path": "generated/spanish/chatterbox_ml/random/random_034.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 35,
+    "text": "El telescopio puede detectar objetos a miles de millones de años luz.",
+    "path": "generated/spanish/chatterbox_ml/random/random_035.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 36,
+    "text": "Los algoritmos de inteligencia artificial aprenden patrones de grandes conjuntos de datos.",
+    "path": "generated/spanish/chatterbox_ml/random/random_036.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 37,
+    "text": "El medicamento debe tomarse dos veces al día con comida.",
+    "path": "generated/spanish/chatterbox_ml/random/random_037.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 38,
+    "text": "La computación en la nube permite a las empresas escalar operaciones.",
+    "path": "generated/spanish/chatterbox_ml/random/random_038.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 39,
+    "text": "La reacción química produce calor como subproducto del proceso.",
+    "path": "generated/spanish/chatterbox_ml/random/random_039.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 40,
+    "text": "La hidratación adecuada es esencial para mantener un rendimiento físico óptimo.",
+    "path": "generated/spanish/chatterbox_ml/random/random_040.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 41,
+    "text": "¿Qué harías si ganaras la lotería mañana por la mañana?",
+    "path": "generated/spanish/chatterbox_ml/random/random_041.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 42,
+    "text": "La reunión ha sido reprogramada para las tres de la tarde.",
+    "path": "generated/spanish/chatterbox_ml/random/random_042.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 43,
+    "text": "Por favor recuerda enviar tu informe antes de la fecha límite.",
+    "path": "generated/spanish/chatterbox_ml/random/random_043.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 44,
+    "text": "¿Podrías explicar cómo funciona esta máquina en términos simples?",
+    "path": "generated/spanish/chatterbox_ml/random/random_044.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 45,
+    "text": "La garantía cubre reparaciones por hasta dos años desde la compra.",
+    "path": "generated/spanish/chatterbox_ml/random/random_045.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 46,
+    "text": "Creo que todos merecen acceso a educación y atención médica de calidad.",
+    "path": "generated/spanish/chatterbox_ml/random/random_046.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 47,
+    "text": "El vuelo sale a las siete y media y llega a las diez.",
+    "path": "generated/spanish/chatterbox_ml/random/random_047.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 48,
+    "text": "¿Preferirías sentarte adentro o en la terraza al aire libre?",
+    "path": "generated/spanish/chatterbox_ml/random/random_048.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 49,
+    "text": "Las instrucciones indican claramente que el montaje requiere dos personas.",
+    "path": "generated/spanish/chatterbox_ml/random/random_049.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 50,
+    "text": "Avísame si tienes alguna pregunta sobre la presentación por favor.",
+    "path": "generated/spanish/chatterbox_ml/random/random_050.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 51,
+    "text": "La tecnología está cambiando rápidamente en todo el mundo.",
+    "path": "generated/spanish/chatterbox_ml/random/random_051.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 52,
+    "text": "Me gustaría reservar una mesa para dos personas esta noche.",
+    "path": "generated/spanish/chatterbox_ml/random/random_052.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 53,
+    "text": "El cambio climático es uno de los mayores desafíos de nuestra era.",
+    "path": "generated/spanish/chatterbox_ml/random/random_053.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 54,
+    "text": "¿Podrías explicarme cómo funciona este sistema?",
+    "path": "generated/spanish/chatterbox_ml/random/random_054.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 55,
+    "text": "La música clásica siempre me ayuda a concentrarme mejor.",
+    "path": "generated/spanish/chatterbox_ml/random/random_055.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 56,
+    "text": "Necesitamos encontrar soluciones sostenibles para el futuro.",
+    "path": "generated/spanish/chatterbox_ml/random/random_056.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 57,
+    "text": "El partido de fútbol terminó con un resultado sorprendente.",
+    "path": "generated/spanish/chatterbox_ml/random/random_057.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 58,
+    "text": "¿Cuánto tiempo tardará en llegar el paquete?",
+    "path": "generated/spanish/chatterbox_ml/random/random_058.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 59,
+    "text": "La educación es fundamental para el desarrollo de la sociedad.",
+    "path": "generated/spanish/chatterbox_ml/random/random_059.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 60,
+    "text": "Este restaurante tiene la mejor comida italiana de la ciudad.",
+    "path": "generated/spanish/chatterbox_ml/random/random_060.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 61,
+    "text": "Los científicos han descubierto una nueva especie en el océano.",
+    "path": "generated/spanish/chatterbox_ml/random/random_061.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 62,
+    "text": "Me encantaría viajar a Japón el próximo año.",
+    "path": "generated/spanish/chatterbox_ml/random/random_062.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 63,
+    "text": "La inteligencia artificial está transformando muchas industrias.",
+    "path": "generated/spanish/chatterbox_ml/random/random_063.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 64,
+    "text": "¿Has visto las noticias sobre el nuevo descubrimiento?",
+    "path": "generated/spanish/chatterbox_ml/random/random_064.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 65,
+    "text": "El libro que me recomendaste fue absolutamente fascinante.",
+    "path": "generated/spanish/chatterbox_ml/random/random_065.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 66,
+    "text": "Debemos trabajar juntos para lograr nuestros objetivos.",
+    "path": "generated/spanish/chatterbox_ml/random/random_066.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 67,
+    "text": "La economía global está experimentando cambios significativos.",
+    "path": "generated/spanish/chatterbox_ml/random/random_067.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 68,
+    "text": "¿Qué planes tienes para el fin de semana?",
+    "path": "generated/spanish/chatterbox_ml/random/random_068.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 69,
+    "text": "El arte contemporáneo puede ser difícil de interpretar.",
+    "path": "generated/spanish/chatterbox_ml/random/random_069.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 70,
+    "text": "La salud mental es tan importante como la salud física.",
+    "path": "generated/spanish/chatterbox_ml/random/random_070.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 71,
+    "text": "Los avances médicos han mejorado la calidad de vida.",
+    "path": "generated/spanish/chatterbox_ml/random/random_071.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 72,
+    "text": "¿Puedes ayudarme con este proyecto tan pronto como sea posible?",
+    "path": "generated/spanish/chatterbox_ml/random/random_072.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 73,
+    "text": "El transporte público necesita mejoras urgentes en esta ciudad.",
+    "path": "generated/spanish/chatterbox_ml/random/random_073.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 74,
+    "text": "La historia de España es rica y muy diversa.",
+    "path": "generated/spanish/chatterbox_ml/random/random_074.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 75,
+    "text": "Me sorprendió mucho la noticia que recibí esta mañana.",
+    "path": "generated/spanish/chatterbox_ml/random/random_075.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 76,
+    "text": "El ejercicio regular es esencial para mantenerse saludable.",
+    "path": "generated/spanish/chatterbox_ml/random/random_076.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 77,
+    "text": "¿Cuál es tu opinión sobre este tema tan controversial?",
+    "path": "generated/spanish/chatterbox_ml/random/random_077.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 78,
+    "text": "La arquitectura moderna combina funcionalidad y estética.",
+    "path": "generated/spanish/chatterbox_ml/random/random_078.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 79,
+    "text": "Los jóvenes de hoy enfrentan desafíos únicos en su vida.",
+    "path": "generated/spanish/chatterbox_ml/random/random_079.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 80,
+    "text": "El cine español ha ganado reconocimiento internacional.",
+    "path": "generated/spanish/chatterbox_ml/random/random_080.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 81,
+    "text": "Necesito terminar este informe antes del viernes sin falta.",
+    "path": "generated/spanish/chatterbox_ml/random/random_081.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 82,
+    "text": "La gastronomía mexicana es patrimonio de la humanidad.",
+    "path": "generated/spanish/chatterbox_ml/random/random_082.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 83,
+    "text": "¿Dónde puedo encontrar información sobre este programa?",
+    "path": "generated/spanish/chatterbox_ml/random/random_083.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 84,
+    "text": "El medio ambiente requiere nuestra atención inmediata.",
+    "path": "generated/spanish/chatterbox_ml/random/random_084.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 85,
+    "text": "Las redes sociales han cambiado la forma en que nos comunicamos.",
+    "path": "generated/spanish/chatterbox_ml/random/random_085.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 86,
+    "text": "El turismo es una industria muy importante para la economía.",
+    "path": "generated/spanish/chatterbox_ml/random/random_086.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 87,
+    "text": "¿Crees que podremos resolver este problema juntos?",
+    "path": "generated/spanish/chatterbox_ml/random/random_087.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 88,
+    "text": "La literatura latinoamericana tiene autores muy reconocidos.",
+    "path": "generated/spanish/chatterbox_ml/random/random_088.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 89,
+    "text": "El trabajo en equipo produce mejores resultados siempre.",
+    "path": "generated/spanish/chatterbox_ml/random/random_089.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 90,
+    "text": "La biodiversidad del planeta está en peligro grave.",
+    "path": "generated/spanish/chatterbox_ml/random/random_090.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 91,
+    "text": "¿Cuándo será la próxima reunión del equipo de trabajo?",
+    "path": "generated/spanish/chatterbox_ml/random/random_091.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 92,
+    "text": "El aprendizaje de idiomas abre muchas puertas profesionales.",
+    "path": "generated/spanish/chatterbox_ml/random/random_092.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 93,
+    "text": "La innovación tecnológica impulsa el crecimiento económico mundial.",
+    "path": "generated/spanish/chatterbox_ml/random/random_093.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 94,
+    "text": "Los derechos humanos deben ser respetados universalmente.",
+    "path": "generated/spanish/chatterbox_ml/random/random_094.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 95,
+    "text": "¿Has probado alguna vez la comida tradicional de Perú?",
+    "path": "generated/spanish/chatterbox_ml/random/random_095.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 96,
+    "text": "El sistema educativo necesita adaptarse a los nuevos tiempos.",
+    "path": "generated/spanish/chatterbox_ml/random/random_096.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 97,
+    "text": "La música latina se ha popularizado en todo el mundo.",
+    "path": "generated/spanish/chatterbox_ml/random/random_097.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 98,
+    "text": "Debemos cuidar los recursos naturales para las futuras generaciones.",
+    "path": "generated/spanish/chatterbox_ml/random/random_098.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 99,
+    "text": "El comercio electrónico ha revolucionado las compras completamente.",
+    "path": "generated/spanish/chatterbox_ml/random/random_099.wav",
+    "sample_rate": 24000
+  },
+  {
+    "method": "chatterbox_ml",
+    "language": "spanish",
+    "type": "random",
+    "index": 100,
+    "text": "La cooperación internacional es clave para resolver problemas globales.",
+    "path": "generated/spanish/chatterbox_ml/random/random_100.wav",
+    "sample_rate": 24000
+  }
+]

@@ -1,0 +1,38 @@
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/jieba/_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/torch/functional.py:730: UserWarning: stft with return_complex=False is deprecated. In a future pytorch release, stft will return complex tensors for all inputs, and return_complex=False will raise an error.
+Note: you can still call torch.view_as_real on the complex output to recover the old return format. (Triggered internally at /pytorch/aten/src/ATen/native/SpectralOps.cpp:875.)
+  return _VF.stft(  # type: ignore[attr-defined]
+Loaded checkpoint 'models/OpenVoice/checkpoints_v2/converter/checkpoint.pth'
+missing/unexpected keys: [] []
+✓ OpenVoice v2 loaded
+EN sources: libri_0500 - libri_0999 (500)
+ES sources: real_es_0500 - real_es_0999 (500)
+EN targets: ['libri_1026', 'libri_1137', 'libri_1044', 'libri_1393', 'libri_1208', 'libri_1136', 'libri_1055', 'libri_1429', 'libri_1461', 'libri_1447']
+ES targets: ['real_es_1039', 'real_es_1388', 'real_es_1340', 'real_es_1348', 'real_es_1053', 'real_es_1163', 'real_es_1138', 'real_es_1345', 'real_es_1341', 'real_es_1251']
+Extracting target SEs...
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Traceback (most recent call last):
+  File "<stdin>", line 47, in <module>
+  File "/home/sharma/TTS_Dataset_2026/models/OpenVoice/openvoice/se_extractor.py", line 150, in get_se
+    raise NotImplementedError('No audio segments found!')
+NotImplementedError: No audio segments found!

@@ -1,0 +1,56 @@
+# Python / env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+venv_chroma/
+
+# Jupyter / editor / OS
+.ipynb_checkpoints/
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Audio files (exclude all)
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+
+# Large arrays / caches
+*.npy
+*.npz
+cache/
+tmp/
+runs/
+
+# Heavy generated/dataset folders
+augmented/
+augmented_vc/
+generated/
+processed/
+data/
+outputs/
+# Huge model/checkpoint caches
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+
+# Hugging Face / model caches
+hf_cache/
+.cache/
+
+# Optional: exclude metadata if huge (uncomment if needed)
+# metadata/
+
+# Keep logs/results/code by default

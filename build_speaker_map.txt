@@ -1,0 +1,10 @@
+LibriSpeech: 2620 samples
+✓ EN: 1500 files, 40 speakers
+✓ ES: 1528 files, 96 speakers
+
+=== VC Source Allocation ===
+EN total: 1500
+ES total: 1528
+Seed-VC:    EN 0-499,    ES 0-499     (seed=42)
+OpenVoice:  EN 500-999,  ES 500-999   (seed=123)
+RVC v2:     EN 1000-1499, ES 1000-1499 (seed=456)

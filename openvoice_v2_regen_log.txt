@@ -1,0 +1,1123 @@
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/jieba/_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/torch/functional.py:730: UserWarning: stft with return_complex=False is deprecated. In a future pytorch release, stft will return complex tensors for all inputs, and return_complex=False will raise an error.
+Note: you can still call torch.view_as_real on the complex output to recover the old return format. (Triggered internally at /pytorch/aten/src/ATen/native/SpectralOps.cpp:875.)
+  return _VF.stft(  # type: ignore[attr-defined]
+Loaded checkpoint '/home/sharma/TTS_Dataset_2026/models/OpenVoice/checkpoints_v2/converter/checkpoint.pth'
+missing/unexpected keys: [] []
+✓ OpenVoice v2 loaded
+Extracting target SEs...
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+  Skipped ES target real_es_1167 (no audio segments)
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+✓ EN targets: 10, ES targets: 10
+
+--- OpenVoice v2 english: 500 samples ---
+Sources: libri_0500 - libri_0999
+Targets: ['libri_1026', 'libri_1137', 'libri_1044', 'libri_1393', 'libri_1208', 'libri_1136', 'libri_1055', 'libri_1429', 'libri_1461', 'libri_1447']
+OpenVoice english:   0%|          | 0/500 [00:00<?, ?it/s]OpenVoice english:   0%|          | 1/500 [00:00<03:59,  2.08it/s]OpenVoice english:   0%|          | 2/500 [00:00<03:08,  2.64it/s]OpenVoice english:   1%|          | 3/500 [00:01<02:59,  2.76it/s]OpenVoice english:   1%|          | 4/500 [00:01<03:05,  2.68it/s]OpenVoice english:   1%|          | 5/500 [00:01<02:48,  2.94it/s]OpenVoice english:   1%|          | 6/500 [00:02<02:37,  3.15it/s]OpenVoice english:   1%|▏         | 7/500 [00:02<02:34,  3.20it/s]OpenVoice english:   2%|▏         | 8/500 [00:02<02:45,  2.97it/s]OpenVoice english:   2%|▏         | 9/500 [00:03<02:33,  3.20it/s]OpenVoice english:   2%|▏         | 10/500 [00:03<02:25,  3.36it/s]OpenVoice english:   2%|▏         | 11/500 [00:03<02:21,  3.47it/s]OpenVoice english:   2%|▏         | 12/500 [00:03<02:24,  3.37it/s]OpenVoice english:   3%|▎         | 13/500 [00:04<02:23,  3.40it/s]OpenVoice english:   3%|▎         | 14/500 [00:04<02:27,  3.29it/s]OpenVoice english:   3%|▎         | 15/500 [00:04<02:23,  3.37it/s]OpenVoice english:   3%|▎         | 16/500 [00:05<02:20,  3.43it/s]OpenVoice english:   3%|▎         | 17/500 [00:05<02:17,  3.51it/s]OpenVoice english:   4%|▎         | 18/500 [00:05<02:13,  3.62it/s]OpenVoice english:   4%|▍         | 19/500 [00:05<02:27,  3.27it/s]OpenVoice english:   4%|▍         | 20/500 [00:06<02:19,  3.43it/s]OpenVoice english:   4%|▍         | 21/500 [00:06<02:15,  3.54it/s]OpenVoice english:   4%|▍         | 22/500 [00:06<02:16,  3.49it/s]OpenVoice english:   5%|▍         | 23/500 [00:07<02:15,  3.51it/s]OpenVoice english:   5%|▍         | 24/500 [00:07<02:19,  3.42it/s]OpenVoice english:   5%|▌         | 25/500 [00:07<02:32,  3.12it/s]OpenVoice english:   5%|▌         | 26/500 [00:08<02:50,  2.78it/s]OpenVoice english:   5%|▌         | 27/500 [00:08<02:55,  2.69it/s]OpenVoice english:   6%|▌         | 28/500 [00:09<03:46,  2.08it/s]OpenVoice english:   6%|▌         | 29/500 [00:09<03:30,  2.24it/s]OpenVoice english:   6%|▌         | 30/500 [00:10<03:16,  2.39it/s]OpenVoice english:   6%|▌         | 31/500 [00:10<03:05,  2.53it/s]OpenVoice english:   6%|▋         | 32/500 [00:10<02:49,  2.77it/s]OpenVoice english:   7%|▋         | 33/500 [00:10<02:42,  2.87it/s]OpenVoice english:   7%|▋         | 34/500 [00:11<02:48,  2.77it/s]OpenVoice english:   7%|▋         | 35/500 [00:11<02:36,  2.97it/s]OpenVoice english:   7%|▋         | 36/500 [00:11<02:32,  3.05it/s]OpenVoice english:   7%|▋         | 37/500 [00:12<02:21,  3.27it/s]OpenVoice english:   8%|▊         | 38/500 [00:12<02:15,  3.41it/s]OpenVoice english:   8%|▊         | 39/500 [00:12<02:35,  2.96it/s]OpenVoice english:   8%|▊         | 40/500 [00:13<02:29,  3.09it/s]OpenVoice english:   8%|▊         | 41/500 [00:13<02:27,  3.11it/s]OpenVoice english:   8%|▊         | 42/500 [00:13<02:26,  3.12it/s]OpenVoice english:   9%|▊         | 43/500 [00:14<02:43,  2.79it/s]OpenVoice english:   9%|▉         | 44/500 [00:14<02:30,  3.02it/s]OpenVoice english:   9%|▉         | 45/500 [00:14<02:26,  3.11it/s]OpenVoice english:   9%|▉         | 46/500 [00:15<02:41,  2.81it/s]OpenVoice english:   9%|▉         | 47/500 [00:15<02:32,  2.96it/s]OpenVoice english:  10%|▉         | 48/500 [00:16<02:44,  2.75it/s]OpenVoice english:  10%|▉         | 49/500 [00:16<02:35,  2.91it/s]OpenVoice english:  10%|█         | 50/500 [00:16<02:37,  2.86it/s]OpenVoice english:  10%|█         | 51/500 [00:16<02:26,  3.06it/s]OpenVoice english:  10%|█         | 52/500 [00:17<02:21,  3.17it/s]OpenVoice english:  11%|█         | 53/500 [00:17<02:19,  3.19it/s]OpenVoice english:  11%|█         | 54/500 [00:17<02:16,  3.27it/s]OpenVoice english:  11%|█         | 55/500 [00:18<02:11,  3.38it/s]OpenVoice english:  11%|█         | 56/500 [00:18<02:10,  3.41it/s]OpenVoice english:  11%|█▏        | 57/500 [00:18<02:06,  3.50it/s]OpenVoice english:  12%|█▏        | 58/500 [00:19<02:12,  3.33it/s]OpenVoice english:  12%|█▏        | 59/500 [00:19<02:16,  3.24it/s]OpenVoice english:  12%|█▏        | 60/500 [00:19<02:13,  3.30it/s]OpenVoice english:  12%|█▏        | 61/500 [00:20<02:36,  2.81it/s]OpenVoice english:  12%|█▏        | 62/500 [00:20<02:24,  3.03it/s]OpenVoice english:  13%|█▎        | 63/500 [00:20<02:20,  3.12it/s]OpenVoice english:  13%|█▎        | 64/500 [00:21<02:40,  2.72it/s]OpenVoice english:  13%|█▎        | 65/500 [00:21<02:53,  2.51it/s]OpenVoice english:  13%|█▎        | 66/500 [00:21<02:42,  2.66it/s]OpenVoice english:  13%|█▎        | 67/500 [00:22<02:26,  2.96it/s]OpenVoice english:  14%|█▎        | 68/500 [00:22<02:20,  3.08it/s]OpenVoice english:  14%|█▍        | 69/500 [00:22<02:18,  3.11it/s]OpenVoice english:  14%|█▍        | 70/500 [00:23<02:08,  3.36it/s]OpenVoice english:  14%|█▍        | 71/500 [00:23<02:03,  3.48it/s]OpenVoice english:  14%|█▍        | 72/500 [00:23<02:04,  3.44it/s]OpenVoice english:  15%|█▍        | 73/500 [00:23<02:02,  3.48it/s]OpenVoice english:  15%|█▍        | 74/500 [00:24<02:12,  3.20it/s]OpenVoice english:  15%|█▌        | 75/500 [00:24<02:17,  3.08it/s]OpenVoice english:  15%|█▌        | 76/500 [00:24<02:23,  2.96it/s]OpenVoice english:  15%|█▌        | 77/500 [00:25<02:13,  3.17it/s]OpenVoice english:  16%|█▌        | 78/500 [00:25<02:09,  3.26it/s]OpenVoice english:  16%|█▌        | 79/500 [00:25<02:10,  3.24it/s]OpenVoice english:  16%|█▌        | 80/500 [00:26<02:19,  3.02it/s]OpenVoice english:  16%|█▌        | 81/500 [00:26<02:12,  3.16it/s]OpenVoice english:  16%|█▋        | 82/500 [00:26<02:26,  2.85it/s]OpenVoice english:  17%|█▋        | 83/500 [00:27<02:22,  2.92it/s]OpenVoice english:  17%|█▋        | 84/500 [00:27<02:20,  2.97it/s]OpenVoice english:  17%|█▋        | 85/500 [00:27<02:20,  2.95it/s]OpenVoice english:  17%|█▋        | 86/500 [00:28<02:10,  3.16it/s]OpenVoice english:  17%|█▋        | 87/500 [00:28<02:08,  3.21it/s]OpenVoice english:  18%|█▊        | 88/500 [00:28<02:10,  3.17it/s]OpenVoice english:  18%|█▊        | 89/500 [00:29<02:02,  3.34it/s]OpenVoice english:  18%|█▊        | 90/500 [00:29<02:22,  2.89it/s]OpenVoice english:  18%|█▊        | 91/500 [00:29<02:12,  3.08it/s]OpenVoice english:  18%|█▊        | 92/500 [00:30<02:21,  2.88it/s]OpenVoice english:  19%|█▊        | 93/500 [00:30<02:24,  2.81it/s]OpenVoice english:  19%|█▉        | 94/500 [00:30<02:14,  3.03it/s]OpenVoice english:  19%|█▉        | 95/500 [00:31<02:06,  3.21it/s]OpenVoice english:  19%|█▉        | 96/500 [00:31<03:05,  2.18it/s]OpenVoice english:  19%|█▉        | 97/500 [00:32<02:49,  2.37it/s]OpenVoice english:  20%|█▉        | 98/500 [00:32<02:39,  2.52it/s]OpenVoice english:  20%|█▉        | 99/500 [00:32<02:25,  2.75it/s]OpenVoice english:  20%|██        | 100/500 [00:33<02:58,  2.25it/s]OpenVoice english:  20%|██        | 101/500 [00:33<02:38,  2.51it/s]OpenVoice english:  20%|██        | 102/500 [00:34<02:26,  2.72it/s]OpenVoice english:  21%|██        | 103/500 [00:34<02:39,  2.49it/s]OpenVoice english:  21%|██        | 104/500 [00:34<02:27,  2.68it/s]OpenVoice english:  21%|██        | 105/500 [00:35<02:11,  3.01it/s]OpenVoice english:  21%|██        | 106/500 [00:35<03:12,  2.05it/s]OpenVoice english:  21%|██▏       | 107/500 [00:36<03:10,  2.07it/s]OpenVoice english:  22%|██▏       | 108/500 [00:36<02:53,  2.26it/s]OpenVoice english:  22%|██▏       | 109/500 [00:37<02:33,  2.55it/s]OpenVoice english:  22%|██▏       | 110/500 [00:37<02:24,  2.71it/s]OpenVoice english:  22%|██▏       | 111/500 [00:37<02:18,  2.81it/s]OpenVoice english:  22%|██▏       | 112/500 [00:37<02:08,  3.01it/s]OpenVoice english:  23%|██▎       | 113/500 [00:38<01:59,  3.25it/s]OpenVoice english:  23%|██▎       | 114/500 [00:38<02:34,  2.50it/s]OpenVoice english:  23%|██▎       | 115/500 [00:39<02:22,  2.70it/s]OpenVoice english:  23%|██▎       | 116/500 [00:39<02:14,  2.86it/s]OpenVoice english:  23%|██▎       | 117/500 [00:39<02:21,  2.71it/s]OpenVoice english:  24%|██▎       | 118/500 [00:40<02:11,  2.91it/s]OpenVoice english:  24%|██▍       | 119/500 [00:40<02:19,  2.74it/s]OpenVoice english:  24%|██▍       | 120/500 [00:40<02:05,  3.03it/s]OpenVoice english:  24%|██▍       | 121/500 [00:41<02:05,  3.01it/s]OpenVoice english:  24%|██▍       | 122/500 [00:41<02:20,  2.68it/s]OpenVoice english:  25%|██▍       | 123/500 [00:42<02:30,  2.51it/s]OpenVoice english:  25%|██▍       | 124/500 [00:42<02:17,  2.73it/s]OpenVoice english:  25%|██▌       | 125/500 [00:42<02:12,  2.82it/s]OpenVoice english:  25%|██▌       | 126/500 [00:42<02:05,  2.97it/s]OpenVoice english:  25%|██▌       | 127/500 [00:43<01:57,  3.18it/s]OpenVoice english:  26%|██▌       | 128/500 [00:43<01:57,  3.17it/s]OpenVoice english:  26%|██▌       | 129/500 [00:43<01:50,  3.37it/s]OpenVoice english:  26%|██▌       | 130/500 [00:44<01:46,  3.47it/s]OpenVoice english:  26%|██▌       | 131/500 [00:44<01:46,  3.45it/s]OpenVoice english:  26%|██▋       | 132/500 [00:44<01:51,  3.30it/s]OpenVoice english:  27%|██▋       | 133/500 [00:44<01:48,  3.39it/s]OpenVoice english:  27%|██▋       | 134/500 [00:45<01:48,  3.38it/s]OpenVoice english:  27%|██▋       | 135/500 [00:45<02:00,  3.03it/s]OpenVoice english:  27%|██▋       | 136/500 [00:45<01:54,  3.19it/s]OpenVoice english:  27%|██▋       | 137/500 [00:46<02:02,  2.97it/s]OpenVoice english:  28%|██▊       | 138/500 [00:46<02:18,  2.61it/s]OpenVoice english:  28%|██▊       | 139/500 [00:47<02:08,  2.82it/s]OpenVoice english:  28%|██▊       | 140/500 [00:47<02:12,  2.72it/s]OpenVoice english:  28%|██▊       | 141/500 [00:47<02:20,  2.55it/s]OpenVoice english:  28%|██▊       | 142/500 [00:48<02:20,  2.54it/s]OpenVoice english:  29%|██▊       | 143/500 [00:48<02:08,  2.77it/s]OpenVoice english:  29%|██▉       | 144/500 [00:49<02:06,  2.81it/s]OpenVoice english:  29%|██▉       | 145/500 [00:49<02:00,  2.96it/s]OpenVoice english:  29%|██▉       | 146/500 [00:49<01:50,  3.21it/s]OpenVoice english:  29%|██▉       | 147/500 [00:49<01:43,  3.41it/s]OpenVoice english:  30%|██▉       | 148/500 [00:50<01:45,  3.35it/s]OpenVoice english:  30%|██▉       | 149/500 [00:50<01:36,  3.63it/s]OpenVoice english:  30%|███       | 150/500 [00:50<01:37,  3.60it/s]OpenVoice english:  30%|███       | 151/500 [00:50<01:42,  3.42it/s]OpenVoice english:  30%|███       | 152/500 [00:51<01:44,  3.34it/s]OpenVoice english:  31%|███       | 153/500 [00:51<01:44,  3.32it/s]OpenVoice english:  31%|███       | 154/500 [00:51<01:40,  3.44it/s]OpenVoice english:  31%|███       | 155/500 [00:52<01:50,  3.12it/s]OpenVoice english:  31%|███       | 156/500 [00:52<01:52,  3.06it/s]OpenVoice english:  31%|███▏      | 157/500 [00:53<02:10,  2.63it/s]OpenVoice english:  32%|███▏      | 158/500 [00:53<02:07,  2.68it/s]OpenVoice english:  32%|███▏      | 159/500 [00:53<01:56,  2.92it/s]OpenVoice english:  32%|███▏      | 160/500 [00:54<02:00,  2.82it/s]OpenVoice english:  32%|███▏      | 161/500 [00:54<01:49,  3.08it/s]OpenVoice english:  32%|███▏      | 162/500 [00:54<01:44,  3.25it/s]OpenVoice english:  33%|███▎      | 163/500 [00:54<01:45,  3.20it/s]OpenVoice english:  33%|███▎      | 164/500 [00:55<01:41,  3.30it/s]OpenVoice english:  33%|███▎      | 165/500 [00:55<01:37,  3.43it/s]OpenVoice english:  33%|███▎      | 166/500 [00:55<01:37,  3.43it/s]OpenVoice english:  33%|███▎      | 167/500 [00:56<01:36,  3.46it/s]OpenVoice english:  34%|███▎      | 168/500 [00:56<01:41,  3.28it/s]OpenVoice english:  34%|███▍      | 169/500 [00:56<01:45,  3.15it/s]OpenVoice english:  34%|███▍      | 170/500 [00:57<01:43,  3.20it/s]OpenVoice english:  34%|███▍      | 171/500 [00:57<01:37,  3.38it/s]OpenVoice english:  34%|███▍      | 172/500 [00:57<01:39,  3.29it/s]OpenVoice english:  35%|███▍      | 173/500 [00:58<01:52,  2.92it/s]OpenVoice english:  35%|███▍      | 174/500 [00:58<01:55,  2.82it/s]OpenVoice english:  35%|███▌      | 175/500 [00:59<02:22,  2.28it/s]OpenVoice english:  35%|███▌      | 176/500 [00:59<02:20,  2.31it/s]OpenVoice english:  35%|███▌      | 177/500 [00:59<02:02,  2.63it/s]OpenVoice english:  36%|███▌      | 178/500 [01:00<01:56,  2.77it/s]OpenVoice english:  36%|███▌      | 179/500 [01:00<01:48,  2.96it/s]OpenVoice english:  36%|███▌      | 180/500 [01:00<01:50,  2.91it/s]OpenVoice english:  36%|███▌      | 181/500 [01:01<01:53,  2.81it/s]OpenVoice english:  36%|███▋      | 182/500 [01:01<01:43,  3.06it/s]OpenVoice english:  37%|███▋      | 183/500 [01:01<01:40,  3.14it/s]OpenVoice english:  37%|███▋      | 184/500 [01:01<01:33,  3.36it/s]OpenVoice english:  37%|███▋      | 185/500 [01:02<01:33,  3.38it/s]OpenVoice english:  37%|███▋      | 186/500 [01:02<01:27,  3.60it/s]OpenVoice english:  37%|███▋      | 187/500 [01:02<01:22,  3.77it/s]OpenVoice english:  38%|███▊      | 188/500 [01:02<01:23,  3.75it/s]OpenVoice english:  38%|███▊      | 189/500 [01:03<01:46,  2.93it/s]OpenVoice english:  38%|███▊      | 190/500 [01:03<01:48,  2.85it/s]OpenVoice english:  38%|███▊      | 191/500 [01:04<01:41,  3.06it/s]OpenVoice english:  38%|███▊      | 192/500 [01:04<02:11,  2.34it/s]OpenVoice english:  39%|███▊      | 193/500 [01:05<02:03,  2.49it/s]OpenVoice english:  39%|███▉      | 194/500 [01:05<02:01,  2.53it/s]OpenVoice english:  39%|███▉      | 195/500 [01:05<02:00,  2.52it/s]OpenVoice english:  39%|███▉      | 196/500 [01:06<02:23,  2.12it/s]OpenVoice english:  39%|███▉      | 197/500 [01:06<02:02,  2.48it/s]OpenVoice english:  40%|███▉      | 198/500 [01:07<01:50,  2.73it/s]OpenVoice english:  40%|███▉      | 199/500 [01:07<01:41,  2.95it/s]OpenVoice english:  40%|████      | 200/500 [01:07<01:36,  3.12it/s]OpenVoice english:  40%|████      | 201/500 [01:07<01:30,  3.29it/s]OpenVoice english:  40%|████      | 202/500 [01:08<01:33,  3.20it/s]OpenVoice english:  41%|████      | 203/500 [01:08<01:32,  3.19it/s]OpenVoice english:  41%|████      | 204/500 [01:08<01:31,  3.24it/s]OpenVoice english:  41%|████      | 205/500 [01:09<01:30,  3.27it/s]OpenVoice english:  41%|████      | 206/500 [01:09<01:35,  3.09it/s]OpenVoice english:  41%|████▏     | 207/500 [01:09<01:34,  3.10it/s]OpenVoice english:  42%|████▏     | 208/500 [01:10<01:36,  3.03it/s]OpenVoice english:  42%|████▏     | 209/500 [01:10<01:35,  3.04it/s]OpenVoice english:  42%|████▏     | 210/500 [01:10<01:35,  3.03it/s]OpenVoice english:  42%|████▏     | 211/500 [01:11<01:28,  3.26it/s]OpenVoice english:  42%|████▏     | 212/500 [01:11<01:30,  3.19it/s]OpenVoice english:  43%|████▎     | 213/500 [01:11<01:27,  3.28it/s]OpenVoice english:  43%|████▎     | 214/500 [01:12<01:33,  3.04it/s]OpenVoice english:  43%|████▎     | 215/500 [01:12<01:42,  2.78it/s]OpenVoice english:  43%|████▎     | 216/500 [01:12<01:45,  2.70it/s]OpenVoice english:  43%|████▎     | 217/500 [01:13<01:34,  3.00it/s]OpenVoice english:  44%|████▎     | 218/500 [01:13<01:27,  3.24it/s]OpenVoice english:  44%|████▍     | 219/500 [01:13<01:31,  3.08it/s]OpenVoice english:  44%|████▍     | 220/500 [01:14<01:27,  3.19it/s]OpenVoice english:  44%|████▍     | 221/500 [01:14<01:36,  2.88it/s]OpenVoice english:  44%|████▍     | 222/500 [01:14<01:26,  3.22it/s]OpenVoice english:  45%|████▍     | 223/500 [01:14<01:22,  3.36it/s]OpenVoice english:  45%|████▍     | 224/500 [01:15<01:29,  3.07it/s]OpenVoice english:  45%|████▌     | 225/500 [01:15<01:28,  3.11it/s]OpenVoice english:  45%|████▌     | 226/500 [01:15<01:29,  3.06it/s]OpenVoice english:  45%|████▌     | 227/500 [01:16<01:33,  2.91it/s]OpenVoice english:  46%|████▌     | 228/500 [01:16<01:47,  2.54it/s]OpenVoice english:  46%|████▌     | 229/500 [01:17<02:09,  2.09it/s]OpenVoice english:  46%|████▌     | 230/500 [01:18<02:13,  2.03it/s]OpenVoice english:  46%|████▌     | 231/500 [01:18<02:02,  2.19it/s]OpenVoice english:  46%|████▋     | 232/500 [01:18<01:54,  2.34it/s]OpenVoice english:  47%|████▋     | 233/500 [01:19<01:39,  2.68it/s]OpenVoice english:  47%|████▋     | 234/500 [01:19<01:38,  2.71it/s]OpenVoice english:  47%|████▋     | 235/500 [01:19<01:28,  2.98it/s]OpenVoice english:  47%|████▋     | 236/500 [01:19<01:23,  3.16it/s]OpenVoice english:  47%|████▋     | 237/500 [01:20<01:18,  3.33it/s]OpenVoice english:  48%|████▊     | 238/500 [01:20<01:17,  3.38it/s]OpenVoice english:  48%|████▊     | 239/500 [01:20<01:19,  3.27it/s]OpenVoice english:  48%|████▊     | 240/500 [01:21<01:18,  3.30it/s]OpenVoice english:  48%|████▊     | 241/500 [01:21<01:26,  2.99it/s]OpenVoice english:  48%|████▊     | 242/500 [01:21<01:21,  3.16it/s]OpenVoice english:  49%|████▊     | 243/500 [01:22<01:23,  3.08it/s]OpenVoice english:  49%|████▉     | 244/500 [01:22<01:20,  3.19it/s]OpenVoice english:  49%|████▉     | 245/500 [01:22<01:20,  3.15it/s]OpenVoice english:  49%|████▉     | 246/500 [01:23<01:14,  3.40it/s]OpenVoice english:  49%|████▉     | 247/500 [01:23<01:11,  3.52it/s]OpenVoice english:  50%|████▉     | 248/500 [01:23<01:14,  3.39it/s]OpenVoice english:  50%|████▉     | 249/500 [01:23<01:15,  3.31it/s]OpenVoice english:  50%|█████     | 250/500 [01:24<01:14,  3.34it/s]OpenVoice english:  50%|█████     | 251/500 [01:24<01:12,  3.45it/s]OpenVoice english:  50%|█████     | 252/500 [01:24<01:17,  3.20it/s]OpenVoice english:  51%|█████     | 253/500 [01:25<01:18,  3.14it/s]OpenVoice english:  51%|█████     | 254/500 [01:25<01:17,  3.19it/s]OpenVoice english:  51%|█████     | 255/500 [01:25<01:12,  3.36it/s]OpenVoice english:  51%|█████     | 256/500 [01:26<01:20,  3.04it/s]OpenVoice english:  51%|█████▏    | 257/500 [01:26<01:18,  3.09it/s]OpenVoice english:  52%|█████▏    | 258/500 [01:26<01:15,  3.20it/s]OpenVoice english:  52%|█████▏    | 259/500 [01:27<01:46,  2.27it/s]OpenVoice english:  52%|█████▏    | 260/500 [01:27<01:37,  2.46it/s]OpenVoice english:  52%|█████▏    | 261/500 [01:28<01:43,  2.31it/s]OpenVoice english:  52%|█████▏    | 262/500 [01:28<01:52,  2.12it/s]OpenVoice english:  53%|█████▎    | 263/500 [01:29<01:39,  2.39it/s]OpenVoice english:  53%|█████▎    | 264/500 [01:29<01:27,  2.70it/s]OpenVoice english:  53%|█████▎    | 265/500 [01:29<01:18,  3.00it/s]OpenVoice english:  53%|█████▎    | 266/500 [01:30<01:24,  2.77it/s]OpenVoice english:  53%|█████▎    | 267/500 [01:30<01:18,  2.95it/s]OpenVoice english:  54%|█████▎    | 268/500 [01:30<01:36,  2.39it/s]OpenVoice english:  54%|█████▍    | 269/500 [01:31<01:30,  2.54it/s]OpenVoice english:  54%|█████▍    | 270/500 [01:31<01:22,  2.79it/s]OpenVoice english:  54%|█████▍    | 271/500 [01:31<01:18,  2.91it/s]OpenVoice english:  54%|█████▍    | 272/500 [01:32<01:14,  3.06it/s]OpenVoice english:  55%|█████▍    | 273/500 [01:32<01:13,  3.11it/s]OpenVoice english:  55%|█████▍    | 274/500 [01:32<01:12,  3.12it/s]OpenVoice english:  55%|█████▌    | 275/500 [01:33<01:14,  3.02it/s]OpenVoice english:  55%|█████▌    | 276/500 [01:33<01:10,  3.16it/s]OpenVoice english:  55%|█████▌    | 277/500 [01:33<01:09,  3.19it/s]OpenVoice english:  56%|█████▌    | 278/500 [01:34<01:09,  3.18it/s]OpenVoice english:  56%|█████▌    | 279/500 [01:34<01:08,  3.23it/s]OpenVoice english:  56%|█████▌    | 280/500 [01:34<01:07,  3.26it/s]OpenVoice english:  56%|█████▌    | 281/500 [01:35<01:20,  2.71it/s]OpenVoice english:  56%|█████▋    | 282/500 [01:35<01:18,  2.78it/s]OpenVoice english:  57%|█████▋    | 283/500 [01:35<01:17,  2.80it/s]OpenVoice english:  57%|█████▋    | 284/500 [01:36<01:12,  2.99it/s]OpenVoice english:  57%|█████▋    | 285/500 [01:36<01:20,  2.68it/s]OpenVoice english:  57%|█████▋    | 286/500 [01:36<01:17,  2.75it/s]OpenVoice english:  57%|█████▋    | 287/500 [01:37<01:10,  3.01it/s]OpenVoice english:  58%|█████▊    | 288/500 [01:37<01:07,  3.15it/s]OpenVoice english:  58%|█████▊    | 289/500 [01:37<01:07,  3.10it/s]OpenVoice english:  58%|█████▊    | 290/500 [01:38<01:08,  3.08it/s]OpenVoice english:  58%|█████▊    | 291/500 [01:38<01:20,  2.61it/s]OpenVoice english:  58%|█████▊    | 292/500 [01:38<01:13,  2.82it/s]OpenVoice english:  59%|█████▊    | 293/500 [01:39<01:08,  3.03it/s]OpenVoice english:  59%|█████▉    | 294/500 [01:39<01:06,  3.09it/s]OpenVoice english:  59%|█████▉    | 295/500 [01:39<01:02,  3.30it/s]OpenVoice english:  59%|█████▉    | 296/500 [01:40<01:00,  3.38it/s]OpenVoice english:  59%|█████▉    | 297/500 [01:40<01:03,  3.20it/s]OpenVoice english:  60%|█████▉    | 298/500 [01:40<01:03,  3.19it/s]OpenVoice english:  60%|█████▉    | 299/500 [01:41<01:03,  3.18it/s]OpenVoice english:  60%|██████    | 300/500 [01:41<01:29,  2.23it/s]OpenVoice english:  60%|██████    | 301/500 [01:42<01:21,  2.44it/s]OpenVoice english:  60%|██████    | 302/500 [01:42<01:13,  2.69it/s]OpenVoice english:  61%|██████    | 303/500 [01:42<01:07,  2.92it/s]OpenVoice english:  61%|██████    | 304/500 [01:43<01:29,  2.19it/s]OpenVoice english:  61%|██████    | 305/500 [01:43<01:20,  2.44it/s]OpenVoice english:  61%|██████    | 306/500 [01:44<01:12,  2.67it/s]OpenVoice english:  61%|██████▏   | 307/500 [01:44<01:06,  2.92it/s]OpenVoice english:  62%|██████▏   | 308/500 [01:44<01:00,  3.15it/s]OpenVoice english:  62%|██████▏   | 309/500 [01:44<00:57,  3.31it/s]OpenVoice english:  62%|██████▏   | 310/500 [01:45<00:58,  3.24it/s]OpenVoice english:  62%|██████▏   | 311/500 [01:45<00:57,  3.31it/s]OpenVoice english:  62%|██████▏   | 312/500 [01:45<00:59,  3.17it/s]OpenVoice english:  63%|██████▎   | 313/500 [01:46<01:02,  2.98it/s]OpenVoice english:  63%|██████▎   | 314/500 [01:46<01:09,  2.69it/s]OpenVoice english:  63%|██████▎   | 315/500 [01:46<01:04,  2.85it/s]OpenVoice english:  63%|██████▎   | 316/500 [01:47<01:06,  2.76it/s]OpenVoice english:  63%|██████▎   | 317/500 [01:47<01:08,  2.67it/s]OpenVoice english:  64%|██████▎   | 318/500 [01:48<01:03,  2.85it/s]OpenVoice english:  64%|██████▍   | 319/500 [01:48<01:09,  2.62it/s]OpenVoice english:  64%|██████▍   | 320/500 [01:48<01:04,  2.79it/s]OpenVoice english:  64%|██████▍   | 321/500 [01:49<01:02,  2.86it/s]OpenVoice english:  64%|██████▍   | 322/500 [01:49<01:00,  2.94it/s]OpenVoice english:  65%|██████▍   | 323/500 [01:49<01:01,  2.90it/s]OpenVoice english:  65%|██████▍   | 324/500 [01:50<01:00,  2.91it/s]OpenVoice english:  65%|██████▌   | 325/500 [01:50<01:05,  2.68it/s]OpenVoice english:  65%|██████▌   | 326/500 [01:50<01:07,  2.58it/s]OpenVoice english:  65%|██████▌   | 327/500 [01:51<01:02,  2.78it/s]OpenVoice english:  66%|██████▌   | 328/500 [01:51<01:03,  2.71it/s]OpenVoice english:  66%|██████▌   | 329/500 [01:52<01:12,  2.37it/s]OpenVoice english:  66%|██████▌   | 330/500 [01:52<01:04,  2.63it/s]OpenVoice english:  66%|██████▌   | 331/500 [01:52<00:59,  2.83it/s]OpenVoice english:  66%|██████▋   | 332/500 [01:53<00:55,  3.01it/s]OpenVoice english:  67%|██████▋   | 333/500 [01:53<00:52,  3.16it/s]OpenVoice english:  67%|██████▋   | 334/500 [01:53<00:51,  3.21it/s]OpenVoice english:  67%|██████▋   | 335/500 [01:53<00:52,  3.17it/s]OpenVoice english:  67%|██████▋   | 336/500 [01:54<00:50,  3.26it/s]OpenVoice english:  67%|██████▋   | 337/500 [01:54<00:48,  3.33it/s]OpenVoice english:  68%|██████▊   | 338/500 [01:54<00:47,  3.40it/s]OpenVoice english:  68%|██████▊   | 339/500 [01:55<00:51,  3.12it/s]OpenVoice english:  68%|██████▊   | 340/500 [01:55<00:56,  2.81it/s]OpenVoice english:  68%|██████▊   | 341/500 [01:55<00:54,  2.92it/s]OpenVoice english:  68%|██████▊   | 342/500 [01:56<00:52,  3.00it/s]OpenVoice english:  69%|██████▊   | 343/500 [01:56<00:48,  3.22it/s]OpenVoice english:  69%|██████▉   | 344/500 [01:56<00:48,  3.25it/s]OpenVoice english:  69%|██████▉   | 345/500 [01:57<00:47,  3.29it/s]OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+max value is  tensor(1.4111, device='cuda:0')
+max value is  tensor(1.4111, device='cuda:0')
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice english:  69%|██████▉   | 346/500 [01:57<00:52,  2.93it/s]OpenVoice english:  69%|██████▉   | 347/500 [01:58<01:03,  2.41it/s]OpenVoice english:  70%|██████▉   | 348/500 [01:58<01:06,  2.28it/s]OpenVoice english:  70%|██████▉   | 349/500 [01:59<01:03,  2.37it/s]OpenVoice english:  70%|███████   | 350/500 [01:59<00:56,  2.67it/s]OpenVoice english:  70%|███████   | 351/500 [01:59<00:55,  2.69it/s]OpenVoice english:  70%|███████   | 352/500 [01:59<00:51,  2.90it/s]OpenVoice english:  71%|███████   | 353/500 [02:00<00:47,  3.09it/s]OpenVoice english:  71%|███████   | 354/500 [02:00<00:48,  3.01it/s]OpenVoice english:  71%|███████   | 355/500 [02:00<00:45,  3.22it/s]OpenVoice english:  71%|███████   | 356/500 [02:01<00:59,  2.44it/s]OpenVoice english:  71%|███████▏  | 357/500 [02:01<00:52,  2.73it/s]OpenVoice english:  72%|███████▏  | 358/500 [02:02<00:51,  2.76it/s]OpenVoice english:  72%|███████▏  | 359/500 [02:02<00:47,  2.98it/s]OpenVoice english:  72%|███████▏  | 360/500 [02:02<00:45,  3.08it/s]OpenVoice english:  72%|███████▏  | 361/500 [02:02<00:45,  3.09it/s]OpenVoice english:  72%|███████▏  | 362/500 [02:03<00:51,  2.70it/s]OpenVoice english:  73%|███████▎  | 363/500 [02:03<00:50,  2.74it/s]OpenVoice english:  73%|███████▎  | 364/500 [02:04<00:46,  2.94it/s]OpenVoice english:  73%|███████▎  | 365/500 [02:04<00:45,  2.96it/s]OpenVoice english:  73%|███████▎  | 366/500 [02:04<00:43,  3.06it/s]OpenVoice english:  73%|███████▎  | 367/500 [02:05<00:42,  3.11it/s]OpenVoice english:  74%|███████▎  | 368/500 [02:05<00:42,  3.08it/s]OpenVoice english:  74%|███████▍  | 369/500 [02:05<00:40,  3.21it/s]OpenVoice english:  74%|███████▍  | 370/500 [02:05<00:40,  3.25it/s]OpenVoice english:  74%|███████▍  | 371/500 [02:06<00:40,  3.22it/s]OpenVoice english:  74%|███████▍  | 372/500 [02:06<00:38,  3.30it/s]OpenVoice english:  75%|███████▍  | 373/500 [02:06<00:36,  3.44it/s]OpenVoice english:  75%|███████▍  | 374/500 [02:07<00:36,  3.50it/s]OpenVoice english:  75%|███████▌  | 375/500 [02:07<00:53,  2.35it/s]OpenVoice english:  75%|███████▌  | 376/500 [02:08<00:49,  2.50it/s]OpenVoice english:  75%|███████▌  | 377/500 [02:08<00:50,  2.42it/s]OpenVoice english:  76%|███████▌  | 378/500 [02:08<00:46,  2.61it/s]OpenVoice english:  76%|███████▌  | 379/500 [02:09<00:42,  2.83it/s]OpenVoice english:  76%|███████▌  | 380/500 [02:09<00:39,  3.01it/s]OpenVoice english:  76%|███████▌  | 381/500 [02:09<00:38,  3.12it/s]OpenVoice english:  76%|███████▋  | 382/500 [02:10<00:46,  2.52it/s]OpenVoice english:  77%|███████▋  | 383/500 [02:10<00:44,  2.65it/s]OpenVoice english:  77%|███████▋  | 384/500 [02:10<00:41,  2.80it/s]OpenVoice english:  77%|███████▋  | 385/500 [02:11<00:38,  3.00it/s]OpenVoice english:  77%|███████▋  | 386/500 [02:11<00:42,  2.71it/s]OpenVoice english:  77%|███████▋  | 387/500 [02:12<00:56,  2.02it/s]OpenVoice english:  78%|███████▊  | 388/500 [02:12<00:54,  2.06it/s]OpenVoice english:  78%|███████▊  | 389/500 [02:13<00:47,  2.33it/s]OpenVoice english:  78%|███████▊  | 390/500 [02:13<00:42,  2.58it/s]OpenVoice english:  78%|███████▊  | 391/500 [02:13<00:43,  2.48it/s]OpenVoice english:  78%|███████▊  | 392/500 [02:14<00:39,  2.72it/s]OpenVoice english:  79%|███████▊  | 393/500 [02:14<00:36,  2.94it/s]OpenVoice english:  79%|███████▉  | 394/500 [02:14<00:34,  3.10it/s]OpenVoice english:  79%|███████▉  | 395/500 [02:15<00:32,  3.24it/s]OpenVoice english:  79%|███████▉  | 396/500 [02:15<00:31,  3.29it/s]OpenVoice english:  79%|███████▉  | 397/500 [02:15<00:30,  3.37it/s]OpenVoice english:  80%|███████▉  | 398/500 [02:15<00:28,  3.52it/s]OpenVoice english:  80%|███████▉  | 399/500 [02:16<00:34,  2.91it/s]OpenVoice english:  80%|████████  | 400/500 [02:16<00:31,  3.15it/s]OpenVoice english:  80%|████████  | 401/500 [02:16<00:29,  3.31it/s]OpenVoice english:  80%|████████  | 402/500 [02:17<00:29,  3.31it/s]OpenVoice english:  81%|████████  | 403/500 [02:17<00:31,  3.12it/s]OpenVoice english:  81%|████████  | 404/500 [02:17<00:30,  3.19it/s]OpenVoice english:  81%|████████  | 405/500 [02:18<00:29,  3.17it/s]OpenVoice english:  81%|████████  | 406/500 [02:18<00:29,  3.19it/s]OpenVoice english:  81%|████████▏ | 407/500 [02:18<00:31,  2.97it/s]OpenVoice english:  82%|████████▏ | 408/500 [02:19<00:30,  3.06it/s]OpenVoice english:  82%|████████▏ | 409/500 [02:19<00:34,  2.64it/s]OpenVoice english:  82%|████████▏ | 410/500 [02:20<00:32,  2.77it/s]OpenVoice english:  82%|████████▏ | 411/500 [02:20<00:30,  2.96it/s]OpenVoice english:  82%|████████▏ | 412/500 [02:20<00:27,  3.20it/s]OpenVoice english:  83%|████████▎ | 413/500 [02:21<00:30,  2.88it/s]OpenVoice english:  83%|████████▎ | 414/500 [02:21<00:29,  2.92it/s]OpenVoice english:  83%|████████▎ | 415/500 [02:21<00:30,  2.78it/s]OpenVoice english:  83%|████████▎ | 416/500 [02:22<00:28,  2.97it/s]OpenVoice english:  83%|████████▎ | 417/500 [02:22<00:29,  2.82it/s]OpenVoice english:  84%|████████▎ | 418/500 [02:23<00:34,  2.35it/s]OpenVoice english:  84%|████████▍ | 419/500 [02:23<00:30,  2.64it/s]OpenVoice english:  84%|████████▍ | 420/500 [02:23<00:27,  2.89it/s]OpenVoice english:  84%|████████▍ | 421/500 [02:24<00:29,  2.67it/s]OpenVoice english:  84%|████████▍ | 422/500 [02:24<00:34,  2.29it/s]OpenVoice english:  85%|████████▍ | 423/500 [02:24<00:29,  2.62it/s]OpenVoice english:  85%|████████▍ | 424/500 [02:25<00:26,  2.89it/s]OpenVoice english:  85%|████████▌ | 425/500 [02:25<00:26,  2.80it/s]OpenVoice english:  85%|████████▌ | 426/500 [02:25<00:25,  2.95it/s]OpenVoice english:  85%|████████▌ | 427/500 [02:26<00:25,  2.86it/s]OpenVoice english:  86%|████████▌ | 428/500 [02:26<00:31,  2.28it/s]OpenVoice english:  86%|████████▌ | 429/500 [02:27<00:28,  2.53it/s]OpenVoice english:  86%|████████▌ | 430/500 [02:27<00:29,  2.38it/s]OpenVoice english:  86%|████████▌ | 431/500 [02:27<00:26,  2.64it/s]OpenVoice english:  86%|████████▋ | 432/500 [02:28<00:23,  2.85it/s]OpenVoice english:  87%|████████▋ | 433/500 [02:28<00:21,  3.07it/s]OpenVoice english:  87%|████████▋ | 434/500 [02:28<00:20,  3.28it/s]OpenVoice english:  87%|████████▋ | 435/500 [02:28<00:19,  3.41it/s]OpenVoice english:  87%|████████▋ | 436/500 [02:29<00:18,  3.42it/s]OpenVoice english:  87%|████████▋ | 437/500 [02:29<00:18,  3.36it/s]OpenVoice english:  88%|████████▊ | 438/500 [02:29<00:18,  3.32it/s]OpenVoice english:  88%|████████▊ | 439/500 [02:30<00:18,  3.36it/s]OpenVoice english:  88%|████████▊ | 440/500 [02:30<00:17,  3.40it/s]OpenVoice english:  88%|████████▊ | 441/500 [02:31<00:23,  2.52it/s]OpenVoice english:  88%|████████▊ | 442/500 [02:31<00:20,  2.78it/s]OpenVoice english:  89%|████████▊ | 443/500 [02:31<00:19,  2.96it/s]OpenVoice english:  89%|████████▉ | 444/500 [02:31<00:17,  3.14it/s]OpenVoice english:  89%|████████▉ | 445/500 [02:32<00:17,  3.23it/s]OpenVoice english:  89%|████████▉ | 446/500 [02:32<00:17,  3.14it/s]OpenVoice english:  89%|████████▉ | 447/500 [02:32<00:18,  2.85it/s]OpenVoice english:  90%|████████▉ | 448/500 [02:33<00:16,  3.12it/s]OpenVoice english:  90%|████████▉ | 449/500 [02:33<00:15,  3.26it/s]OpenVoice english:  90%|█████████ | 450/500 [02:33<00:15,  3.25it/s]OpenVoice english:  90%|█████████ | 451/500 [02:34<00:14,  3.43it/s]OpenVoice english:  90%|█████████ | 452/500 [02:34<00:13,  3.49it/s]OpenVoice english:  91%|█████████ | 453/500 [02:34<00:15,  3.01it/s]OpenVoice english:  91%|█████████ | 454/500 [02:35<00:15,  2.99it/s]OpenVoice english:  91%|█████████ | 455/500 [02:35<00:14,  3.18it/s]OpenVoice english:  91%|█████████ | 456/500 [02:35<00:13,  3.32it/s]OpenVoice english:  91%|█████████▏| 457/500 [02:35<00:13,  3.11it/s]OpenVoice english:  92%|█████████▏| 458/500 [02:36<00:12,  3.36it/s]OpenVoice english:  92%|█████████▏| 459/500 [02:36<00:11,  3.48it/s]OpenVoice english:  92%|█████████▏| 460/500 [02:36<00:11,  3.50it/s]OpenVoice english:  92%|█████████▏| 461/500 [02:37<00:11,  3.40it/s]OpenVoice english:  92%|█████████▏| 462/500 [02:37<00:11,  3.22it/s]OpenVoice english:  93%|█████████▎| 463/500 [02:37<00:10,  3.40it/s]OpenVoice english:  93%|█████████▎| 464/500 [02:38<00:12,  2.96it/s]OpenVoice english:  93%|█████████▎| 465/500 [02:38<00:11,  2.96it/s]OpenVoice english:  93%|█████████▎| 466/500 [02:38<00:10,  3.15it/s]OpenVoice english:  93%|█████████▎| 467/500 [02:39<00:10,  3.10it/s]OpenVoice english:  94%|█████████▎| 468/500 [02:39<00:10,  3.06it/s]OpenVoice english:  94%|█████████▍| 469/500 [02:39<00:09,  3.14it/s]OpenVoice english:  94%|█████████▍| 470/500 [02:40<00:10,  2.89it/s]OpenVoice english:  94%|█████████▍| 471/500 [02:40<00:10,  2.88it/s]OpenVoice english:  94%|█████████▍| 472/500 [02:40<00:09,  2.96it/s]OpenVoice english:  95%|█████████▍| 473/500 [02:41<00:08,  3.08it/s]OpenVoice english:  95%|█████████▍| 474/500 [02:41<00:08,  2.90it/s]OpenVoice english:  95%|█████████▌| 475/500 [02:41<00:08,  3.02it/s]OpenVoice english:  95%|█████████▌| 476/500 [02:42<00:08,  3.00it/s]OpenVoice english:  95%|█████████▌| 477/500 [02:42<00:07,  3.08it/s]OpenVoice english:  96%|█████████▌| 478/500 [02:42<00:07,  3.11it/s]OpenVoice english:  96%|█████████▌| 479/500 [02:43<00:07,  2.86it/s]OpenVoice english:  96%|█████████▌| 480/500 [02:43<00:06,  2.97it/s]OpenVoice english:  96%|█████████▌| 481/500 [02:43<00:05,  3.20it/s]OpenVoice english:  96%|█████████▋| 482/500 [02:43<00:05,  3.40it/s]OpenVoice english:  97%|█████████▋| 483/500 [02:44<00:05,  3.29it/s]OpenVoice english:  97%|█████████▋| 484/500 [02:44<00:05,  2.95it/s]OpenVoice english:  97%|█████████▋| 485/500 [02:44<00:04,  3.10it/s]OpenVoice english:  97%|█████████▋| 486/500 [02:45<00:04,  3.11it/s]OpenVoice english:  97%|█████████▋| 487/500 [02:45<00:04,  2.84it/s]OpenVoice english:  98%|█████████▊| 488/500 [02:46<00:04,  2.96it/s]OpenVoice english:  98%|█████████▊| 489/500 [02:46<00:03,  2.81it/s]OpenVoice english:  98%|█████████▊| 490/500 [02:46<00:03,  3.06it/s]OpenVoice english:  98%|█████████▊| 491/500 [02:46<00:02,  3.24it/s]OpenVoice english:  98%|█████████▊| 492/500 [02:47<00:02,  3.02it/s]OpenVoice english:  99%|█████████▊| 493/500 [02:47<00:02,  3.12it/s]OpenVoice english:  99%|█████████▉| 494/500 [02:47<00:01,  3.06it/s]OpenVoice english:  99%|█████████▉| 495/500 [02:48<00:01,  3.26it/s]OpenVoice english:  99%|█████████▉| 496/500 [02:48<00:01,  2.56it/s]OpenVoice english:  99%|█████████▉| 497/500 [02:49<00:01,  2.82it/s]OpenVoice english: 100%|█████████▉| 498/500 [02:49<00:00,  2.82it/s]OpenVoice english: 100%|█████████▉| 499/500 [02:49<00:00,  2.87it/s]OpenVoice english: 100%|██████████| 500/500 [02:50<00:00,  3.06it/s]OpenVoice english: 100%|██████████| 500/500 [02:50<00:00,  2.94it/s]
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+min value is  tensor(-1.2752, device='cuda:0')
+max value is  tensor(1.9094, device='cuda:0')
+min value is  tensor(-1.2752, device='cuda:0')
+max value is  tensor(1.9094, device='cuda:0')
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+max value is  tensor(1.3991, device='cuda:0')
+max value is  tensor(1.3991, device='cuda:0')
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+
+--- OpenVoice v2 spanish: 500 samples ---
+Sources: real_es_0500 - real_es_0999
+Targets: ['real_es_1341', 'real_es_1251', 'real_es_1001', 'real_es_1446', 'real_es_1089', 'real_es_1386', 'real_es_1071', 'real_es_1006', 'real_es_1323', 'real_es_1459']
+OpenVoice spanish:   0%|          | 0/500 [00:00<?, ?it/s]OpenVoice spanish:   0%|          | 1/500 [00:00<02:17,  3.62it/s]OpenVoice spanish:   0%|          | 2/500 [00:00<02:39,  3.12it/s]OpenVoice spanish:   1%|          | 3/500 [00:00<02:43,  3.04it/s]OpenVoice spanish:   1%|          | 4/500 [00:01<02:34,  3.22it/s]OpenVoice spanish:   1%|          | 5/500 [00:01<03:01,  2.73it/s]OpenVoice spanish:   1%|          | 6/500 [00:02<02:51,  2.88it/s]OpenVoice spanish:   1%|▏         | 7/500 [00:02<03:12,  2.56it/s]OpenVoice spanish:   2%|▏         | 8/500 [00:02<03:00,  2.72it/s]OpenVoice spanish:   2%|▏         | 9/500 [00:03<02:48,  2.91it/s]OpenVoice spanish:   2%|▏         | 10/500 [00:03<03:08,  2.60it/s]OpenVoice spanish:   2%|▏         | 11/500 [00:04<03:17,  2.48it/s]OpenVoice spanish:   2%|▏         | 12/500 [00:04<02:57,  2.74it/s]OpenVoice spanish:   3%|▎         | 13/500 [00:04<03:10,  2.56it/s]OpenVoice spanish:   3%|▎         | 14/500 [00:05<03:13,  2.52it/s]OpenVoice spanish:   3%|▎         | 15/500 [00:05<03:44,  2.16it/s]OpenVoice spanish:   3%|▎         | 16/500 [00:06<04:13,  1.91it/s]OpenVoice spanish:   3%|▎         | 17/500 [00:06<03:37,  2.22it/s]OpenVoice spanish:   4%|▎         | 18/500 [00:07<03:38,  2.20it/s]OpenVoice spanish:   4%|▍         | 19/500 [00:07<03:17,  2.44it/s]OpenVoice spanish:   4%|▍         | 20/500 [00:08<03:53,  2.05it/s]OpenVoice spanish:   4%|▍         | 21/500 [00:08<03:53,  2.05it/s]OpenVoice spanish:   4%|▍         | 22/500 [00:09<03:35,  2.21it/s]OpenVoice spanish:   5%|▍         | 23/500 [00:09<03:29,  2.28it/s]OpenVoice spanish:   5%|▍         | 24/500 [00:09<03:01,  2.63it/s]OpenVoice spanish:   5%|▌         | 25/500 [00:09<02:47,  2.84it/s]OpenVoice spanish:   5%|▌         | 26/500 [00:10<03:35,  2.20it/s]OpenVoice spanish:   5%|▌         | 27/500 [00:10<03:17,  2.40it/s]OpenVoice spanish:   6%|▌         | 28/500 [00:11<03:21,  2.34it/s]OpenVoice spanish:   6%|▌         | 29/500 [00:11<03:25,  2.29it/s]OpenVoice spanish:   6%|▌         | 30/500 [00:12<03:14,  2.42it/s]OpenVoice spanish:   6%|▌         | 31/500 [00:12<03:04,  2.54it/s]OpenVoice spanish:   6%|▋         | 32/500 [00:12<02:45,  2.84it/s]OpenVoice spanish:   7%|▋         | 33/500 [00:13<02:48,  2.77it/s]OpenVoice spanish:   7%|▋         | 34/500 [00:13<02:46,  2.79it/s]OpenVoice spanish:   7%|▋         | 35/500 [00:13<02:45,  2.81it/s]OpenVoice spanish:   7%|▋         | 36/500 [00:14<02:38,  2.93it/s]OpenVoice spanish:   7%|▋         | 37/500 [00:14<02:54,  2.66it/s]OpenVoice spanish:   8%|▊         | 38/500 [00:14<02:41,  2.86it/s]OpenVoice spanish:   8%|▊         | 39/500 [00:15<03:22,  2.28it/s]OpenVoice spanish:   8%|▊         | 40/500 [00:15<03:04,  2.49it/s]OpenVoice spanish:   8%|▊         | 41/500 [00:16<02:54,  2.63it/s]OpenVoice spanish:   8%|▊         | 42/500 [00:16<02:57,  2.57it/s]OpenVoice spanish:   9%|▊         | 43/500 [00:17<03:20,  2.28it/s]OpenVoice spanish:   9%|▉         | 44/500 [00:17<03:03,  2.49it/s]OpenVoice spanish:   9%|▉         | 45/500 [00:17<02:43,  2.78it/s]OpenVoice spanish:   9%|▉         | 46/500 [00:18<02:44,  2.76it/s]OpenVoice spanish:   9%|▉         | 47/500 [00:18<03:21,  2.24it/s]OpenVoice spanish:  10%|▉         | 48/500 [00:19<03:13,  2.34it/s]OpenVoice spanish:  10%|▉         | 49/500 [00:19<03:03,  2.45it/s]OpenVoice spanish:  10%|█         | 50/500 [00:20<03:18,  2.27it/s]OpenVoice spanish:  10%|█         | 51/500 [00:20<03:41,  2.02it/s]OpenVoice spanish:  10%|█         | 52/500 [00:21<03:50,  1.95it/s]OpenVoice spanish:  11%|█         | 53/500 [00:21<03:26,  2.16it/s]OpenVoice spanish:  11%|█         | 54/500 [00:21<03:00,  2.47it/s]OpenVoice spanish:  11%|█         | 55/500 [00:22<02:47,  2.65it/s]OpenVoice spanish:  11%|█         | 56/500 [00:22<02:54,  2.55it/s]OpenVoice spanish:  11%|█▏        | 57/500 [00:22<02:40,  2.76it/s]OpenVoice spanish:  12%|█▏        | 58/500 [00:23<02:53,  2.54it/s]OpenVoice spanish:  12%|█▏        | 59/500 [00:23<02:52,  2.56it/s]OpenVoice spanish:  12%|█▏        | 60/500 [00:24<02:37,  2.78it/s]OpenVoice spanish:  12%|█▏        | 61/500 [00:24<03:04,  2.38it/s]OpenVoice spanish:  12%|█▏        | 62/500 [00:25<03:57,  1.84it/s]OpenVoice spanish:  13%|█▎        | 63/500 [00:25<03:28,  2.09it/s]OpenVoice spanish:  13%|█▎        | 64/500 [00:26<03:05,  2.36it/s]OpenVoice spanish:  13%|█▎        | 65/500 [00:26<03:07,  2.32it/s]OpenVoice spanish:  13%|█▎        | 66/500 [00:27<03:35,  2.02it/s]OpenVoice spanish:  13%|█▎        | 67/500 [00:27<03:14,  2.22it/s]OpenVoice spanish:  14%|█▎        | 68/500 [00:27<02:45,  2.62it/s]OpenVoice spanish:  14%|█▍        | 69/500 [00:28<02:40,  2.68it/s]OpenVoice spanish:  14%|█▍        | 70/500 [00:28<03:03,  2.35it/s]OpenVoice spanish:  14%|█▍        | 71/500 [00:29<03:04,  2.32it/s]OpenVoice spanish:  14%|█▍        | 72/500 [00:29<02:57,  2.41it/s]OpenVoice spanish:  15%|█▍        | 73/500 [00:30<03:16,  2.17it/s]OpenVoice spanish:  15%|█▍        | 74/500 [00:30<02:54,  2.44it/s]OpenVoice spanish:  15%|█▌        | 75/500 [00:30<02:33,  2.77it/s]OpenVoice spanish:  15%|█▌        | 76/500 [00:31<02:42,  2.61it/s]OpenVoice spanish:  15%|█▌        | 77/500 [00:31<02:37,  2.69it/s]OpenVoice spanish:  16%|█▌        | 78/500 [00:31<02:31,  2.79it/s]OpenVoice spanish:  16%|█▌        | 79/500 [00:32<03:24,  2.06it/s]OpenVoice spanish:  16%|█▌        | 80/500 [00:32<03:28,  2.02it/s]OpenVoice spanish:  16%|█▌        | 81/500 [00:33<03:13,  2.16it/s]OpenVoice spanish:  16%|█▋        | 82/500 [00:34<03:47,  1.83it/s]OpenVoice spanish:  17%|█▋        | 83/500 [00:34<03:28,  2.00it/s]OpenVoice spanish:  17%|█▋        | 84/500 [00:34<03:09,  2.20it/s]OpenVoice spanish:  17%|█▋        | 85/500 [00:35<02:51,  2.42it/s]OpenVoice spanish:  17%|█▋        | 86/500 [00:35<02:35,  2.66it/s]OpenVoice spanish:  17%|█▋        | 87/500 [00:36<04:05,  1.68it/s]OpenVoice spanish:  18%|█▊        | 88/500 [00:37<03:58,  1.73it/s]OpenVoice spanish:  18%|█▊        | 89/500 [00:38<05:29,  1.25it/s]OpenVoice spanish:  18%|█▊        | 90/500 [00:38<04:41,  1.46it/s]OpenVoice spanish:  18%|█▊        | 91/500 [00:39<03:57,  1.72it/s]OpenVoice spanish:  18%|█▊        | 92/500 [00:39<03:25,  1.99it/s]OpenVoice spanish:  19%|█▊        | 93/500 [00:40<03:31,  1.92it/s]OpenVoice spanish:  19%|█▉        | 94/500 [00:40<03:09,  2.14it/s]OpenVoice spanish:  19%|█▉        | 95/500 [00:41<03:40,  1.84it/s]OpenVoice spanish:  19%|█▉        | 96/500 [00:41<03:32,  1.90it/s]OpenVoice spanish:  19%|█▉        | 97/500 [00:41<03:06,  2.17it/s]OpenVoice spanish:  20%|█▉        | 98/500 [00:42<03:05,  2.17it/s]OpenVoice spanish:  20%|█▉        | 99/500 [00:42<02:46,  2.40it/s]OpenVoice spanish:  20%|██        | 100/500 [00:43<03:53,  1.71it/s]OpenVoice spanish:  20%|██        | 101/500 [00:44<03:26,  1.93it/s]OpenVoice spanish:  20%|██        | 102/500 [00:44<03:02,  2.18it/s]OpenVoice spanish:  21%|██        | 103/500 [00:44<02:56,  2.24it/s]OpenVoice spanish:  21%|██        | 104/500 [00:45<02:45,  2.40it/s]OpenVoice spanish:  21%|██        | 105/500 [00:45<02:59,  2.20it/s]OpenVoice spanish:  21%|██        | 106/500 [00:46<02:47,  2.35it/s]OpenVoice spanish:  21%|██▏       | 107/500 [00:46<02:57,  2.22it/s]OpenVoice spanish:  22%|██▏       | 108/500 [00:46<02:46,  2.35it/s]OpenVoice spanish:  22%|██▏       | 109/500 [00:47<03:39,  1.78it/s]OpenVoice spanish:  22%|██▏       | 110/500 [00:48<03:17,  1.98it/s]OpenVoice spanish:  22%|██▏       | 111/500 [00:48<02:52,  2.25it/s]OpenVoice spanish:  22%|██▏       | 112/500 [00:48<02:35,  2.49it/s]OpenVoice spanish:  23%|██▎       | 113/500 [00:49<02:55,  2.20it/s]OpenVoice spanish:  23%|██▎       | 114/500 [00:49<03:00,  2.13it/s]OpenVoice spanish:  23%|██▎       | 115/500 [00:50<02:54,  2.21it/s]OpenVoice spanish:  23%|██▎       | 116/500 [00:50<02:34,  2.48it/s]OpenVoice spanish:  23%|██▎       | 117/500 [00:50<02:36,  2.45it/s]OpenVoice spanish:  24%|██▎       | 118/500 [00:51<02:45,  2.31it/s]OpenVoice spanish:  24%|██▍       | 119/500 [00:51<02:49,  2.24it/s]OpenVoice spanish:  24%|██▍       | 120/500 [00:52<02:37,  2.41it/s]OpenVoice spanish:  24%|██▍       | 121/500 [00:52<02:36,  2.42it/s]OpenVoice spanish:  24%|██▍       | 122/500 [00:53<02:59,  2.10it/s]OpenVoice spanish:  25%|██▍       | 123/500 [00:53<02:46,  2.26it/s]OpenVoice spanish:  25%|██▍       | 124/500 [00:54<02:39,  2.36it/s]OpenVoice spanish:  25%|██▌       | 125/500 [00:54<02:38,  2.37it/s]OpenVoice spanish:  25%|██▌       | 126/500 [00:54<02:27,  2.54it/s]OpenVoice spanish:  25%|██▌       | 127/500 [00:55<02:22,  2.61it/s]OpenVoice spanish:  26%|██▌       | 128/500 [00:55<02:29,  2.48it/s]OpenVoice spanish:  26%|██▌       | 129/500 [00:56<02:37,  2.35it/s]OpenVoice spanish:  26%|██▌       | 130/500 [00:56<02:32,  2.42it/s]OpenVoice spanish:  26%|██▌       | 131/500 [00:56<02:22,  2.59it/s]OpenVoice spanish:  26%|██▋       | 132/500 [00:57<02:07,  2.89it/s]OpenVoice spanish:  27%|██▋       | 133/500 [00:57<02:09,  2.84it/s]OpenVoice spanish:  27%|██▋       | 134/500 [00:57<02:29,  2.44it/s]OpenVoice spanish:  27%|██▋       | 135/500 [00:58<02:22,  2.57it/s]OpenVoice spanish:  27%|██▋       | 136/500 [00:58<02:23,  2.54it/s]OpenVoice spanish:  27%|██▋       | 137/500 [00:59<02:23,  2.53it/s]OpenVoice spanish:  28%|██▊       | 138/500 [00:59<02:24,  2.51it/s]OpenVoice spanish:  28%|██▊       | 139/500 [00:59<02:23,  2.52it/s]OpenVoice spanish:  28%|██▊       | 140/500 [01:00<02:08,  2.80it/s]OpenVoice spanish:  28%|██▊       | 141/500 [01:00<02:13,  2.70it/s]OpenVoice spanish:  28%|██▊       | 142/500 [01:00<02:12,  2.70it/s]OpenVoice spanish:  29%|██▊       | 143/500 [01:01<02:23,  2.49it/s]OpenVoice spanish:  29%|██▉       | 144/500 [01:01<02:22,  2.49it/s]OpenVoice spanish:  29%|██▉       | 145/500 [01:02<03:09,  1.88it/s]OpenVoice spanish:  29%|██▉       | 146/500 [01:02<02:47,  2.12it/s]OpenVoice spanish:  29%|██▉       | 147/500 [01:03<03:15,  1.80it/s]OpenVoice spanish:  30%|██▉       | 148/500 [01:04<03:15,  1.80it/s]OpenVoice spanish:  30%|██▉       | 149/500 [01:04<02:55,  2.00it/s]OpenVoice spanish:  30%|███       | 150/500 [01:05<02:45,  2.11it/s]OpenVoice spanish:  30%|███       | 151/500 [01:05<02:30,  2.32it/s]OpenVoice spanish:  30%|███       | 152/500 [01:05<02:13,  2.61it/s]OpenVoice spanish:  31%|███       | 153/500 [01:06<02:46,  2.08it/s]OpenVoice spanish:  31%|███       | 154/500 [01:07<03:06,  1.86it/s]OpenVoice spanish:  31%|███       | 155/500 [01:07<02:53,  1.99it/s]OpenVoice spanish:  31%|███       | 156/500 [01:07<02:30,  2.28it/s]OpenVoice spanish:  31%|███▏      | 157/500 [01:08<02:26,  2.34it/s]OpenVoice spanish:  32%|███▏      | 158/500 [01:08<02:25,  2.35it/s]OpenVoice spanish:  32%|███▏      | 159/500 [01:08<02:16,  2.50it/s]OpenVoice spanish:  32%|███▏      | 160/500 [01:09<02:36,  2.18it/s]OpenVoice spanish:  32%|███▏      | 161/500 [01:09<02:24,  2.35it/s]OpenVoice spanish:  32%|███▏      | 162/500 [01:10<02:17,  2.46it/s]OpenVoice spanish:  33%|███▎      | 163/500 [01:10<02:20,  2.40it/s]OpenVoice spanish:  33%|███▎      | 164/500 [01:10<02:01,  2.76it/s]OpenVoice spanish:  33%|███▎      | 165/500 [01:11<02:08,  2.60it/s]OpenVoice spanish:  33%|███▎      | 166/500 [01:11<02:01,  2.75it/s]OpenVoice spanish:  33%|███▎      | 167/500 [01:11<01:53,  2.93it/s]OpenVoice spanish:  34%|███▎      | 168/500 [01:12<01:47,  3.08it/s]OpenVoice spanish:  34%|███▍      | 169/500 [01:12<01:55,  2.86it/s]OpenVoice spanish:  34%|███▍      | 170/500 [01:12<01:46,  3.10it/s]OpenVoice spanish:  34%|███▍      | 171/500 [01:13<01:41,  3.24it/s]OpenVoice spanish:  34%|███▍      | 172/500 [01:13<01:41,  3.24it/s]OpenVoice spanish:  35%|███▍      | 173/500 [01:13<01:37,  3.35it/s]OpenVoice spanish:  35%|███▍      | 174/500 [01:14<01:41,  3.21it/s]OpenVoice spanish:  35%|███▌      | 175/500 [01:14<01:43,  3.15it/s]OpenVoice spanish:  35%|███▌      | 176/500 [01:14<01:44,  3.11it/s]OpenVoice spanish:  35%|███▌      | 177/500 [01:15<01:48,  2.97it/s]OpenVoice spanish:  36%|███▌      | 178/500 [01:15<01:49,  2.94it/s]OpenVoice spanish:  36%|███▌      | 179/500 [01:15<01:56,  2.75it/s]OpenVoice spanish:  36%|███▌      | 180/500 [01:16<02:01,  2.63it/s]OpenVoice spanish:  36%|███▌      | 181/500 [01:16<01:51,  2.86it/s]OpenVoice spanish:  36%|███▋      | 182/500 [01:17<02:01,  2.61it/s]OpenVoice spanish:  37%|███▋      | 183/500 [01:17<01:54,  2.77it/s]OpenVoice spanish:  37%|███▋      | 184/500 [01:17<01:56,  2.72it/s]OpenVoice spanish:  37%|███▋      | 185/500 [01:18<02:11,  2.40it/s]OpenVoice spanish:  37%|███▋      | 186/500 [01:18<02:16,  2.29it/s]OpenVoice spanish:  37%|███▋      | 187/500 [01:19<02:21,  2.21it/s]OpenVoice spanish:  38%|███▊      | 188/500 [01:19<02:01,  2.57it/s]OpenVoice spanish:  38%|███▊      | 189/500 [01:19<01:57,  2.64it/s]OpenVoice spanish:  38%|███▊      | 190/500 [01:20<01:59,  2.60it/s]OpenVoice spanish:  38%|███▊      | 191/500 [01:20<01:55,  2.68it/s]OpenVoice spanish:  38%|███▊      | 192/500 [01:21<02:07,  2.42it/s]OpenVoice spanish:  39%|███▊      | 193/500 [01:21<02:23,  2.14it/s]OpenVoice spanish:  39%|███▉      | 194/500 [01:22<02:31,  2.02it/s]OpenVoice spanish:  39%|███▉      | 195/500 [01:22<02:24,  2.11it/s]OpenVoice spanish:  39%|███▉      | 196/500 [01:22<02:04,  2.44it/s]OpenVoice spanish:  39%|███▉      | 197/500 [01:23<02:01,  2.50it/s]OpenVoice spanish:  40%|███▉      | 198/500 [01:23<02:02,  2.47it/s]OpenVoice spanish:  40%|███▉      | 199/500 [01:24<02:04,  2.42it/s]OpenVoice spanish:  40%|████      | 200/500 [01:24<02:02,  2.45it/s]OpenVoice spanish:  40%|████      | 201/500 [01:25<02:17,  2.17it/s]OpenVoice spanish:  40%|████      | 202/500 [01:25<02:09,  2.30it/s]OpenVoice spanish:  41%|████      | 203/500 [01:26<02:30,  1.97it/s]OpenVoice spanish:  41%|████      | 204/500 [01:26<02:19,  2.12it/s]OpenVoice spanish:  41%|████      | 205/500 [01:26<02:02,  2.41it/s]OpenVoice spanish:  41%|████      | 206/500 [01:27<02:01,  2.41it/s]OpenVoice spanish:  41%|████▏     | 207/500 [01:27<01:53,  2.59it/s]OpenVoice spanish:  42%|████▏     | 208/500 [01:27<01:51,  2.63it/s]OpenVoice spanish:  42%|████▏     | 209/500 [01:28<01:45,  2.76it/s]OpenVoice spanish:  42%|████▏     | 210/500 [01:28<01:44,  2.78it/s]OpenVoice spanish:  42%|████▏     | 211/500 [01:28<01:37,  2.96it/s]OpenVoice spanish:  42%|████▏     | 212/500 [01:29<01:38,  2.92it/s]OpenVoice spanish:  43%|████▎     | 213/500 [01:29<01:34,  3.04it/s]OpenVoice spanish:  43%|████▎     | 214/500 [01:29<01:33,  3.05it/s]OpenVoice spanish:  43%|████▎     | 215/500 [01:30<01:34,  3.01it/s]OpenVoice spanish:  43%|████▎     | 216/500 [01:30<01:54,  2.48it/s]OpenVoice spanish:  43%|████▎     | 217/500 [01:31<02:02,  2.31it/s]OpenVoice spanish:  44%|████▎     | 218/500 [01:31<01:55,  2.44it/s]OpenVoice spanish:  44%|████▍     | 219/500 [01:32<02:37,  1.79it/s]OpenVoice spanish:  44%|████▍     | 220/500 [01:33<02:43,  1.71it/s]OpenVoice spanish:  44%|████▍     | 221/500 [01:33<02:20,  1.98it/s]OpenVoice spanish:  44%|████▍     | 222/500 [01:33<02:12,  2.10it/s]OpenVoice spanish:  45%|████▍     | 223/500 [01:34<02:02,  2.25it/s]OpenVoice spanish:  45%|████▍     | 224/500 [01:34<01:50,  2.51it/s]OpenVoice spanish:  45%|████▌     | 225/500 [01:34<01:48,  2.53it/s]OpenVoice spanish:  45%|████▌     | 226/500 [01:35<02:23,  1.91it/s]OpenVoice spanish:  45%|████▌     | 227/500 [01:36<02:15,  2.01it/s]OpenVoice spanish:  46%|████▌     | 228/500 [01:36<01:53,  2.40it/s]OpenVoice spanish:  46%|████▌     | 229/500 [01:37<02:54,  1.55it/s]OpenVoice spanish:  46%|████▌     | 230/500 [01:38<02:32,  1.77it/s]OpenVoice spanish:  46%|████▌     | 231/500 [01:38<02:31,  1.77it/s]OpenVoice spanish:  46%|████▋     | 232/500 [01:38<02:10,  2.06it/s]OpenVoice spanish:  47%|████▋     | 233/500 [01:39<02:07,  2.09it/s]OpenVoice spanish:  47%|████▋     | 234/500 [01:39<02:01,  2.20it/s]OpenVoice spanish:  47%|████▋     | 235/500 [01:40<01:58,  2.24it/s]OpenVoice spanish:  47%|████▋     | 236/500 [01:40<01:52,  2.35it/s]OpenVoice spanish:  47%|████▋     | 237/500 [01:41<01:54,  2.30it/s]OpenVoice spanish:  48%|████▊     | 238/500 [01:41<01:54,  2.28it/s]OpenVoice spanish:  48%|████▊     | 239/500 [01:41<01:43,  2.51it/s]OpenVoice spanish:  48%|████▊     | 240/500 [01:42<02:01,  2.14it/s]OpenVoice spanish:  48%|████▊     | 241/500 [01:42<01:52,  2.31it/s]OpenVoice spanish:  48%|████▊     | 242/500 [01:43<01:45,  2.44it/s]OpenVoice spanish:  49%|████▊     | 243/500 [01:43<01:43,  2.49it/s]OpenVoice spanish:  49%|████▉     | 244/500 [01:43<01:35,  2.67it/s]OpenVoice spanish:  49%|████▉     | 245/500 [01:44<01:29,  2.85it/s]OpenVoice spanish:  49%|████▉     | 246/500 [01:44<01:30,  2.82it/s]OpenVoice spanish:  49%|████▉     | 247/500 [01:44<01:24,  2.98it/s]OpenVoice spanish:  50%|████▉     | 248/500 [01:45<01:18,  3.20it/s]OpenVoice spanish:  50%|████▉     | 249/500 [01:45<01:20,  3.12it/s]OpenVoice spanish:  50%|█████     | 250/500 [01:45<01:33,  2.67it/s]OpenVoice spanish:  50%|█████     | 251/500 [01:46<01:47,  2.31it/s]OpenVoice spanish:  50%|█████     | 252/500 [01:46<01:42,  2.42it/s]OpenVoice spanish:  51%|█████     | 253/500 [01:47<01:53,  2.17it/s]OpenVoice spanish:  51%|█████     | 254/500 [01:47<01:48,  2.27it/s]OpenVoice spanish:  51%|█████     | 255/500 [01:48<01:42,  2.38it/s]OpenVoice spanish:  51%|█████     | 256/500 [01:48<01:33,  2.62it/s]OpenVoice spanish:  51%|█████▏    | 257/500 [01:48<01:40,  2.42it/s]OpenVoice spanish:  52%|█████▏    | 258/500 [01:49<01:41,  2.40it/s]OpenVoice spanish:  52%|█████▏    | 259/500 [01:49<01:32,  2.62it/s]OpenVoice spanish:  52%|█████▏    | 260/500 [01:49<01:24,  2.83it/s]OpenVoice spanish:  52%|█████▏    | 261/500 [01:50<01:15,  3.18it/s]OpenVoice spanish:  52%|█████▏    | 262/500 [01:50<01:14,  3.19it/s]OpenVoice spanish:  53%|█████▎    | 263/500 [01:50<01:23,  2.85it/s]OpenVoice spanish:  53%|█████▎    | 264/500 [01:51<01:26,  2.74it/s]OpenVoice spanish:  53%|█████▎    | 265/500 [01:51<01:23,  2.82it/s]OpenVoice spanish:  53%|█████▎    | 266/500 [01:52<01:35,  2.44it/s]OpenVoice spanish:  53%|█████▎    | 267/500 [01:52<01:30,  2.58it/s]OpenVoice spanish:  54%|█████▎    | 268/500 [01:52<01:36,  2.40it/s]OpenVoice spanish:  54%|█████▍    | 269/500 [01:53<01:38,  2.35it/s]OpenVoice spanish:  54%|█████▍    | 270/500 [01:53<01:29,  2.56it/s]OpenVoice spanish:  54%|█████▍    | 271/500 [01:54<01:55,  1.98it/s]OpenVoice spanish:  54%|█████▍    | 272/500 [01:54<01:40,  2.28it/s]OpenVoice spanish:  55%|█████▍    | 273/500 [01:55<01:32,  2.45it/s]OpenVoice spanish:  55%|█████▍    | 274/500 [01:55<01:29,  2.52it/s]OpenVoice spanish:  55%|█████▌    | 275/500 [01:55<01:23,  2.70it/s]OpenVoice spanish:  55%|█████▌    | 276/500 [01:56<01:17,  2.88it/s]OpenVoice spanish:  55%|█████▌    | 277/500 [01:56<01:35,  2.35it/s]OpenVoice spanish:  56%|█████▌    | 278/500 [01:57<01:33,  2.37it/s]OpenVoice spanish:  56%|█████▌    | 279/500 [01:57<01:45,  2.10it/s]OpenVoice spanish:  56%|█████▌    | 280/500 [01:58<01:36,  2.29it/s]OpenVoice spanish:  56%|█████▌    | 281/500 [01:58<01:43,  2.12it/s]OpenVoice spanish:  56%|█████▋    | 282/500 [01:58<01:30,  2.41it/s]OpenVoice spanish:  57%|█████▋    | 283/500 [01:59<01:24,  2.55it/s]OpenVoice spanish:  57%|█████▋    | 284/500 [01:59<01:33,  2.31it/s]OpenVoice spanish:  57%|█████▋    | 285/500 [02:00<01:26,  2.48it/s]OpenVoice spanish:  57%|█████▋    | 286/500 [02:00<01:31,  2.33it/s]OpenVoice spanish:  57%|█████▋    | 287/500 [02:00<01:29,  2.37it/s]OpenVoice spanish:  58%|█████▊    | 288/500 [02:01<01:26,  2.46it/s]OpenVoice spanish:  58%|█████▊    | 289/500 [02:01<01:39,  2.13it/s]OpenVoice spanish:  58%|█████▊    | 290/500 [02:02<01:52,  1.87it/s]OpenVoice spanish:  58%|█████▊    | 291/500 [02:03<01:40,  2.08it/s]OpenVoice spanish:  58%|█████▊    | 292/500 [02:03<01:29,  2.31it/s]OpenVoice spanish:  59%|█████▊    | 293/500 [02:03<01:22,  2.52it/s]OpenVoice spanish:  59%|█████▉    | 294/500 [02:03<01:15,  2.73it/s]OpenVoice spanish:  59%|█████▉    | 295/500 [02:04<01:14,  2.76it/s]OpenVoice spanish:  59%|█████▉    | 296/500 [02:04<01:13,  2.76it/s]OpenVoice spanish:  59%|█████▉    | 297/500 [02:05<01:15,  2.70it/s]OpenVoice spanish:  60%|█████▉    | 298/500 [02:05<01:25,  2.37it/s]OpenVoice spanish:  60%|█████▉    | 299/500 [02:06<01:39,  2.02it/s]OpenVoice spanish:  60%|██████    | 300/500 [02:06<01:28,  2.26it/s]OpenVoice spanish:  60%|██████    | 301/500 [02:07<01:31,  2.18it/s]OpenVoice spanish:  60%|██████    | 302/500 [02:07<01:24,  2.34it/s]OpenVoice spanish:  61%|██████    | 303/500 [02:07<01:26,  2.27it/s]OpenVoice spanish:  61%|██████    | 304/500 [02:08<01:36,  2.04it/s]OpenVoice spanish:  61%|██████    | 305/500 [02:08<01:35,  2.03it/s]OpenVoice spanish:  61%|██████    | 306/500 [02:09<01:27,  2.22it/s]OpenVoice spanish:  61%|██████▏   | 307/500 [02:09<01:16,  2.52it/s]OpenVoice spanish:  62%|██████▏   | 308/500 [02:09<01:11,  2.70it/s]OpenVoice spanish:  62%|██████▏   | 309/500 [02:10<01:03,  3.03it/s]OpenVoice spanish:  62%|██████▏   | 310/500 [02:10<01:14,  2.55it/s]OpenVoice spanish:  62%|██████▏   | 311/500 [02:10<01:05,  2.91it/s]OpenVoice spanish:  62%|██████▏   | 312/500 [02:11<01:11,  2.63it/s]OpenVoice spanish:  63%|██████▎   | 313/500 [02:12<01:27,  2.14it/s]OpenVoice spanish:  63%|██████▎   | 314/500 [02:12<01:38,  1.88it/s]OpenVoice spanish:  63%|██████▎   | 315/500 [02:13<01:25,  2.17it/s]OpenVoice spanish:  63%|██████▎   | 316/500 [02:13<01:45,  1.75it/s]OpenVoice spanish:  63%|██████▎   | 317/500 [02:14<01:26,  2.12it/s]OpenVoice spanish:  64%|██████▎   | 318/500 [02:14<01:31,  1.98it/s]OpenVoice spanish:  64%|██████▍   | 319/500 [02:15<01:21,  2.21it/s]OpenVoice spanish:  64%|██████▍   | 320/500 [02:15<01:44,  1.72it/s]OpenVoice spanish:  64%|██████▍   | 321/500 [02:16<01:37,  1.83it/s]OpenVoice spanish:  64%|██████▍   | 322/500 [02:16<01:31,  1.94it/s]OpenVoice spanish:  65%|██████▍   | 323/500 [02:17<01:35,  1.85it/s]OpenVoice spanish:  65%|██████▍   | 324/500 [02:17<01:26,  2.05it/s]OpenVoice spanish:  65%|██████▌   | 325/500 [02:18<01:21,  2.16it/s]OpenVoice spanish:  65%|██████▌   | 326/500 [02:18<01:14,  2.34it/s]OpenVoice spanish:  65%|██████▌   | 327/500 [02:18<01:05,  2.66it/s]OpenVoice spanish:  66%|██████▌   | 328/500 [02:19<01:11,  2.41it/s]OpenVoice spanish:  66%|██████▌   | 329/500 [02:19<01:09,  2.47it/s]OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+min value is  tensor(-1.1896, device='cuda:0')
+max value is  tensor(1.1110, device='cuda:0')
+min value is  tensor(-1.1896, device='cuda:0')
+max value is  tensor(1.1110, device='cuda:0')
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+min value is  tensor(-1.1057, device='cuda:0')
+min value is  tensor(-1.1057, device='cuda:0')
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice spanish:  66%|██████▌   | 330/500 [02:19<01:02,  2.72it/s]OpenVoice spanish:  66%|██████▌   | 331/500 [02:20<01:25,  1.98it/s]OpenVoice spanish:  66%|██████▋   | 332/500 [02:21<01:19,  2.10it/s]OpenVoice spanish:  67%|██████▋   | 333/500 [02:21<01:12,  2.30it/s]OpenVoice spanish:  67%|██████▋   | 334/500 [02:21<01:12,  2.30it/s]OpenVoice spanish:  67%|██████▋   | 335/500 [02:22<01:02,  2.65it/s]OpenVoice spanish:  67%|██████▋   | 336/500 [02:22<01:09,  2.36it/s]OpenVoice spanish:  67%|██████▋   | 337/500 [02:23<01:24,  1.94it/s]OpenVoice spanish:  68%|██████▊   | 338/500 [02:24<01:25,  1.90it/s]OpenVoice spanish:  68%|██████▊   | 339/500 [02:24<01:14,  2.15it/s]OpenVoice spanish:  68%|██████▊   | 340/500 [02:24<01:07,  2.39it/s]OpenVoice spanish:  68%|██████▊   | 341/500 [02:24<00:58,  2.70it/s]OpenVoice spanish:  68%|██████▊   | 342/500 [02:25<01:03,  2.47it/s]OpenVoice spanish:  69%|██████▊   | 343/500 [02:25<00:57,  2.72it/s]OpenVoice spanish:  69%|██████▉   | 344/500 [02:26<01:03,  2.46it/s]OpenVoice spanish:  69%|██████▉   | 345/500 [02:26<01:09,  2.24it/s]OpenVoice spanish:  69%|██████▉   | 346/500 [02:27<01:10,  2.18it/s]OpenVoice spanish:  69%|██████▉   | 347/500 [02:27<01:09,  2.20it/s]OpenVoice spanish:  70%|██████▉   | 348/500 [02:28<01:07,  2.26it/s]OpenVoice spanish:  70%|██████▉   | 349/500 [02:28<01:01,  2.46it/s]OpenVoice spanish:  70%|███████   | 350/500 [02:28<01:03,  2.36it/s]OpenVoice spanish:  70%|███████   | 351/500 [02:29<01:00,  2.46it/s]OpenVoice spanish:  70%|███████   | 352/500 [02:29<01:08,  2.15it/s]OpenVoice spanish:  71%|███████   | 353/500 [02:30<01:01,  2.40it/s]OpenVoice spanish:  71%|███████   | 354/500 [02:30<00:56,  2.59it/s]OpenVoice spanish:  71%|███████   | 355/500 [02:30<01:00,  2.41it/s]OpenVoice spanish:  71%|███████   | 356/500 [02:31<01:05,  2.19it/s]OpenVoice spanish:  71%|███████▏  | 357/500 [02:32<01:10,  2.02it/s]OpenVoice spanish:  72%|███████▏  | 358/500 [02:32<01:13,  1.94it/s]OpenVoice spanish:  72%|███████▏  | 359/500 [02:32<01:06,  2.12it/s]OpenVoice spanish:  72%|███████▏  | 360/500 [02:33<00:58,  2.39it/s]OpenVoice spanish:  72%|███████▏  | 361/500 [02:33<00:56,  2.47it/s]OpenVoice spanish:  72%|███████▏  | 362/500 [02:34<00:53,  2.56it/s]OpenVoice spanish:  73%|███████▎  | 363/500 [02:34<00:47,  2.89it/s]OpenVoice spanish:  73%|███████▎  | 364/500 [02:34<00:48,  2.80it/s]OpenVoice spanish:  73%|███████▎  | 365/500 [02:34<00:46,  2.88it/s]OpenVoice spanish:  73%|███████▎  | 366/500 [02:35<00:56,  2.37it/s]OpenVoice spanish:  73%|███████▎  | 367/500 [02:36<00:57,  2.31it/s]OpenVoice spanish:  74%|███████▎  | 368/500 [02:36<00:58,  2.27it/s]OpenVoice spanish:  74%|███████▍  | 369/500 [02:36<00:54,  2.40it/s]OpenVoice spanish:  74%|███████▍  | 370/500 [02:37<00:49,  2.64it/s]OpenVoice spanish:  74%|███████▍  | 371/500 [02:37<01:02,  2.07it/s]OpenVoice spanish:  74%|███████▍  | 372/500 [02:38<00:57,  2.24it/s]OpenVoice spanish:  75%|███████▍  | 373/500 [02:38<01:00,  2.10it/s]OpenVoice spanish:  75%|███████▍  | 374/500 [02:39<01:14,  1.70it/s]OpenVoice spanish:  75%|███████▌  | 375/500 [02:39<01:05,  1.91it/s]OpenVoice spanish:  75%|███████▌  | 376/500 [02:40<00:56,  2.19it/s]OpenVoice spanish:  75%|███████▌  | 377/500 [02:40<00:49,  2.48it/s]OpenVoice spanish:  76%|███████▌  | 378/500 [02:40<00:49,  2.44it/s]OpenVoice spanish:  76%|███████▌  | 379/500 [02:41<00:54,  2.22it/s]OpenVoice spanish:  76%|███████▌  | 380/500 [02:41<00:53,  2.25it/s]OpenVoice spanish:  76%|███████▌  | 381/500 [02:42<00:48,  2.44it/s]OpenVoice spanish:  76%|███████▋  | 382/500 [02:42<00:51,  2.31it/s]OpenVoice spanish:  77%|███████▋  | 383/500 [02:43<00:48,  2.41it/s]OpenVoice spanish:  77%|███████▋  | 384/500 [02:43<00:45,  2.57it/s]OpenVoice spanish:  77%|███████▋  | 385/500 [02:43<00:39,  2.91it/s]OpenVoice spanish:  77%|███████▋  | 386/500 [02:44<00:37,  3.05it/s]OpenVoice spanish:  77%|███████▋  | 387/500 [02:44<00:35,  3.16it/s]OpenVoice spanish:  78%|███████▊  | 388/500 [02:44<00:38,  2.88it/s]OpenVoice spanish:  78%|███████▊  | 389/500 [02:45<00:44,  2.52it/s]OpenVoice spanish:  78%|███████▊  | 390/500 [02:45<00:42,  2.59it/s]OpenVoice spanish:  78%|███████▊  | 391/500 [02:45<00:41,  2.64it/s]OpenVoice spanish:  78%|███████▊  | 392/500 [02:46<00:46,  2.31it/s]OpenVoice spanish:  79%|███████▊  | 393/500 [02:46<00:42,  2.53it/s]OpenVoice spanish:  79%|███████▉  | 394/500 [02:47<00:48,  2.17it/s]OpenVoice spanish:  79%|███████▉  | 395/500 [02:48<00:54,  1.94it/s]OpenVoice spanish:  79%|███████▉  | 396/500 [02:48<00:54,  1.92it/s]OpenVoice spanish:  79%|███████▉  | 397/500 [02:49<00:49,  2.07it/s]OpenVoice spanish:  80%|███████▉  | 398/500 [02:49<00:50,  2.03it/s]OpenVoice spanish:  80%|███████▉  | 399/500 [02:49<00:44,  2.24it/s]OpenVoice spanish:  80%|████████  | 400/500 [02:50<00:44,  2.27it/s]OpenVoice spanish:  80%|████████  | 401/500 [02:51<00:53,  1.86it/s]OpenVoice spanish:  80%|████████  | 402/500 [02:51<00:44,  2.21it/s]OpenVoice spanish:  81%|████████  | 403/500 [02:51<00:40,  2.37it/s]OpenVoice spanish:  81%|████████  | 404/500 [02:52<00:42,  2.28it/s]OpenVoice spanish:  81%|████████  | 405/500 [02:52<00:44,  2.16it/s]OpenVoice spanish:  81%|████████  | 406/500 [02:53<00:49,  1.88it/s]OpenVoice spanish:  81%|████████▏ | 407/500 [02:53<00:48,  1.91it/s]OpenVoice spanish:  82%|████████▏ | 408/500 [02:54<00:50,  1.82it/s]OpenVoice spanish:  82%|████████▏ | 409/500 [02:54<00:45,  1.98it/s]OpenVoice spanish:  82%|████████▏ | 410/500 [02:55<00:39,  2.28it/s]OpenVoice spanish:  82%|████████▏ | 411/500 [02:55<00:43,  2.06it/s]OpenVoice spanish:  82%|████████▏ | 412/500 [02:56<00:38,  2.28it/s]OpenVoice spanish:  83%|████████▎ | 413/500 [02:56<00:48,  1.78it/s]OpenVoice spanish:  83%|████████▎ | 414/500 [02:57<00:42,  2.02it/s]OpenVoice spanish:  83%|████████▎ | 415/500 [02:57<00:42,  2.00it/s]OpenVoice spanish:  83%|████████▎ | 416/500 [02:58<00:43,  1.92it/s]OpenVoice spanish:  83%|████████▎ | 417/500 [02:58<00:39,  2.09it/s]OpenVoice spanish:  84%|████████▎ | 418/500 [02:59<00:39,  2.08it/s]OpenVoice spanish:  84%|████████▍ | 419/500 [02:59<00:34,  2.32it/s]OpenVoice spanish:  84%|████████▍ | 420/500 [03:00<00:38,  2.06it/s]OpenVoice spanish:  84%|████████▍ | 421/500 [03:00<00:35,  2.23it/s]OpenVoice spanish:  84%|████████▍ | 422/500 [03:00<00:35,  2.23it/s]OpenVoice spanish:  85%|████████▍ | 423/500 [03:01<00:34,  2.21it/s]OpenVoice spanish:  85%|████████▍ | 424/500 [03:02<00:39,  1.92it/s]OpenVoice spanish:  85%|████████▌ | 425/500 [03:02<00:33,  2.22it/s]OpenVoice spanish:  85%|████████▌ | 426/500 [03:02<00:30,  2.41it/s]OpenVoice spanish:  85%|████████▌ | 427/500 [03:03<00:30,  2.39it/s]OpenVoice spanish:  86%|████████▌ | 428/500 [03:03<00:36,  1.96it/s]OpenVoice spanish:  86%|████████▌ | 429/500 [03:04<00:35,  2.02it/s]OpenVoice spanish:  86%|████████▌ | 430/500 [03:04<00:34,  2.05it/s]OpenVoice spanish:  86%|████████▌ | 431/500 [03:05<00:29,  2.33it/s]OpenVoice spanish:  86%|████████▋ | 432/500 [03:05<00:26,  2.60it/s]OpenVoice spanish:  87%|████████▋ | 433/500 [03:05<00:24,  2.68it/s]OpenVoice spanish:  87%|████████▋ | 434/500 [03:06<00:23,  2.81it/s]OpenVoice spanish:  87%|████████▋ | 435/500 [03:06<00:33,  1.92it/s]OpenVoice spanish:  87%|████████▋ | 436/500 [03:07<00:30,  2.09it/s]OpenVoice spanish:  87%|████████▋ | 437/500 [03:07<00:29,  2.13it/s]OpenVoice spanish:  88%|████████▊ | 438/500 [03:08<00:29,  2.13it/s]OpenVoice spanish:  88%|████████▊ | 439/500 [03:08<00:25,  2.41it/s]OpenVoice spanish:  88%|████████▊ | 440/500 [03:08<00:25,  2.36it/s]OpenVoice spanish:  88%|████████▊ | 441/500 [03:09<00:23,  2.47it/s]OpenVoice spanish:  88%|████████▊ | 442/500 [03:09<00:23,  2.50it/s]OpenVoice spanish:  89%|████████▊ | 443/500 [03:10<00:24,  2.31it/s]OpenVoice spanish:  89%|████████▉ | 444/500 [03:10<00:21,  2.56it/s]OpenVoice spanish:  89%|████████▉ | 445/500 [03:10<00:21,  2.58it/s]OpenVoice spanish:  89%|████████▉ | 446/500 [03:11<00:19,  2.72it/s]OpenVoice spanish:  89%|████████▉ | 447/500 [03:11<00:24,  2.18it/s]OpenVoice spanish:  90%|████████▉ | 448/500 [03:12<00:20,  2.49it/s]OpenVoice spanish:  90%|████████▉ | 449/500 [03:12<00:23,  2.19it/s]OpenVoice spanish:  90%|█████████ | 450/500 [03:13<00:30,  1.66it/s]OpenVoice spanish:  90%|█████████ | 451/500 [03:14<00:25,  1.91it/s]OpenVoice spanish:  90%|█████████ | 452/500 [03:14<00:22,  2.14it/s]OpenVoice spanish:  91%|█████████ | 453/500 [03:14<00:20,  2.32it/s]OpenVoice spanish:  91%|█████████ | 454/500 [03:15<00:20,  2.28it/s]OpenVoice spanish:  91%|█████████ | 455/500 [03:15<00:17,  2.57it/s]OpenVoice spanish:  91%|█████████ | 456/500 [03:15<00:18,  2.36it/s]OpenVoice spanish:  91%|█████████▏| 457/500 [03:16<00:17,  2.51it/s]OpenVoice spanish:  92%|█████████▏| 458/500 [03:16<00:14,  2.80it/s]OpenVoice spanish:  92%|█████████▏| 459/500 [03:16<00:13,  3.12it/s]OpenVoice spanish:  92%|█████████▏| 460/500 [03:17<00:14,  2.68it/s]OpenVoice spanish:  92%|█████████▏| 461/500 [03:17<00:14,  2.69it/s]OpenVoice spanish:  92%|█████████▏| 462/500 [03:18<00:14,  2.69it/s]OpenVoice spanish:  93%|█████████▎| 463/500 [03:18<00:12,  2.89it/s]OpenVoice spanish:  93%|█████████▎| 464/500 [03:18<00:11,  3.11it/s]OpenVoice spanish:  93%|█████████▎| 465/500 [03:18<00:11,  2.99it/s]OpenVoice spanish:  93%|█████████▎| 466/500 [03:19<00:14,  2.38it/s]OpenVoice spanish:  93%|█████████▎| 467/500 [03:19<00:12,  2.55it/s]OpenVoice spanish:  94%|█████████▎| 468/500 [03:20<00:12,  2.56it/s]OpenVoice spanish:  94%|█████████▍| 469/500 [03:20<00:12,  2.41it/s]OpenVoice spanish:  94%|█████████▍| 470/500 [03:21<00:11,  2.65it/s]OpenVoice spanish:  94%|█████████▍| 471/500 [03:21<00:10,  2.66it/s]OpenVoice spanish:  94%|█████████▍| 472/500 [03:21<00:10,  2.69it/s]OpenVoice spanish:  95%|█████████▍| 473/500 [03:22<00:10,  2.46it/s]OpenVoice spanish:  95%|█████████▍| 474/500 [03:22<00:11,  2.33it/s]OpenVoice spanish:  95%|█████████▌| 475/500 [03:23<00:10,  2.46it/s]OpenVoice spanish:  95%|█████████▌| 476/500 [03:23<00:10,  2.38it/s]OpenVoice spanish:  95%|█████████▌| 477/500 [03:23<00:09,  2.48it/s]OpenVoice spanish:  96%|█████████▌| 478/500 [03:24<00:09,  2.44it/s]OpenVoice spanish:  96%|█████████▌| 479/500 [03:25<00:10,  1.95it/s]OpenVoice spanish:  96%|█████████▌| 480/500 [03:25<00:08,  2.26it/s]OpenVoice spanish:  96%|█████████▌| 481/500 [03:25<00:07,  2.56it/s]OpenVoice spanish:  96%|█████████▋| 482/500 [03:25<00:06,  2.68it/s]OpenVoice spanish:  97%|█████████▋| 483/500 [03:26<00:05,  2.86it/s]OpenVoice spanish:  97%|█████████▋| 484/500 [03:26<00:06,  2.66it/s]OpenVoice spanish:  97%|█████████▋| 485/500 [03:26<00:05,  2.82it/s]OpenVoice spanish:  97%|█████████▋| 486/500 [03:27<00:05,  2.70it/s]OpenVoice spanish:  97%|█████████▋| 487/500 [03:28<00:05,  2.19it/s]OpenVoice spanish:  98%|█████████▊| 488/500 [03:28<00:05,  2.10it/s]OpenVoice spanish:  98%|█████████▊| 489/500 [03:29<00:05,  2.00it/s]OpenVoice spanish:  98%|█████████▊| 490/500 [03:29<00:04,  2.23it/s]OpenVoice spanish:  98%|█████████▊| 491/500 [03:29<00:03,  2.38it/s]OpenVoice spanish:  98%|█████████▊| 492/500 [03:30<00:03,  2.38it/s]OpenVoice spanish:  99%|█████████▊| 493/500 [03:30<00:03,  2.32it/s]OpenVoice spanish:  99%|█████████▉| 494/500 [03:31<00:02,  2.46it/s]OpenVoice spanish:  99%|█████████▉| 495/500 [03:31<00:01,  2.74it/s]OpenVoice spanish:  99%|█████████▉| 496/500 [03:31<00:01,  2.37it/s]OpenVoice spanish:  99%|█████████▉| 497/500 [03:33<00:02,  1.33it/s]OpenVoice spanish: 100%|█████████▉| 498/500 [03:34<00:01,  1.36it/s]OpenVoice spanish: 100%|█████████▉| 499/500 [03:34<00:00,  1.56it/s]OpenVoice spanish: 100%|██████████| 500/500 [03:34<00:00,  1.93it/s]OpenVoice spanish: 100%|██████████| 500/500 [03:34<00:00,  2.33it/s]
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+min value is  tensor(-1.1213, device='cuda:0')
+min value is  tensor(-1.1155, device='cuda:0')
+min value is  tensor(-1.1213, device='cuda:0')
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+OpenVoice version: v2
+Audio too short, fail to add watermark
+
+Sanity: src=libri_0500 (9.8s) -> out (9.8s)
+
+============================================================
+OpenVoice v2: 1000 total, 0 failed
+  EN: 500
+  ES: 500
+CSV: 2000 total rows (Seed-VC + OpenVoice)

@@ -1,0 +1,20 @@
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/home/sharma/TTS_Dataset_2026/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+EN files: 1500, ES files: 1528
+
+============================================================
+SEED-VC GENERATION
+============================================================
+Warning: Skipped loading some keys due to shape mismatch: {'estimator.input_pos', 'estimator.f0_embedder.weight'}
+cfm loaded
+length_regulator loaded
+✓ Seed-VC DiT loaded
+✓ CAMPPlus loaded
+Loading weights from nvidia/bigvgan_v2_22khz_80band_256x
+Removing weight norm...
+✓ BigVGAN loaded
+Traceback (most recent call last):
+  File "<stdin>", line 61, in <module>
+KeyError: 'whisper_name'
